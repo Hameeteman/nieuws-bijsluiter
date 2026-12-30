@@ -1,5 +1,8 @@
 # Wijzigingen
 
+## 1.2.1 - 30 december 2026
+- Spelfout verbeterd: "één bron" in de telling boven een bericht
+
 ## 1.2.0 - 30 december 2026
 - Nieuwe status `onjuist`, alleen met een officiële bron of twee andere sites
 - Eén claim per feit, de oorspronkelijke bron eerst en bij lopend nieuws de nieuwste versie

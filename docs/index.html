@@ -166,7 +166,7 @@ function feitelijk(L,gevonden){
 const lnk=(u,t)=>host(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>`:esc(t);
 const bal=s=>`<span class="ball ${s}" title="${ST[s][1]}">${ST[s][0]}</span>`;
 const caps=a=>`<div class="cap" role="img" aria-label="${esc(tel(a))}">${a.feiten.map(f=>bal(f.status)).join('')}</div>`;
-const tel=a=>Object.keys(ST).map(k=>[a.feiten.filter(f=>f.status===k).length,ST[k][1].toLowerCase()]).filter(x=>x[0]).map(x=>x.join(' ')).join(', ');
+const tel=a=>Object.keys(ST).map(k=>[a.feiten.filter(f=>f.status===k).length,ST[k][1].toLowerCase().replace('eén','één')]).filter(x=>x[0]).map(x=>x.join(' ')).join(', ');
 const aantal=a=>`${a.feiten.filter(f=>f.status==='bevestigd').length} van ${a.feiten.length} feiten bevestigd`;
 const meter=(t,n)=>`<div class="meter"><span aria-hidden="true">${[1,2,3].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</span>${t}: ${NIV[n].toLowerCase()}</div>`;
 const alle=b=>[...(b.analyse?[b.analyse]:[]),...lijst(S.extra[b.id])];

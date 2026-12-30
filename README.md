@@ -11,7 +11,7 @@ De AI analyseert, jij oordeelt.
 | Onderdeel | Wat je ziet |
 |---|---|
 | **Bericht** | Het nieuws in eigen woorden, met een link naar het hele artikel |
-| **Achtergrond** | Alleen feiten met twee bronnen of een officiële bron |
+| **Achtergrond** | Alleen feiten met twee bronnen of een officiële bron, en je kunt erop doorvragen |
 | **Bijsluiter** | Welke feiten bevestigd zijn, of het bericht echt is, hoe het stuurt en wat ontbreekt |
 
 Je kiest zelf je onderwerpen, je bronnen, het Claude-model en hoe uitgebreid de analyse is.

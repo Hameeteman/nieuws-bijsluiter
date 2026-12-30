@@ -42,7 +42,7 @@ Lees altijd eerst `references/methode.md`. Daar staan de regels voor de analyse 
 
 1. Zoek het nieuws van vandaag en gisteren. Lees elk gekozen artikel zelf; een zoekfragment is niet genoeg voor een editie.
 2. Zoek per kernclaim naar bevestiging en naar tegenspraak. Kies geen overzichts- of voorpagina als bron, maar het artikel zelf.
-3. Zoek per bericht de achtergrond op: wat ging eraan vooraf en welke besluiten, wetten en cijfers spelen mee. Alleen feiten die door onderdeel 6 van de methode komen. Vind je er geen, laat de lijst dan leeg.
+3. Zoek per bericht de achtergrond op: begrippen en regelingen, techniek, partijen en wat eraan voorafging. Voeg drie vervolgvragen toe. Alleen feiten die door onderdeel 6 van de methode komen. Vind je er geen, laat de lijst dan leeg.
 4. Wil de gebruiker Teletekst, lees dan `https://nos.nl/teletekst/101` en zet de koppen in eigen woorden met paginanummer en tijdstip in `teletekst`.
 5. Schrijf `editie.json` in het formaat uit de methode. Vul `bericht` met het nieuws in 6 tot 9 eigen zinnen, zodat de lezer het direct kan uitklappen. Zet geen citatietags, bronnummers of andere codes in de teksten. Vul bij `model` het model in dat de analyse echt maakte.
 6. Draai `python3 scripts/controleer_editie.py editie.json`. Los elke fout op door beter te zoeken of de status te verlagen. Verhoog nooit een status om de controle te halen.

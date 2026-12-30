@@ -42,13 +42,25 @@ Eén vraag waarmee de lezer zelf verder denkt. Geen strikvraag en geen verborgen
 ## 6. Achtergrond
 Context die de lezer nodig heeft om het bericht te beoordelen, ook als die er niet in staat. Alleen pure feiten.
 
-- Wel: gebeurtenissen, besluiten, wetten, afspraken en officiële cijfers, met datum.
+Loop vier onderdelen na en geef elk een eigen `groep`. Sla over wat niet speelt.
+
+1. **Begrippen en regelingen:** waar gaat het precies om, welke wet geldt, voor wie en hoeveel mensen. Bij "uitkeringen" leg je dus uit welke.
+2. **Techniek of werking:** welke systemen of processen spelen een rol, en wat is officieel bekend over de oorzaak.
+3. **Partijen:** wie zijn het, van wie zijn ze en wat is hun formele rol.
+4. **Wat eraan voorafging:** gebeurtenissen en besluiten.
+
+- Wel: gebeurtenissen, besluiten, wetten, regelingen, werking van techniek, afspraken en officiële cijfers.
+- Is iets nog niet bekend of betwist, noem dan welke instantie dat zegt. Vul een oorzaak nooit zelf in.
+- Zet bij een landelijk cijfer dat het niet het aantal getroffen mensen is.
 - Niet: aannames, verwachtingen, verklaringen, motieven, analyses of meningen, ook niet van experts.
 - Elk feit heeft twee verschillende, onafhankelijke sites, of één officiële bron over een eigen besluit of meting. Lukt dat niet, laat het weg.
 - Een beursstuk van een bedrijf telt niet als officiële bron, want het bedrijf spreekt daar over zichzelf.
 - Een uitspraak mag alleen als officieel besluit of standpunt: wie maakte wat op welke datum bekend.
 - Neem ook feiten op die een andere kant van het verhaal belichten.
-- Kort: hooguit 4, standaard 6 en diep 10 feiten, op volgorde van tijd.
+- Kort: hooguit 6, standaard 10 en diep 16 feiten.
+- Geef drie `vragen` mee waarmee de lezer kan doorvragen. Ze zijn concreet en met feiten te beantwoorden.
+
+**Doorvragen:** beantwoord een vervolgvraag met dezelfde regels, zonder te herhalen wat er al staat. Is er geen controleerbaar antwoord, zeg dat dan.
 
 ## Diepgang
 
@@ -72,7 +84,8 @@ Zijn er minder controleerbare claims, neem er dan minder.
   "bericht": "6 tot 9 eigen zinnen, alinea's gescheiden door \n\n",
   "bron": "", "auteur": "", "datum": "", "url": "https://...",
   "keuze": "alleen bij redactiekeuze: één zin waarom dit bericht ertoe doet",
-  "achtergrond": [{"wanneer": "13 januari 2026", "feit": "", "bronnen": [{"naam": "", "url": "https://..."}]}],
+  "vragen": ["Welke gemeenten betalen via een andere bank?"],
+  "achtergrond": [{"groep": "De techniek", "wanneer": "13 januari 2026", "feit": "", "bronnen": [{"naam": "", "url": "https://..."}]}],
   "analyse": {
    "model": "id van het model", "diepte": "standaard",
    "gelezen": "Hele artikel | Deel van het artikel",

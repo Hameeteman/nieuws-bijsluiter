@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## 1.1.0 - 30 december 2026
+- Doorvragen in de achtergrond, met dezelfde regels voor feiten
+- Achtergrond in groepen: begrippen, techniek, partijen en wat eraan voorafging
+- Reformatorisch Dagblad verplaatst: artikelen zijn niet te openen
+
 ## 1.0.0 - 30 december 2026
 - Bijsluiter per bericht: echtheid, feiten, sturing en wat ontbreekt
 - Achtergrond met alleen controleerbare feiten

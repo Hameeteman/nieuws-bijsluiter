@@ -11,7 +11,6 @@ Openbaar leesbaar is niet hetzelfde als vrij te kopiëren. Schrijf altijd in eig
 | NOS | nos.nl | Geopend |
 | NOS Teletekst | nos.nl/teletekst/101 | Geopend |
 | BNR | bnr.nl | Geopend |
-| Reformatorisch Dagblad | rd.nl | Geopend, een deel kan een abonnement vragen |
 | Hart van Nederland | hartvannederland.nl | Geopend |
 | Binnenlands Bestuur | binnenlandsbestuur.nl | Geopend |
 | Weeronline | weeronline.nl | Geopend |
@@ -42,7 +41,7 @@ Openbaar leesbaar is niet hetzelfde als vrij te kopiëren. Schrijf altijd in eig
 ## Alleen zelf plakken
 Deze sites kon Claude niet openen. Lees het artikel zelf en plak de tekst voor eigen gebruik.
 
-- **Landelijk:** FD, NRC, de Volkskrant, Trouw, De Telegraaf, NU.nl, RTL Nieuws
+- **Landelijk:** FD, NRC, de Volkskrant, Trouw, De Telegraaf, NU.nl, RTL Nieuws, Reformatorisch Dagblad (voorpagina wel, artikelen niet)
 - **Regionaal:** Omroep West, Rijnmond, RTV Utrecht, Omroep Gelderland, L1, Omroep Zeeland, Oost, RTV Drenthe, RTV Noord, Omrop Fryslân
 
 ## Teletekst

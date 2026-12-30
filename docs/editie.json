@@ -37,7 +37,8 @@
        "naam": "Bruggenbureau",
        "url": "https://example.org/rapport"
       }
-     ]
+     ],
+     "groep": "Wat eraan voorafging"
     },
     {
      "wanneer": "12 november 2026",
@@ -51,7 +52,8 @@
        "naam": "Provincie Voorbeeld",
        "url": "https://example.net/besluit"
       }
-     ]
+     ],
+     "groep": "Wat eraan voorafging"
     }
    ],
    "analyse": {
@@ -120,7 +122,10 @@
      "Of er een andere route is"
     ],
     "vraag": "Zou je anders over de sluiting denken als er ‘onderhoud’ in de kop stond?"
-   }
+   },
+   "vragen": [
+    "Hoeveel mensen gebruiken de brug per dag?"
+   ]
   },
   {
    "id": "zwembad",

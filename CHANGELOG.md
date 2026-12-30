@@ -1,5 +1,11 @@
 # Wijzigingen
 
+## 1.3.1 - 30 december 2026
+- De achtergrond wordt in vier losse stappen opgezocht. Wat gevonden is blijft staan, en je kunt alleen de rest opnieuw laten zoeken
+- Duidelijke melding als een analyse te lang duurt
+- Overzichtelijke keuze: redactiekeuze, alles of bronnen op één rij. De bronnen klappen open als je erop tikt
+- Teletekst staat onder het nieuws
+
 ## 1.3.0 - 30 december 2026
 - Vers nieuws ophalen gaat in stappen: elk bericht verschijnt zodra het klaar is, en bij een storing blijft bewaard wat al af is
 - Knop "Haal vers nieuws op" bovenaan het overzicht

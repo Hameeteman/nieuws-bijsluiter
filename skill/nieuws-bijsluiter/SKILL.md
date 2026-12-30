@@ -31,12 +31,12 @@ Lees altijd eerst `references/methode.md`. Daar staan de regels voor de analyse 
 
 1. Vraag in één keer: naam van de zender, onderwerpen, bronnen die erbij moeten of juist niet, en hoeveel berichten. Heeft de gebruiker geen voorkeur, kies dan zelf en zeg wat je koos. Spreid bronnen over publiek en commercieel, binnenland en buitenland, en over politieke kleur.
 2. Kopieer `assets/index.html` naar een werkmap. Pas aan: de naam in `<title>`, in `.logo` en in de meta-omschrijving, en de standaardwaarden in `S={...}` (onderwerpen, bronnen). Laat de functies `schoon` en `feitelijk` heel: die dwingen de bronregels af.
-3. Maak `editie.json` (zie C). `assets/voorbeeld-editie.json` toont alleen het formaat. De berichten daarin zijn verzonnen, dus publiceer ze nooit als nieuws.
+3. Maak `editie.json` (zie C). `assets/voorbeeld-editie.json` toont alleen het formaat. De berichten daarin zijn verzonnen, dus publiceer ze nooit als nieuws. Een editie met `"voorbeeld": true` of `"onboarding": true` verdwijnt vanzelf zodra de lezer zelf nieuws heeft opgehaald.
 4. Publiceer beide bestanden samen als één artifact, met deze mogelijkheden:
    `{"sample":{"webSearch":true},"db":{"rules":[{"path":"nagekeken","read":"view","write":"admin"}]},"user":{}}`
    Kan `sample` niet meteen mee, zet die er direct na publicatie bij.
 5. Kun je geen artifact maken, lever dan de twee bestanden. Zeg erbij dat ze samen op een webserver moeten staan en dat knoppen die Claude gebruiken daar niet werken.
-6. Bied aan om elke ochtend een editie te laten maken als geplande taak. Zet dat pas aan na een ja. De opdracht voor die taak bevat de link van de zender, de onderwerpen, de bronnen, het aantal en de tekst "gebruik de skill nieuws-bijsluiter, onderdeel C".
+6. Bied aan om elke ochtend een editie te laten maken als geplande taak. Zet dat pas aan na een ja. De opdracht voor die taak bevat de link van de zender, de onderwerpen, de bronnen, het aantal en de tekst "gebruik de skill nieuws-bijsluiter, onderdeel C". De pagina bewaart de keuzes van de eigenaar in de database van het artifact, in `data/users/<id van de eigenaar>/zender`. Laat de taak die eerst lezen, zodat nieuwe keuzes meteen meetellen.
 
 ## C. Nieuwe editie
 
@@ -46,7 +46,7 @@ Lees altijd eerst `references/methode.md`. Daar staan de regels voor de analyse 
 4. Wil de gebruiker Teletekst, lees dan `https://nos.nl/teletekst/101` en zet de koppen in eigen woorden met paginanummer en tijdstip in `teletekst`.
 5. Schrijf `editie.json` in het formaat uit de methode. Vul `bericht` met het nieuws in 6 tot 9 eigen zinnen, zodat de lezer het direct kan uitklappen. Zet geen citatietags, bronnummers of andere codes in de teksten. Vul bij `model` het model in dat de analyse echt maakte.
 6. Draai `python3 scripts/controleer_editie.py editie.json`. Los elke fout op door beter te zoeken of de status te verlagen. Verhoog nooit een status om de controle te halen.
-7. Vervang alleen `editie.json` in het bestaande artifact. De pagina blijft staan.
+7. Vervang alleen `editie.json` in het bestaande artifact. De pagina blijft staan. Zet bij een echte editie geen `voorbeeld` of `onboarding`.
 8. Meld welke berichten erin staan en vraag de gebruiker om ze na te kijken. Op de pagina staat "Nog niet door een mens nagekeken" tot de eigenaar dat zelf wijzigt. Doe dat nooit namens de gebruiker.
 
 ### Redactiekeuze

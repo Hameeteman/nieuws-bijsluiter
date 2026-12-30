@@ -1,5 +1,12 @@
 # Wijzigingen
 
+## 1.3.0 - 30 december 2026
+- Vers nieuws ophalen gaat in stappen: elk bericht verschijnt zodra het klaar is, en bij een storing blijft bewaard wat al af is
+- Knop "Haal vers nieuws op" bovenaan het overzicht
+- Het voorbeeld verdwijnt zodra je zelf nieuws hebt opgehaald
+- Je keuzes en opgehaalde berichten gaan mee naar je andere apparaten
+- Duidelijkere foutmeldingen
+
 ## 1.2.1 - 30 december 2026
 - Spelfout verbeterd: "één bron" in de telling boven een bericht
 

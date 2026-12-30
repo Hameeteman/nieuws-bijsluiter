@@ -11,7 +11,7 @@ De AI analyseert, jij oordeelt.
 | Onderdeel | Wat je ziet |
 |---|---|
 | **Bericht** | Het nieuws in eigen woorden, met een link naar het hele artikel |
-| **Achtergrond** | Alleen feiten met twee bronnen of een officiële bron, en je kunt erop doorvragen |
+| **Achtergrond** | Alleen feiten met twee bronnen of een officiële bron. Je ziet wat voor bron het is en kunt erop doorvragen |
 | **Bijsluiter** | Welke feiten bevestigd zijn, of het bericht echt is, hoe het stuurt en wat ontbreekt |
 
 Je kiest zelf je onderwerpen, je bronnen, het Claude-model en hoe uitgebreid de analyse is.
@@ -41,6 +41,15 @@ Typ bijvoorbeeld:
 - `Maak elke ochtend om 7 uur een nieuwe editie`
 
 Ophalen en analyseren gebruikt je eigen Claude-tegoed.
+
+## Bijwerken
+
+Een nieuwe versie komt niet vanzelf op je account. Onderaan je zender staat welke versie je hebt. In de [lijst met wijzigingen](CHANGELOG.md) zie je wat er nieuw is.
+
+1. Download de nieuwste [`nieuws-bijsluiter.skill`](https://github.com/Hameeteman/nieuws-bijsluiter/raw/main/nieuws-bijsluiter.skill) en installeer die zoals hierboven. Hij vervangt de oude.
+2. Heb je al een zender? Begin een nieuwe chat en typ: `Werk mijn zender bij naar de nieuwste versie`, met de link van je zender erbij.
+
+Je berichten, je keuzes en de link van je zender blijven hetzelfde. Staat er onderaan je zender geen versienummer, dan heb je een versie van voor 1.4.1.
 
 ## Bronnen
 

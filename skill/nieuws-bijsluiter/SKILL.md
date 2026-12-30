@@ -1,6 +1,6 @@
 ---
 name: nieuws-bijsluiter
-description: Zet een eigen nieuwszender op waarbij elk bericht een feitelijke bijsluiter krijgt over echtheid, bevestigde feiten, beïnvloeding en wat ontbreekt. Gebruik bij "start mijn nieuwszender", "maak de editie van vandaag", "maak een bijsluiter bij dit artikel", "klopt dit bericht", "word ik hier beïnvloed", een factcheck van een nieuwsbericht, of als iemand onderwerpen, bronnen, model of diepgang van zijn zender wil wijzigen.
+description: Zet een eigen nieuwszender op waarbij elk bericht een feitelijke bijsluiter krijgt over echtheid, bevestigde feiten, beïnvloeding en wat ontbreekt. Gebruik bij "start mijn nieuwszender", "maak de editie van vandaag", "maak een bijsluiter bij dit artikel", "klopt dit bericht", "word ik hier beïnvloed", een factcheck van een nieuwsbericht, of als iemand onderwerpen, bronnen, model of diepgang van zijn zender wil wijzigen of zijn zender wil bijwerken naar de nieuwste versie.
 ---
 
 # Nieuws met bijsluiter
@@ -20,6 +20,7 @@ Lees altijd eerst `references/methode.md`. Daar staan de regels voor de analyse 
 | Een nieuwe editie van een bestaande zender | C |
 | Analyse door een niet-Claude-model | D |
 | Een app voor op de telefoon | E |
+| Een bestaande zender naar de nieuwste versie | F |
 
 ## A. Eén bericht
 
@@ -71,6 +72,15 @@ De lijst staat in `references/bronnen.md`. Test opnieuw als de gebruiker erom vr
 2. **Leesapp op het startscherm:** draai `python3 scripts/maak_app.py editie.json app "Naam"`. Zet de map `app` op een https-adres, bijvoorbeeld met GitHub Pages. De leesapp toont de editie, ook zonder internet, maar kan niet zelf analyseren.
 3. Een leesapp op internet is openbaar. Loop daarom eerst de grenzen hieronder na en laat de gebruiker de editie zelf nakijken.
 4. Zet nooit een API-sleutel in de app. Wil de gebruiker analyses in een eigen app, dan is een eigen server nodig die de sleutel bewaart en het gebruik begrenst.
+
+## F. Zender bijwerken
+
+De pagina van een bestaande zender verandert niet vanzelf als de skill een nieuwe versie krijgt. Het versienummer staat onderaan de pagina.
+
+1. Vergelijk dat nummer met het nummer in `assets/index.html` van deze skill. Is de skill zelf oud, laat de gebruiker dan eerst de nieuwste versie installeren.
+2. Neem uit de huidige pagina over: de naam in `<title>`, in `.logo` en in de meta-omschrijving, en de standaardwaarden in `S={...}`. Zet die in een kopie van de nieuwe `assets/index.html`.
+3. Vervang alleen `index.html` in hetzelfde artifact. Laat `editie.json`, de database en het delen zoals ze zijn. Zo blijven berichten, keuzes en de link bewaard.
+4. Heeft de gebruiker zelf iets aan de pagina veranderd, zeg dan wat er verloren gaat en wacht op een ja.
 
 ## Grenzen
 

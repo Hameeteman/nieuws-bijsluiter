@@ -1,5 +1,9 @@
 # Wijzigingen
 
+## 1.4.1 - 30 december 2026
+- Het versienummer staat onderaan de pagina
+- Uitleg om een bestaande zender bij te werken, met behoud van je berichten en keuzes
+
 ## 1.4.0 - 30 december 2026
 - Zoekt voor de achtergrond eerst bij de oorspronkelijke bron, zoals de toezichthouder, de wet of de fabrikant
 - Bij elk feit staat wat voor bron eronder ligt: officieel, nieuwsredactie of overige bron

@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## 1.4.0 - 30 december 2026
+- Zoekt voor de achtergrond eerst bij de oorspronkelijke bron, zoals de toezichthouder, de wet of de fabrikant
+- Bij elk feit staat wat voor bron eronder ligt: officieel, nieuwsredactie of overige bron
+- Meer officiële Nederlandse sites herkend, zoals RDW, politie, NVWA en Belastingdienst
+
 ## 1.3.1 - 30 december 2026
 - De achtergrond wordt in vier losse stappen opgezocht. Wat gevonden is blijft staan, en je kunt alleen de rest opnieuw laten zoeken
 - Duidelijke melding als een analyse te lang duurt

@@ -71,7 +71,7 @@ label.f{display:grid;gap:4px;font-size:14px;font-weight:700}label.f select{font-
 .blad .oordeel{font-size:clamp(19px,2.3vw,23px);line-height:1.3;font-weight:700;max-width:46ch}
 .blad h4{margin:26px 0 8px;font-size:18px;line-height:1.2}
 .blad p{max-width:70ch}.feit{display:grid;grid-template-columns:32px minmax(0,1fr);gap:4px 12px;padding-block:12px;border-top:1px solid var(--line)}
-.feit b{display:block}.feit .st{font-size:14px;font-weight:700}.feit .br{font-size:14px;overflow-wrap:anywhere}
+.soort{display:inline-block;margin:3px 0 0 2px;padding:0 9px;border:1.5px solid var(--line);border-radius:99px;font-size:13px;font-weight:700;line-height:1.6;white-space:nowrap}.soort.off{background:#0a6657;border-color:#0a6657;color:#fff}.soort.let{background:#ffd23e;border-color:#ffd23e;color:#260d18}.feit b{display:block}.feit .st{font-size:14px;font-weight:700}.feit .br{font-size:14px;overflow-wrap:anywhere}
 .sig{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px 28px}.sig b{display:block}.sig small{font-size:14px;color:var(--dim)}
 .blad ul{padding-left:20px}.vraag{background:var(--red);color:#fff;border-radius:10px;padding:14px 16px;margin-top:24px;font-weight:500}
 .wie{font-size:14px;margin-top:20px}.knop{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
@@ -116,7 +116,7 @@ footer{background:var(--red);color:#fff}footer .in{padding-block:26px;font-size:
 <section class="vlak" id="uitleg"><div class="in"><h2>Zo werkt de bijsluiter</h2>
 <div><h3>Elk bolletje is een feit</h3><div class="leg" id="leg"></div></div>
 <div><h3>Sturing in drie stappen</h3><ul><li><b>Weinig:</b> een los woord of een kleine weglating.</li><li><b>Enige:</b> meerdere signalen die de indruk kleuren.</li><li><b>Veel:</b> de kernboodschap leunt op beweringen zonder bewijs.</li></ul><p style="margin-top:10px">We scheiden de redactie van de mensen die ze aanhaalt. Een krant kan een misleidende uitspraak heel netjes weergeven.</p></div>
-<div><h3>Achtergrond bevat alleen feiten</h3><p>Een feit komt er alleen in met twee verschillende sites of een officiële bron, zoals een wet of meetinstituut. Zinnen met woorden als ‘waarschijnlijk’ of ‘zou’ vallen automatisch af. Lukt de controle niet, dan laten we het punt weg. Wil je meer weten, stel dan een vervolgvraag. Voor het antwoord gelden dezelfde regels.</p></div>
+<div><h3>Achtergrond bevat alleen feiten</h3><p>Een feit komt er alleen in met twee verschillende sites of een officiële bron, zoals een wet of meetinstituut. Zinnen met woorden als ‘waarschijnlijk’ of ‘zou’ vallen automatisch af. Lukt de controle niet, dan laten we het punt weg. Bij elk feit staat wat voor bron eronder ligt: een officiële bron, een nieuwsredactie of een overige bron, zoals een bedrijf of een kleine site. Dat zegt iets over de soort bron, niet of het feit klopt. Wil je meer weten, stel dan een vervolgvraag. Voor het antwoord gelden dezelfde regels.</p></div>
 <div><h3>Zo kiest de redactie</h3><p>De redactiekeuze is een selectie door AI. We letten op drie dingen: gevolgen voor veel mensen, of de feiten te controleren zijn, en variatie in onderwerpen en bronnen. Bij elk bericht staat waarom het is gekozen.</p></div>
 <div><h3>Bronnen die Claude niet kan openen</h3><p>Sommige sites, zoals die van FD en NRC, mag Claude niet openen. Daar zoeken we geen omweg voor. Heb je een abonnement, dan kun je een artikel zelf plakken voor je eigen analyse.</p></div>
 <div><h3>Wat dit niet is</h3><ul><li>Geen waarheidscijfer. ‘Eén bron’ betekent niet dat iets onwaar is.</li><li>Geen oordeel over bedoelingen. We beoordelen tekst, geen journalisten.</li><li>Geen controle van foto’s, video of geluid.</li><li>Geen eindoordeel: ook een taalmodel maakt fouten en heeft voorkeuren. Laat een tweede model kijken en klik de bronnen aan.</li></ul></div></div></section>
@@ -169,7 +169,10 @@ function schoon(a,gevonden,eigenHost){
 }
 
 /* ---- achtergrond: alleen feiten. Een feit blijft staan met twee verschillende sites of een officiële bron, en zonder gokwoorden ---- */
-const OFF=/(^|\.)(gov|mil|gov\.[a-z]{2}|go\.[a-z]{2}|gouv\.fr|europa\.eu|overheid\.nl|rijksoverheid\.nl|officielebekendmakingen\.nl|eerstekamer\.nl|tweedekamer\.nl|rechtspraak\.nl|knmi\.nl|cbs\.nl|rivm\.nl|un\.org|who\.int)$/;
+const OFF=/(^|\.)(gov|mil|gov\.[a-z]{2}|go\.[a-z]{2}|gouv\.fr|europa\.eu|overheid\.nl|rijksoverheid\.nl|officielebekendmakingen\.nl|eerstekamer\.nl|tweedekamer\.nl|rechtspraak\.nl|knmi\.nl|cbs\.nl|rivm\.nl|rdw\.nl|politie\.nl|om\.nl|nvwa\.nl|belastingdienst\.nl|uwv\.nl|svb\.nl|afm\.nl|dnb\.nl|acm\.nl|autoriteitpersoonsgegevens\.nl|raadvanstate\.nl|rekenkamer\.nl|ncsc\.nl|un\.org|who\.int)$/;
+/* wat voor bron staat eronder? Dit zegt iets over de soort bron, niet of het klopt. Kranten van alle kleuren tellen gelijk */
+const NWS=new Set(['nos.nl','bnr.nl','nltimes.nl','hartvannederland.nl','binnenlandsbestuur.nl','fd.nl','nrc.nl','volkskrant.nl','trouw.nl','telegraaf.nl','ad.nl','parool.nl','nu.nl','rtl.nl','rd.nl','nd.nl','anp.nl','persportaal.anp.nl','wnl.tv','nhnieuws.nl','at5.nl','omroepbrabant.nl','omroepflevoland.nl','omroepwest.nl','rijnmond.nl','rtvutrecht.nl','gld.nl','l1nieuws.nl','omroepzeeland.nl','oost.nl','rtvdrenthe.nl','rtvnoord.nl','omropfryslan.nl','dutchnews.nl','vrt.be','standaard.be','demorgen.be','hln.be','reuters.com','apnews.com','afp.com','bbc.com','bbc.co.uk','euronews.com','aljazeera.com','dw.com','theguardian.com','ft.com','economist.com','thetimes.com','telegraph.co.uk','politico.eu','politico.com','nytimes.com','washingtonpost.com','wsj.com','bloomberg.com','cnn.com','foxnews.com','nbcnews.com','cbsnews.com','abcnews.go.com','npr.org','pbs.org','cbc.ca','lemonde.fr','lefigaro.fr','spiegel.de','tagesschau.de','faz.net','elpais.com','jpost.com','timesofisrael.com','haaretz.com','gizmodo.com','theverge.com','wired.com','techcrunch.com','arstechnica.com','tweakers.net','cnbc.com','latimes.com','usatoday.com','axios.com','thehill.com','businesstoday.in','timeslive.co.za','ekathimerini.com','scmp.com','japantimes.co.jp','abc.net.au','smh.com.au','france24.com','lcp.fr','independent.co.uk','news.sky.com','irishtimes.com','kyivindependent.com']);
+const soort=(L,eigen)=>{const B=lijst(L).filter(b=>!b.los&&host(b.url)&&host(b.url)!==eigen);if(!B.length)return'';const o=b=>{const h=host(b.url);return OFF.test(h)&&!/(^|\.)sec\.gov$/.test(h)||/^example\.(com|net)$/.test(h)||/^(gemeente|provincie|waterschap|ministerie)\s/i.test(b.naam)};return B.some(o)?'<span class="soort off">Met officiële bron</span>':B.some(b=>NWS.has(host(b.url)))?'<span class="soort">Met nieuwsredactie</span>':'<span class="soort let">Overige bron: check zelf</span>'};
 const GOK=/(^|[^a-zà-ÿ])(waarschijnlijk|vermoedelijk|mogelijk|misschien|wellicht|vermoedt|vermoeden|naar verwachting|verwacht wordt|lijkt|lijken|schijnt|blijkbaar|kennelijk|zou|zouden|zogenaamd|naar verluidt|dreigt)(?![a-zà-ÿ])/i;
 function feitelijk(L,gevonden){
  const G=gevonden&&new Set(gevonden.map(s=>kaal(s.url))),alles=lijst(L).slice(0,24);
@@ -192,7 +195,7 @@ function blad(b){
  return`<div class="blad">${l.length>1?`<div class="chips tabs">${l.map((x,i)=>`<button data-tab="${i}" data-id="${esc(b.id)}" aria-pressed="${x===a}">${esc(naam(x.model))}, ${DIEP[x.diepte][0].toLowerCase()}</button>`).join('')}</div>`:''}
 <p class="oordeel">${esc(a.oordeel)}</p>
 <h4>Is het echt? ${esc(a.echt.status[0]?.toUpperCase()+a.echt.status.slice(1))}</h4><p>${esc(a.echt.tekst)}</p>
-<h4>De feiten nagelopen</h4>${a.feiten.map(f=>`<div class="feit">${bal(f.status)}<div><b>${esc(f.claim)}</b><span class="st">${ST[f.status][1]}.</span> ${esc(f.uitleg)}${f.bronnen.length?`<div class="br">${f.bronnen.map(x=>lnk(x.url,x.naam)+(x.los?' (niet teruggevonden)':'')).join(' · ')}</div>`:''}</div></div>`).join('')}
+<h4>De feiten nagelopen</h4>${a.feiten.map(f=>`<div class="feit">${bal(f.status)}<div><b>${esc(f.claim)}</b><span class="st">${ST[f.status][1]}.</span> ${esc(f.uitleg)}${f.bronnen.length?`<div class="br">${f.bronnen.map(x=>lnk(x.url,x.naam)+(x.los?' (niet teruggevonden)':'')).join(' · ')} ${soort(f.bronnen,host(b.url))}</div>`:''}</div></div>`).join('')}
 <h4>Hoe stuurt dit bericht?</h4><div style="display:flex;flex-wrap:wrap;gap:4px 28px;margin-bottom:14px">${meter('Door de redactie',a.sturing.redactie)}${meter('Door sprekers',a.sturing.sprekers)}</div>
 <div class="sig">${a.signalen.map(s=>`<div><b>${esc(s.techniek)}</b><small>${s.van==='sprekers'?'Spreker':'Redactie'}: ${esc(s.voorbeeld)}</small><br>${esc(s.uitleg)}</div>`).join('')||'Geen signalen gevonden.'}</div>
 ${a.ontbreekt.length?`<h4>Wat ontbreekt</h4><ul>${a.ontbreekt.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}
@@ -229,7 +232,7 @@ const vind=id=>eigen?.id===id?eigen:pool().find(b=>b.id===id);
 const twist=(b,k,o,t)=>`<button class="twist" data-${k}="${esc(b.id)}" aria-expanded="${!!o}"><i aria-hidden="true"></i>${t}</button>`;
 const knop=b=>`<div class="knop">${twist(b,'lees',lees[b.id],'Bericht')}${twist(b,'acht',acht[b.id],'Achtergrond')}${nu(b)?twist(b,'open',open[b.id],'Bijsluiter'):''}</div>`;
 const heeftA=b=>b.achtergrond||S.achter[b.id];
-const feitenlijst=L=>L.map((x,i)=>`${x.groep&&x.groep!==L[i-1]?.groep?`<h5>${esc(x.groep)}</h5>`:''}<div class="wf"><b>${esc(x.wanneer)}</b><div>${esc(x.feit)}<div class="br">${x.bronnen.map(y=>lnk(y.url,y.naam)).join(' · ')}</div></div></div>`).join('');
+const feitenlijst=L=>L.map((x,i)=>`${x.groep&&x.groep!==L[i-1]?.groep?`<h5>${esc(x.groep)}</h5>`:''}<div class="wf"><b>${esc(x.wanneer)}</b><div>${esc(x.feit)}<div class="br">${x.bronnen.map(y=>lnk(y.url,y.naam)).join(' · ')} ${soort(x.bronnen)}</div></div></div>`).join('');
 const weggelaten=a=>a.weg?` ${a.weg} ${a.weg===1?'punt is':'punten zijn'} weggelaten omdat de controle niet lukte.`:'';
 function doorvraag(b){
  const D=lijst(S.door[b.id]),z='d_'+b.id,g=new Set(D.map(x=>x.vraag)),tip=[...new Set([...lijst(D[D.length-1]?.vragen),...lijst(heeftA(b)?.vragen),...lijst(b.vragen)])].filter(x=>!g.has(x)).slice(0,3);
@@ -290,6 +293,7 @@ const FEITREGEL=`Regels:
 - Een uitspraak van een partij mag alleen als het een officieel besluit of standpunt is. Schrijf dan wie het bekendmaakte en wanneer, nooit dat de inhoud klopt.
 - Is iets nog niet bekend of betwist, zoals een oorzaak, noem dan als feit welke instantie dat zegt. Vul het nooit zelf in.
 - Elk feit heeft minstens twee verschillende, onafhankelijke sites, of één officiële bron (overheid, wet, rechter, meetinstituut) over een eigen besluit, regeling of meting. Lukt dat niet, laat het feit weg.
+- Begin bij de oorspronkelijke bron: de toezichthouder, de wet, het meetinstituut of bij techniek de handleiding van de fabrikant. Zoek daarna bij bekende nieuwsredacties. Gebruik blogs, fansites en onbekende sites alleen als er niets beters is. Sites die elkaar overnemen, tellen samen als één.
 - Laat ook feiten zien die een andere kant van het verhaal belichten.
 - Elk feit in één tot drie korte zinnen eenvoudig Nederlands. Leg vaktermen uit.
 - Gebruik alleen URL's die je echt in zoekresultaten zag. Zet geen citatietags of codes in de tekst.

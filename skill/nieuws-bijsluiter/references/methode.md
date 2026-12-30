@@ -58,6 +58,8 @@ Loop vier onderdelen na en geef elk een eigen `groep`. Sla over wat niet speelt.
 - Zet bij een landelijk cijfer dat het niet het aantal getroffen mensen is.
 - Niet: aannames, verwachtingen, verklaringen, motieven, analyses of meningen, ook niet van experts.
 - Elk feit heeft twee verschillende, onafhankelijke sites, of één officiële bron over een eigen besluit of meting. Lukt dat niet, laat het weg.
+- Begin bij de oorspronkelijke bron: de toezichthouder, de wet, het meetinstituut of bij techniek de handleiding van de fabrikant. Zoek daarna bij bekende nieuwsredacties. Gebruik blogs, fansites en onbekende sites alleen als er niets beters is. Sites die elkaar overnemen, tellen samen als één.
+- De pagina toont bij elk feit de soort bron: officieel, nieuwsredactie of overige bron, zoals een bedrijf of een kleine site. Dat label zegt niets over waar of onwaar. Rust een feit alleen op overige bronnen, zoek dan eerst verder naar een sterkere bron.
 - Een beursstuk van een bedrijf telt niet als officiële bron, want het bedrijf spreekt daar over zichzelf.
 - Een uitspraak mag alleen als officieel besluit of standpunt: wie maakte wat op welke datum bekend.
 - Neem ook feiten op die een andere kant van het verhaal belichten.

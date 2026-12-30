@@ -7,7 +7,7 @@ from urllib.parse import urlparse
 STATUS = {"bevestigd", "deels", "een_bron", "onjuist", "betwist", "onbewezen"}
 
 
-OFFICIEEL = re.compile(r"(^|\.)(gov|mil|gov\.[a-z]{2}|go\.[a-z]{2}|gouv\.fr|europa\.eu|overheid\.nl|rijksoverheid\.nl|officielebekendmakingen\.nl|eerstekamer\.nl|tweedekamer\.nl|rechtspraak\.nl|knmi\.nl|cbs\.nl|rivm\.nl|un\.org|who\.int)$")
+OFFICIEEL = re.compile(r"(^|\.)(gov|mil|gov\.[a-z]{2}|go\.[a-z]{2}|gouv\.fr|europa\.eu|overheid\.nl|rijksoverheid\.nl|officielebekendmakingen\.nl|eerstekamer\.nl|tweedekamer\.nl|rechtspraak\.nl|knmi\.nl|cbs\.nl|rivm\.nl|rdw\.nl|politie\.nl|om\.nl|nvwa\.nl|belastingdienst\.nl|uwv\.nl|svb\.nl|afm\.nl|dnb\.nl|acm\.nl|autoriteitpersoonsgegevens\.nl|raadvanstate\.nl|rekenkamer\.nl|ncsc\.nl|un\.org|who\.int)$")
 GOKWOORD = re.compile(r"\b(waarschijnlijk|vermoedelijk|mogelijk|misschien|wellicht|vermoedt|vermoeden|naar verwachting|verwacht wordt|lijkt|lijken|schijnt|blijkbaar|kennelijk|zou|zouden|zogenaamd|naar verluidt|dreigt)\b", re.I)
 
 

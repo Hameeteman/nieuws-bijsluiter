@@ -1,6 +1,6 @@
 ---
 name: nieuws-bijsluiter
-description: Controleert nieuwsberichten en geeft er een feitelijke bijsluiter bij over echtheid, bevestigde feiten, beïnvloeding en wat ontbreekt, met achtergrond waarop je kunt doorvragen. Gebruik bij "maak een bijsluiter", "klopt dit bericht", "word ik hier beïnvloed", "geef de achtergrond bij dit nieuws", "maak mijn nieuwsoverzicht" of een factcheck van een artikel, appje of post.
+description: Controleert nieuwsberichten en geeft er een feitelijke bijsluiter bij over echtheid, bevestigde feiten, beïnvloeding en wat ontbreekt, met achtergrond waarop je kunt doorvragen. Gebruik bij "maak een bijsluiter", "klopt dit bericht", "word ik hier beïnvloed", "geef de achtergrond bij dit nieuws", "maak mijn nieuwsoverzicht", "zoek artikelen over" of een factcheck van een artikel, appje of post.
 ---
 
 # Nieuws met bijsluiter
@@ -37,6 +37,10 @@ Sluit af met: "AI-analyse, nog niet door een mens nagekeken."
 
 Volg onderdeel 6 van de methode. Geef de feiten onder kopjes. Zet bij elk feit de datum, de soort bron en het volledige webadres van de bronnen. Sluit af met drie vervolgvragen. Beantwoord een vervolgvraag met dezelfde regels, herhaal niet wat er al staat en sluit ook dan af met drie nieuwe vervolgvragen.
 
+## Zoeken op onderwerp
+
+Noemt de gebruiker een onderwerp, zoek dan hooguit vier artikelen daarover, tenzij hij een ander aantal vraagt. Het nieuwste eerst: liefst van de laatste week, anders hooguit een half jaar oud. Kies verschillende bronnen en invalshoeken, ook artikelen die elkaar tegenspreken. Geef per artikel een eigen kop, de publicatiedatum, een samenvatting van twee zinnen, het volledige webadres en een bijsluiter met diepgang kort. Eindig met waar de artikelen elkaar bevestigen of tegenspreken. Vind je niets bruikbaars, zeg dat. Zoek geen informatie over privépersonen die niet in het nieuws zijn.
+
 ## Nieuwsoverzicht
 
 Vraag in één keer naar onderwerpen, bronnen en aantal, als die ontbreken. Lees elk gekozen artikel zelf. Geef per bericht een eigen kop, een samenvatting van twee zinnen, een link en een korte bijsluiter. Zeg waarom je het bericht koos.
@@ -64,4 +68,4 @@ Vraag in één keer naar onderwerpen, bronnen en aantal, als die ontbreken. Lees
 
 ## Versie
 
-Dit is versie 1.4.1 voor Copilot. Noem die alleen als de gebruiker ernaar vraagt. De nieuwste versie staat op https://github.com/Hameeteman/nieuws-bijsluiter.
+Dit is versie 1.5.0 voor Copilot. Noem die alleen als de gebruiker ernaar vraagt. De nieuwste versie staat op https://github.com/Hameeteman/nieuws-bijsluiter.

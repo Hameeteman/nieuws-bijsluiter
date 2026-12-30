@@ -36,9 +36,12 @@ Typ bijvoorbeeld:
 
 - `Start mijn nieuwszender over Brabant, techniek en onderwijs`
 - `Maak de editie van vandaag`
+- `Zoek artikelen over warmtepompen en maak er een bijsluiter bij`
 - `Maak een bijsluiter bij dit artikel` en plak de tekst erbij
 - `Voeg Omroep Brabant en Teletekst toe aan mijn bronnen`
 - `Maak elke ochtend om 7 uur een nieuwe editie`
+
+Op je zender zelf tik je op **Onderwerp** om artikelen over een eigen onderwerp te zoeken.
 
 Ophalen en analyseren gebruikt je eigen Claude-tegoed.
 
@@ -87,7 +90,7 @@ Er is een aparte versie voor Copilot Cowork. Die geeft de bijsluiter en de achte
 3. Voeg het bestand toe en typ: `Installeer deze skill`.
 4. Begin daarna een nieuw gesprek en typ: `Gebruik de skill nieuws-bijsluiter. Maak een bijsluiter bij dit bericht:` en plak de tekst erbij.
 
-Heb je de skill al in Copilot? Voeg dan het nieuwe bestand toe en typ: `Vervang mijn skill nieuws-bijsluiter door deze versie`. Vraagt Copilot daarna om een bevestiging, typ dan `opslaan`. De huidige versie is 1.4.1.
+Heb je de skill al in Copilot? Voeg dan het nieuwe bestand toe en typ: `Vervang mijn skill nieuws-bijsluiter door deze versie`. Vraagt Copilot daarna om een bevestiging, typ dan `opslaan`. De huidige versie is 1.5.0.
 
 Je hebt toegang tot Cowork nodig, en het gebruik telt mee voor je Copilot-tegoed. De skill is op 30 december 2026 in Cowork getest met een bericht vol ingebouwde fouten. Na die test zijn de regels voor bronnen en achtergrond aangescherpt. Alles staat open in de map [`copilot`](copilot/nieuws-bijsluiter).
 

@@ -1,5 +1,9 @@
 # Wijzigingen
 
+## 1.5.0 - 30 december 2026
+- Zoeken op een eigen onderwerp: Claude zoekt artikelen en maakt bij elk artikel een bijsluiter. Ze blijven staan tot je ze verwijdert
+- Dezelfde mogelijkheid in de Copilot-versie
+
 ## Copilot-versie 1.4.1 - 30 december 2026
 - Zelfde bronregels als de Claude-versie: de oorspronkelijke bron eerst, en sites die elkaar overnemen tellen als één
 - Bij elk feit staat de soort bron

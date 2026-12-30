@@ -1,6 +1,6 @@
 ---
 name: nieuws-bijsluiter
-description: Zet een eigen nieuwszender op waarbij elk bericht een feitelijke bijsluiter krijgt over echtheid, bevestigde feiten, beïnvloeding en wat ontbreekt. Gebruik bij "start mijn nieuwszender", "maak de editie van vandaag", "maak een bijsluiter bij dit artikel", "klopt dit bericht", "word ik hier beïnvloed", een factcheck van een nieuwsbericht, of als iemand onderwerpen, bronnen, model of diepgang van zijn zender wil wijzigen of zijn zender wil bijwerken naar de nieuwste versie.
+description: Zet een eigen nieuwszender op waarbij elk bericht een feitelijke bijsluiter krijgt over echtheid, bevestigde feiten, beïnvloeding en wat ontbreekt. Gebruik bij "start mijn nieuwszender", "maak de editie van vandaag", "maak een bijsluiter bij dit artikel", "klopt dit bericht", "zoek artikelen over", "word ik hier beïnvloed", een factcheck van een nieuwsbericht, of als iemand onderwerpen, bronnen, model of diepgang van zijn zender wil wijzigen of zijn zender wil bijwerken naar de nieuwste versie.
 ---
 
 # Nieuws met bijsluiter
@@ -16,6 +16,7 @@ Lees altijd eerst `references/methode.md`. Daar staan de regels voor de analyse 
 | Vraag | Doe |
 |---|---|
 | Eén artikel, post of appje controleren | A |
+| Artikelen over één onderwerp zoeken | A2 |
 | Een eigen zender opzetten | B |
 | Een nieuwe editie van een bestaande zender | C |
 | Analyse door een niet-Claude-model | D |
@@ -27,6 +28,16 @@ Lees altijd eerst `references/methode.md`. Daar staan de regels voor de analyse 
 1. Lees het hele bericht. Lukt dat niet, zeg dan welk deel je las.
 2. Volg de methode op de gekozen diepgang. Niets gekozen: standaard.
 3. Geef de bijsluiter in het gesprek: eerst het oordeel in één of twee zinnen, dan feiten met status en links, sturing, wat ontbreekt en één vraag aan de lezer.
+
+## A2. Zoeken op onderwerp
+
+1. Zoek hooguit vier artikelen over het onderwerp, tenzij de gebruiker een ander aantal noemt. Het nieuwste eerst: liefst van de laatste week, anders hooguit een half jaar oud. Noem de publicatiedatum.
+2. Kies verschillende bronnen en invalshoeken, ook artikelen die elkaar tegenspreken. Link naar het artikel zelf, nooit naar een overzichtspagina.
+3. Geef per artikel een eigen kop, een samenvatting van twee zinnen en een bijsluiter volgens A.
+4. Eindig met wat de artikelen gemeen hebben en waar ze elkaar tegenspreken, alleen als dat uit de feiten blijkt.
+5. Vind je niets bruikbaars, zeg dat. Zoek geen informatie over privépersonen die niet in het nieuws zijn.
+
+Heeft de gebruiker een zender, wijs dan ook op de knop **Onderwerp** boven het overzicht. Die doet hetzelfde op de pagina.
 
 ## B. Zender opzetten
 

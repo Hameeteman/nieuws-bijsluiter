@@ -87,6 +87,8 @@ Er is een aparte versie voor Copilot Cowork. Die geeft de bijsluiter en de achte
 3. Voeg het bestand toe en typ: `Installeer deze skill`.
 4. Begin daarna een nieuw gesprek en typ: `Gebruik de skill nieuws-bijsluiter. Maak een bijsluiter bij dit bericht:` en plak de tekst erbij.
 
+Heb je de skill al in Copilot? Voeg dan het nieuwe bestand toe en typ: `Vervang mijn skill nieuws-bijsluiter door deze versie`. Vraagt Copilot daarna om een bevestiging, typ dan `opslaan`. De huidige versie is 1.4.1.
+
 Je hebt toegang tot Cowork nodig, en het gebruik telt mee voor je Copilot-tegoed. De eerste versie is op 30 december 2026 in Cowork getest met één bericht met ingebouwde fouten. De verbeteringen van daarna zijn nog niet in Cowork getest. Alles staat open in de map [`copilot`](copilot/nieuws-bijsluiter).
 
 ## Een ander model dan Claude

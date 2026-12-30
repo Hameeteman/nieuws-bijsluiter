@@ -18,12 +18,24 @@ Kies de claims waar de kernboodschap op rust, niet de makkelijkste.
 - Media die hetzelfde persbericht of persbureau overnemen, zijn samen één bron.
 - Een ontkenning maakt een claim betwist, niet onwaar.
 - Zet één claim per regel. Een zin met twee claims splits je, zodat elke claim een eigen status krijgt.
-- Begin bij de oorspronkelijke bron: de wet, het besluit, het rapport of de meting. Een site die dat samenvat is tweede keus.
+- Begin bij de oorspronkelijke bron: de toezichthouder, de wet, het besluit, het rapport, de meting of bij techniek de handleiding van de fabrikant. Zoek daarna bij nieuwsredacties. Gebruik blogs, fansites en onbekende sites alleen als er niets beters is.
+- Sites die elkaar overnemen, tellen samen als één bron.
 - Geef hooguit drie links per feit: de sterkste eerst.
 - Schrijf de uitleg in eigen woorden. Wat je letterlijk overneemt, zet je tussen aanhalingstekens.
 - Open bij lopend nieuws en liveblogs de nieuwste versie en noem het tijdstip. Een waarneming van de ochtend zegt niets over de middag.
 - Reken sommen en gemiddelden na als dat kan.
 - Gebruik alleen links die je echt hebt gezien.
+
+### Soort bron
+Zet bij elk feit, ook in de achtergrond, welk soort bron eronder ligt. Kies de sterkste die je hebt.
+
+| Label | Wanneer |
+|---|---|
+| Officiële bron | Overheid, wet, rechter, toezichthouder of meetinstituut |
+| Nieuwsredactie | Een medium met een eigen redactie. Alle politieke kleuren tellen gelijk |
+| Overige bron, check zelf | Al het andere, zoals een bedrijf over zichzelf, een blog of een kleine site |
+
+Het artikel dat je controleert telt niet mee. Het label zegt wat voor bron het is, niet of het feit klopt. Rust een feit alleen op overige bronnen, zoek dan eerst verder naar een sterkere.
 
 ## 3. Sturing
 Scoor redactie en sprekers apart. Een krant kan een misleidende uitspraak netjes weergeven.
@@ -48,7 +60,7 @@ Eén vraag waarmee de lezer zelf verder denkt. Geen strikvraag en geen verborgen
 ## 6. Achtergrond
 Context die de lezer nodig heeft om het bericht te beoordelen, ook als die er niet in staat. Alleen pure feiten.
 
-Loop vier onderdelen na en geef elk een eigen kopje. Sla over wat niet speelt.
+Zoek vier onderdelen na elkaar uit, elk met een eigen zoekopdracht en een eigen kopje. Sla over wat niet speelt. Lukt een onderdeel niet, geef dan wat je wel vond en zeg welk onderdeel ontbreekt.
 
 1. **Begrippen en regelingen:** waar gaat het precies om, welke wet geldt, voor wie en hoeveel mensen. Bij "uitkeringen" leg je dus uit welke.
 2. **Techniek of werking:** welke systemen of processen spelen een rol, en wat is officieel bekend over de oorzaak.
@@ -60,6 +72,7 @@ Loop vier onderdelen na en geef elk een eigen kopje. Sla over wat niet speelt.
 - Zet bij een landelijk cijfer dat het niet het aantal getroffen mensen is.
 - Niet: aannames, verwachtingen, verklaringen, motieven, analyses of meningen, ook niet van experts.
 - Elk feit heeft twee verschillende, onafhankelijke sites, of één officiële bron over een eigen besluit of meting. Lukt dat niet, laat het weg.
+- Begin ook hier bij de oorspronkelijke bron en noem de soort bron, zie onderdeel 2.
 - Een beursstuk van een bedrijf telt niet als officiële bron, want het bedrijf spreekt daar over zichzelf.
 - Een uitspraak mag alleen als officieel besluit of standpunt: wie maakte wat op welke datum bekend.
 - Neem ook feiten op die een andere kant van het verhaal belichten.

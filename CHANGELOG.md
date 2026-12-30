@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## Copilot-versie 1.4.1 - 30 december 2026
+- Zelfde bronregels als de Claude-versie: de oorspronkelijke bron eerst, en sites die elkaar overnemen tellen als één
+- Bij elk feit staat de soort bron
+- De achtergrond wordt per onderdeel opgezocht
+
 ## 1.4.1 - 30 december 2026
 - Het versienummer staat onderaan de pagina
 - Uitleg om een bestaande zender bij te werken, met behoud van je berichten en keuzes

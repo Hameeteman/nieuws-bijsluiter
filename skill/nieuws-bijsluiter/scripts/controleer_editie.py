@@ -4,7 +4,7 @@ Gebruik: python3 controleer_editie.py editie.json"""
 import json, re, sys
 from urllib.parse import urlparse
 
-STATUS = {"bevestigd", "deels", "een_bron", "betwist", "onbewezen"}
+STATUS = {"bevestigd", "deels", "een_bron", "onjuist", "betwist", "onbewezen"}
 
 
 OFFICIEEL = re.compile(r"(^|\.)(gov|mil|gov\.[a-z]{2}|go\.[a-z]{2}|gouv\.fr|europa\.eu|overheid\.nl|rijksoverheid\.nl|officielebekendmakingen\.nl|eerstekamer\.nl|tweedekamer\.nl|rechtspraak\.nl|knmi\.nl|cbs\.nl|rivm\.nl|un\.org|who\.int)$")
@@ -68,6 +68,10 @@ def controleer(ed):
                 fouten.append(f"{n}: ongeldige bronlink bij '{c}'")
             if f.get("status") == "bevestigd" and len(hs - {"", host(b.get("url"))}) < 2:
                 fouten.append(f"{n}: 'bevestigd' zonder twee andere sites bij '{c}'")
+            anders = hs - {"", host(b.get("url"))}
+            officieel = any(OFFICIEEL.search(h) and not re.search(r"(^|\.)sec\.gov$", h) for h in anders)
+            if f.get("status") == "onjuist" and len(anders) < 2 and not officieel:
+                fouten.append(f"{n}: 'onjuist' zonder twee andere sites of officiële bron bij '{c}'")
         quotes = 0
         for s in a.get("signalen") or []:
             if s.get("van") not in ("redactie", "sprekers"):

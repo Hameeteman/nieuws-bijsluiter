@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## 1.2.0 - 30 december 2026
+- Nieuwe status `onjuist`, alleen met een officiële bron of twee andere sites
+- Eén claim per feit, de oorspronkelijke bron eerst en bij lopend nieuws de nieuwste versie
+- Aparte versie voor Microsoft Copilot Cowork
+
 ## 1.1.0 - 30 december 2026
 - Doorvragen in de achtergrond, met dezelfde regels voor feiten
 - Achtergrond in groepen: begrippen, techniek, partijen en wat eraan voorafging

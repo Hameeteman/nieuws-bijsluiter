@@ -4,7 +4,7 @@
 
 De AI analyseert, jij oordeelt.
 
-[Download de skill](https://github.com/Hameeteman/nieuws-bijsluiter/raw/main/nieuws-bijsluiter.skill) · [Bekijk het voorbeeld](https://hameeteman.github.io/nieuws-bijsluiter/) (met verzonnen berichten) · [Bronnenlijst](skill/nieuws-bijsluiter/references/bronnen.md)
+[Download de skill](https://github.com/Hameeteman/nieuws-bijsluiter/raw/main/nieuws-bijsluiter.skill) · [Versie voor Microsoft Copilot](#microsoft-copilot) · [Bekijk het voorbeeld](https://hameeteman.github.io/nieuws-bijsluiter/) (met verzonnen berichten) · [Bronnenlijst](skill/nieuws-bijsluiter/references/bronnen.md)
 
 ## Wat krijg je per bericht?
 
@@ -69,9 +69,20 @@ Voor een nieuwe editie vervang je alleen `docs/editie.json`.
 ### 3. In de App Store of Google Play
 Dat kan door de leesapp in te pakken met bijvoorbeeld [Capacitor](https://capacitorjs.com). Je hebt dan een ontwikkelaarsaccount nodig. Wil je ook analyses in die app, dan is een eigen server nodig die de API-sleutel bewaart en het gebruik begrenst. Zet een sleutel nooit in de app zelf.
 
+## Microsoft Copilot
+
+Er is een aparte versie voor Copilot Cowork. Die geeft de bijsluiter en de achtergrond als tekst in de chat. De website en de leesapp zitten er niet in.
+
+1. Download [`nieuws-bijsluiter-copilot.zip`](https://github.com/Hameeteman/nieuws-bijsluiter/raw/main/nieuws-bijsluiter-copilot.zip). Pak het bestand niet uit.
+2. Open Cowork in Microsoft 365 Copilot en begin een nieuw gesprek.
+3. Voeg het bestand toe en typ: `Installeer deze skill`.
+4. Begin daarna een nieuw gesprek en typ: `Gebruik de skill nieuws-bijsluiter. Maak een bijsluiter bij dit bericht:` en plak de tekst erbij.
+
+Je hebt toegang tot Cowork nodig, en het gebruik telt mee voor je Copilot-tegoed. De eerste versie is op 30 december 2026 in Cowork getest met één bericht met ingebouwde fouten. De verbeteringen van daarna zijn nog niet in Cowork getest. Alles staat open in de map [`copilot`](copilot/nieuws-bijsluiter).
+
 ## Een ander model dan Claude
 
-`scripts/analyse_ander_model.py` werkt met elke dienst die een OpenAI-achtige chat-API heeft, ook met een lokaal model. Dit script zoekt niet op het web en zet daarom geen enkel feit op "bevestigd".
+`scripts/analyse_ander_model.py` werkt met elke dienst die een OpenAI-achtige chat-API heeft, ook met een lokaal model. Dit script zoekt niet op het web en zet daarom geen enkel feit op "bevestigd" of "onjuist".
 
 ## Grenzen
 

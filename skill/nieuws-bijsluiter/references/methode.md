@@ -11,11 +11,15 @@ Kies de claims waar de kernboodschap op rust, niet de makkelijkste.
 | `bevestigd` | Minstens twee andere sites, onafhankelijk van elkaar, liefst met de oorspronkelijke bron erbij |
 | `deels` | De kern klopt, een detail niet. Zeg welk detail |
 | `een_bron` | Terug te voeren op één partij, ook als tien media het overnemen |
+| `onjuist` | Een officiële bron of twee onafhankelijke sites laten zien dat de claim niet klopt. Zeg wat wel klopt |
 | `betwist` | Bronnen spreken elkaar tegen, of het is een juridisch of moreel oordeel |
 | `onbewezen` | Beweerd zonder getal, bron of bewijs |
 
 - Media die hetzelfde persbericht of persbureau overnemen, zijn samen één bron.
 - Een ontkenning maakt een claim betwist, niet onwaar.
+- Zet één claim per feit. Een zin met twee claims splits je, zodat elke claim een eigen status krijgt.
+- Begin bij de oorspronkelijke bron: de wet, het besluit, het rapport of de meting. Een site die dat samenvat is tweede keus.
+- Open bij lopend nieuws en liveblogs de nieuwste versie en noem het tijdstip. Een waarneming van de ochtend zegt niets over de middag.
 - Reken sommen en gemiddelden na als dat kan.
 - Gebruik alleen links die je echt hebt gezien.
 

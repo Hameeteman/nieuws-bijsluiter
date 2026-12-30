@@ -132,7 +132,7 @@
    "thema": "Regio",
    "titel": "Zwembad blijft open na steun van provincie",
    "samenvatting": "De provincie Voorbeeld betaalt mee aan het zwembad. Daardoor blijft het tot 2030 open.",
-   "bericht": "Zwembad De Plons blijft tot 2030 open. De provincie Voorbeeld draagt jaarlijks bij aan de kosten.\n\nDe gemeente had de sluiting al aangekondigd.",
+   "bericht": "Zwembad De Plons blijft tot 2030 open. De provincie Voorbeeld draagt jaarlijks bij aan de kosten. Het zou het enige zwembad van de provincie zijn.\n\nDe gemeente had de sluiting al aangekondigd.",
    "bron": "Radio Voorbeeld",
    "auteur": "Redactie",
    "datum": "4 januari 2027",
@@ -195,6 +195,21 @@
        {
         "naam": "Voorbeeldstad",
         "url": "https://example.com/brug"
+       }
+      ]
+     },
+     {
+      "claim": "Dit is het enige zwembad van de provincie.",
+      "status": "onjuist",
+      "uitleg": "De gemeente en een rapport noemen er nog twee.",
+      "bronnen": [
+       {
+        "naam": "Gemeente (voorbeeld)",
+        "url": "https://example.com/zwembaden"
+       },
+       {
+        "naam": "Rapport (voorbeeld)",
+        "url": "https://example.org/zwembaden"
        }
       ]
      }

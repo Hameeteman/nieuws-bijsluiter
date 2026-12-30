@@ -89,7 +89,7 @@ Er is een aparte versie voor Copilot Cowork. Die geeft de bijsluiter en de achte
 
 Heb je de skill al in Copilot? Voeg dan het nieuwe bestand toe en typ: `Vervang mijn skill nieuws-bijsluiter door deze versie`. Vraagt Copilot daarna om een bevestiging, typ dan `opslaan`. De huidige versie is 1.4.1.
 
-Je hebt toegang tot Cowork nodig, en het gebruik telt mee voor je Copilot-tegoed. De eerste versie is op 30 december 2026 in Cowork getest met één bericht met ingebouwde fouten. De verbeteringen van daarna zijn nog niet in Cowork getest. Alles staat open in de map [`copilot`](copilot/nieuws-bijsluiter).
+Je hebt toegang tot Cowork nodig, en het gebruik telt mee voor je Copilot-tegoed. De skill is op 30 december 2026 in Cowork getest met een bericht vol ingebouwde fouten. Na die test zijn de regels voor bronnen en achtergrond aangescherpt. Alles staat open in de map [`copilot`](copilot/nieuws-bijsluiter).
 
 ## Een ander model dan Claude
 

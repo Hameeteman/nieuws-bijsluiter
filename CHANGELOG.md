@@ -1,5 +1,9 @@
 # Wijzigingen
 
+## 1.9.0 - 31 december 2026
+- Gezochte onderwerpen staan in een eigen rij, "Mijn onderwerpen". Met het kruisje verwijder je een onderwerp, met "Zet terug" haal je het laatste weer terug
+- Haal je veel nieuws op, dan verdwijnt gewoon nieuws eerder dan je eigen onderwerpen en geplakte artikelen
+
 ## 1.8.0 - 31 december 2026
 - Zelf een bericht controleren: ook daar staat nu de knop Achtergrond, met dezelfde feitenregels en de mogelijkheid om door te vragen
 - Je kunt de achtergrond al laten zoeken terwijl de bijsluiter nog wordt gemaakt

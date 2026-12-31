@@ -42,7 +42,7 @@ Typ bijvoorbeeld:
 - `Maak elke ochtend om 7 uur een nieuwe editie`
 - `Wat verbruikt mijn zender?`
 
-Op je zender zelf tik je op **Onderwerp** om artikelen over een eigen onderwerp te zoeken.
+Op je zender zelf tik je op **Onderwerp** om artikelen over een eigen onderwerp te zoeken. Ze komen onder **Mijn onderwerpen** te staan. Met het kruisje verwijder je een onderwerp weer.
 
 Ophalen en analyseren gebruikt je eigen Claude-tegoed.
 

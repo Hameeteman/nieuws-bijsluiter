@@ -39,7 +39,7 @@ Lees altijd eerst `references/methode.md`. Daar staan de regels voor de analyse 
 4. Eindig met wat de artikelen gemeen hebben en waar ze elkaar tegenspreken, alleen als dat uit de feiten blijkt.
 5. Vind je niets bruikbaars, zeg dat. Zoek geen informatie over privépersonen die niet in het nieuws zijn.
 
-Heeft de gebruiker een zender, wijs dan ook op de knop **Onderwerp** boven het overzicht. Die doet hetzelfde op de pagina.
+Heeft de gebruiker een zender, wijs dan ook op de knop **Onderwerp** boven het overzicht. Die doet hetzelfde op de pagina. Gezochte onderwerpen staan daar onder **Mijn onderwerpen** en verdwijnen met het kruisje erachter.
 
 ## B. Zender opzetten
 

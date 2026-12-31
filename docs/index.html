@@ -107,7 +107,7 @@ fieldset{border:0;padding:0;margin:0}legend{font-size:14px;font-weight:700;paddi
 <div class="knop" style="margin:0"><button class="go" id="zgo">Haal mijn nieuws op</button><button type="button" id="zstop" hidden>Stop</button></div><p class="stat" id="zstat" role="status" style="margin:0"></p></form></div></section>
 
 <section class="wit" id="controleren"><div class="in"><h2>Zelf een bericht controleren</h2>
-<p class="i">Plak een artikel, appje of post. Alleen een link plakken werkt niet: Claude kan die hier niet openen. Zet er geen privégegevens in, want zoektermen kunnen naar een zoekmachine gaan.</p>
+<p class="i">Plak een artikel, appje of post. Je krijgt een bijsluiter en kunt de achtergrond laten opzoeken. Alleen een link plakken werkt niet: Claude kan die hier niet openen. Zet er geen privégegevens in, want zoektermen kunnen naar een zoekmachine gaan.</p>
 <form id="fc"><label class="f" for="ctekst">Tekst<textarea id="ctekst" maxlength="20000"></textarea></label>
 <div class="knop" style="margin:0"><button class="go" id="cgo">Maak een bijsluiter</button><button type="button" id="cstop" hidden>Stop</button></div><p class="stat" id="cstat" role="status" style="margin:0"></p></form><div id="cuit"></div></div></section>
 
@@ -124,7 +124,7 @@ footer{background:var(--red);color:#fff}footer .in{padding-block:26px;font-size:
 <div><h3>Bronnen die Claude niet kan openen</h3><p>Sommige sites, zoals die van FD en NRC, mag Claude niet openen. Daar zoeken we geen omweg voor. Heb je een abonnement, dan kun je een artikel zelf plakken voor je eigen analyse.</p></div>
 <div><h3>Wat dit niet is</h3><ul><li>Geen waarheidscijfer. ‘Eén bron’ betekent niet dat iets onwaar is.</li><li>Geen oordeel over bedoelingen. We beoordelen tekst, geen journalisten.</li><li>Geen controle van foto’s, video of geluid.</li><li>Geen eindoordeel: ook een taalmodel maakt fouten en heeft voorkeuren. Laat een tweede model kijken en klik de bronnen aan.</li></ul></div></div></section>
 </main>
-<footer><div class="in"><p>De AI analyseert, jij oordeelt. Samenvattingen zijn in eigen woorden geschreven; het volledige artikel lees je bij de bron.</p><p style="margin-top:10px">Bijsluiter versie 1.7.0. <a href="https://github.com/Hameeteman/nieuws-bijsluiter#bijwerken" target="_blank" rel="noopener" style="color:#fff">Zelf gebruiken of bijwerken</a></p></div></footer>
+<footer><div class="in"><p>De AI analyseert, jij oordeelt. Samenvattingen zijn in eigen woorden geschreven; het volledige artikel lees je bij de bron.</p><p style="margin-top:10px">Bijsluiter versie 1.8.0. <a href="https://github.com/Hameeteman/nieuws-bijsluiter#bijwerken" target="_blank" rel="noopener" style="color:#fff">Zelf gebruiken of bijwerken</a></p></div></footer>
 
 <script>
 {
@@ -143,6 +143,7 @@ let ed=null;
 let S={model:'claude-opus-5-6',diepte:'standaard',znaam:'',zonder:'Nederland, Europa, AI en technologie',zbron:['NOS','Teletekst','BNR','Reuters','AP','Euronews'],kies:'keuze',ptitel:'',ptekst:'',zextra:'',zaantal:'4',ctekst:'',mijn:null,gebruikt:false,extra:{},achter:{},door:{}};
 const inst0=Object.fromEntries(['model','diepte','znaam','zonder','zbron','zextra','zaantal'].map(k=>[k,S[k]]));
 try{S={...S,...JSON.parse(wis(localStorage.getItem('bijsluiter1')||'{}'))}}catch{}
+for(const o of[S.extra,S.achter,S.door])for(const k of Object.keys(o||{}))if(k.startsWith('eigen'))delete o[k];
 const INST=['model','diepte','znaam','zonder','zbron','zextra','zaantal'],inst=()=>Object.fromEntries(INST.map(k=>[k,S[k]])),DEF=JSON.stringify(inst0);
 /* geplakte artikelen gaan nooit mee: die blijven in deze browser */
 const nws=()=>{const M=lijst(S.mijn?.berichten).filter(b=>!b.tekst),ids=new Set([...M,...lijst(ed?.berichten)].map(b=>b.id)),op=o=>Object.fromEntries(Object.entries(o||{}).filter(([k])=>ids.has(k))),x={gebruikt:!!S.gebruikt,mijn:S.mijn?{datum:S.mijn.datum,berichten:M}:null,extra:op(S.extra),achter:op(S.achter),door:op(S.door)};for(const k of['door','achter','extra'])if(new Blob([JSON.stringify(x)]).size>220000)x[k]={};while(x.mijn?.berichten.length>1&&new Blob([JSON.stringify(x)]).size>220000)x.mijn.berichten.pop();return JSON.stringify(x)};
@@ -268,7 +269,8 @@ function teken(){
  const zk=thema!=='Alles'&&V.some(b=>b.zoek===thema)&&!LEES,nuz=JSON.stringify([S.kies,thema]);if(nuz!==vorig){vorig=nuz;toonN=10}
  $('lijst').innerHTML=(zk?`<div class="zkop"><p>Artikelen over <b>${esc(thema)}</b>. Ze blijven staan tot je ze verwijdert.</p><div class="knop">${zc?'':`<button data-zm="${esc(thema)}">Zoek meer</button>`}<button data-zw="${esc(thema)}">Verwijder</button></div></div>`:'')+V.slice(0,toonN).map(b=>{try{const a=nu(b);return`<article class="art" id="b-${esc(b.id)}"><div class="top"><div><h3>${esc(b.titel)}</h3><p class="sum">${esc(b.samenvatting)}</p><p class="by">${by(b)}</p>${S.kies==='keuze'&&b.keuze?`<p class="keus">Gekozen: ${esc(b.keuze.replace(/^\p{Lu}(?=\p{Ll})/u,c=>c.toLowerCase()))}</p>`:''}${knop(b)}</div>${a?`<div class="kant">${caps(a)}<b>${aantal(a)}</b>${meter('Sturing redactie',a.sturing.redactie)}${meter('Sturing sprekers',a.sturing.sprekers)}</div>`:`<div class="kant"><button class="go" data-an="${esc(b.id)}" ${bezig[b.id]?'disabled':''}>Maak een bijsluiter</button><p class="stat" data-st="${esc(b.id)}">${esc(stat[b.id]||'')}</p></div>`}</div>${lees[b.id]?verhaal(b):''}${acht[b.id]?achter(b):''}${open[b.id]?blad(b):''}</article>`}catch{return`<article class="art"><h3>${esc(b.titel)}</h3><p>Dit bericht kan niet goed worden getoond. ${host(b.url)?lnk(b.url,'Lees het bij de bron'):''}</p></article>`}}).join('')+(V.length>toonN?`<div class="meerb"><button data-meer="1">Toon meer berichten (${V.length-toonN})</button></div>`:'');
 }
-const tekenEigen=()=>{$('cuit').innerHTML=eigen&&nu(eigen)?`<div class="kant" style="margin-top:24px">${caps(nu(eigen))}<b>${aantal(nu(eigen))}</b></div>${blad(eigen)}`:''};
+/* zelf gecontroleerd bericht: dezelfde knoppen als bij een artikel. Achtergrond kan al terwijl de bijsluiter nog loopt */
+const tekenEigen=()=>{const b=eigen,a=b&&nu(b);$('cuit').innerHTML=b?`${a?`<div class="kant" style="margin-top:24px">${caps(a)}<b>${aantal(a)}</b></div>`:''}<div class="knop" style="margin-top:20px">${twist(b,'acht',acht[b.id],'Achtergrond')}${a?twist(b,'open',open[b.id],'Bijsluiter'):''}</div>${acht[b.id]?achter(b):''}${a&&open[b.id]?blad(b):''}`:''};
 const her=()=>{teken();tekenEigen()};
 const zeg=(id,t)=>{stat[id]=t;document.querySelectorAll('[data-st]').forEach(e=>{if(e.dataset.st===id)e.textContent=t})};
 
@@ -414,8 +416,8 @@ $('fp').addEventListener('submit',e=>{e.preventDefault();const t=S.ptekst.trim()
  voeg([b]);S.ptekst=S.ptitel='';$('ptekst').value=$('ptitel').value='';$('pstat').textContent='';bewaar();teken();document.getElementById('b-'+b.id)?.scrollIntoView();analyseer(vind(b.id))});
 $('fz').addEventListener('submit',e=>{e.preventDefault();haal()});$('zstop').onclick=()=>zc?.abort();$('cstop').onclick=()=>eigen&&bezig[eigen.id]?.abort();
 $('fc').addEventListener('submit',async e=>{e.preventDefault();const t=S.ctekst.trim();if(t.length<80||/^https?:\/\/\S+$/.test(t)){$('cstat').textContent='Plak de tekst van het bericht zelf, minstens een paar zinnen.';return}
- if(eigen&&bezig[eigen.id])return;if(eigen)delete S.extra[eigen.id];
- eigen={id:'eigen'+Date.now(),titel:t.slice(0,80),tekst:t};$('cgo').disabled=true;$('cstop').hidden=false;
+ if(eigen&&bezig[eigen.id])return;if(eigen){for(const z of['a_','d_'])bezig[z+eigen.id]?.abort();for(const o of[S.extra,S.achter,S.door])delete o[eigen.id]}
+ eigen={id:'eigen'+Date.now(),titel:t.split('\n')[0].slice(0,80),bron:'onbekend, door de lezer geplakt',datum:'',tekst:t};$('cgo').disabled=true;$('cstop').hidden=false;
  const iv=setInterval(()=>{$('cstat').textContent=stat[eigen.id]||''},400),f=await analyseer(eigen);clearInterval(iv);$('cstat').textContent=f||'';$('cgo').disabled=false;$('cstop').hidden=true});
 document.addEventListener('click',async e=>{const k=e.target.closest('button');if(!k)return;const d=k.dataset;
  if(d.br){S.zbron=S.zbron.includes(d.br)?S.zbron.filter(x=>x!==d.br):[...S.zbron,d.br];bewaar();tb();teken();$('zbron').querySelector(`[data-br="${CSS.escape(d.br)}"]`)?.focus()}
@@ -429,9 +431,9 @@ document.addEventListener('click',async e=>{const k=e.target.closest('button');i
  if(d.src){const k=Array.isArray(S.kies)?S.kies:[];S.kies=k.includes(d.src)?k.filter(x=>x!==d.src):[...k,d.src];if(!S.kies.length)S.kies='keuze';thema='Alles';kmeld='';bewaar();teken();document.querySelector(`[data-src="${CSS.escape(d.src)}"]`)?.focus({preventScroll:true})}
  if(k.id==='kgo')haal(Array.isArray(S.kies)?S.kies.filter(x=>!DICHT.has(x)&&x!=='Teletekst'):undefined);if(d.zst)zc?.abort();
  if(d.weg){S.mijn.berichten=S.mijn.berichten.filter(b=>b.id!==d.weg);delete S.extra[d.weg];delete S.achter[d.weg];delete S.door[d.weg];bewaar();teken()}if(d.th){thema=d.th;teken()}
- for(const[w,o]of[['open',open],['lees',lees],['acht',acht]])if(d[w]){o[d[w]]=!o[d[w]];teken();document.querySelector(`[data-${w}="${CSS.escape(d[w])}"]`)?.focus({preventScroll:true})}
+ for(const[w,o]of[['open',open],['lees',lees],['acht',acht]])if(d[w]){o[d[w]]=!o[d[w]];her();document.querySelector(`[data-${w}="${CSS.escape(d[w])}"]`)?.focus({preventScroll:true})}
  if(d.acht&&acht[d.acht]){const b=vind(d.acht);b&&!heeftA(b)&&haalAchter(b)}if(d.za){const b=vind(d.za);b&&haalAchter(b)}
- if(d.tip){const b=vind(d.id);b&&vraagDoor(b,d.tip)}if(d.dweg){S.door[d.id]=lijst(S.door[d.id]).filter((_,i)=>i!==+d.dweg);bewaar();teken()}
+ if(d.tip){const b=vind(d.id);b&&vraagDoor(b,d.tip)}if(d.dweg){S.door[d.id]=lijst(S.door[d.id]).filter((_,i)=>i!==+d.dweg);bewaar();her()}
  if(d.tab){tab[d.id]=+d.tab;her()}if(d.an){const b=vind(d.an);b&&analyseer(b)}if(d.stop)bezig[d.stop]?.abort();
  if(d.kop){const b=vind(d.kop),a=nu(b);const t=`${b.titel}\n${b.url||''}\n\n${a.oordeel}\n\n${a.feiten.map(f=>`${ST[f.status][1]}: ${f.claim} ${f.uitleg}`).join('\n')}\n\nSturing redactie: ${NIV[a.sturing.redactie]}, sprekers: ${NIV[a.sturing.sprekers]}\n${a.signalen.map(s=>`- ${s.techniek}: ${s.uitleg}`).join('\n')}\n\nAI-analyse door ${naam(a.model)}. Controleer zelf de bronnen.`;try{await navigator.clipboard.writeText(t);zeg(b.id,'Gekopieerd.')}catch{zeg(b.id,'Kopiëren lukt hier niet.')}}
  if(d.na&&DB){const p='nagekeken/'+ed.id+'_'+d.na;k.disabled=true;try{na[ed.id+'_'+d.na]?await DB.doc(p).delete():await DB.doc(p).set({op:new Date().toLocaleDateString('nl-NL',{day:'numeric',month:'long',year:'numeric'})})}catch{zeg(d.na,'Opslaan is niet gelukt.')}k.disabled=false}

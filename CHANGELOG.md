@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## 1.8.0 - 31 december 2026
+- Zelf een bericht controleren: ook daar staat nu de knop Achtergrond, met dezelfde feitenregels en de mogelijkheid om door te vragen
+- Je kunt de achtergrond al laten zoeken terwijl de bijsluiter nog wordt gemaakt
+- De skill biedt na een bijsluiter in het gesprek ook de achtergrond aan. Dat geldt ook voor de Copilot-versie (1.6.0)
+
 ## 1.7.0 - 31 december 2026
 - Je zender houdt op de achtergrond bij hoeveel hij Claude gebruikt: per dag, soort werk, onderwerp en bericht. Vraag in Claude: "Wat verbruikt mijn zender?"
 - Het overzicht staat niet op de pagina en is alleen voor jezelf te lezen

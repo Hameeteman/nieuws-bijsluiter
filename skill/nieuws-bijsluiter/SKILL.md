@@ -29,6 +29,7 @@ Lees altijd eerst `references/methode.md`. Daar staan de regels voor de analyse 
 1. Lees het hele bericht. Lukt dat niet, zeg dan welk deel je las.
 2. Volg de methode op de gekozen diepgang. Niets gekozen: standaard.
 3. Geef de bijsluiter in het gesprek: eerst het oordeel in één of twee zinnen, dan feiten met status en links, sturing, wat ontbreekt en één vraag aan de lezer.
+4. Vraagt de gebruiker meteen om achtergrond, geef die er dan onder volgens onderdeel 6 van de methode, met drie vervolgvragen. Vraagt hij er niet om, sluit dan af met: "Zal ik de achtergrond erbij zoeken?" Dit geldt voor elk bericht, ook als de gebruiker de tekst zelf plakte.
 
 ## A2. Zoeken op onderwerp
 

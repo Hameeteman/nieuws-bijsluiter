@@ -31,7 +31,7 @@ Lees eerst `references/methode.md`. Daar staan de regels voor feiten, sturing en
 
 **Vraag aan jou:** één vraag om zelf verder te denken.
 
-Sluit af met: "AI-analyse, nog niet door een mens nagekeken."
+Sluit af met: "AI-analyse, nog niet door een mens nagekeken." Vraag daarna: "Zal ik de achtergrond erbij zoeken?" Vroeg de gebruiker al om achtergrond, geef die dan meteen. Dit geldt ook voor een bericht dat de gebruiker zelf plakte.
 
 ## Achtergrond en doorvragen
 
@@ -68,4 +68,4 @@ Vraag in één keer naar onderwerpen, bronnen en aantal, als die ontbreken. Lees
 
 ## Versie
 
-Dit is versie 1.5.0 voor Copilot. Noem die alleen als de gebruiker ernaar vraagt. De nieuwste versie staat op https://github.com/Hameeteman/nieuws-bijsluiter.
+Dit is versie 1.6.0 voor Copilot. Noem die alleen als de gebruiker ernaar vraagt. De nieuwste versie staat op https://github.com/Hameeteman/nieuws-bijsluiter.

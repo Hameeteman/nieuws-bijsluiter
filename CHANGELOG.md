@@ -1,5 +1,11 @@
 # Wijzigingen
 
+## 1.5.1 - 31 december 2026
+- Veel sneller bij een lange lijst berichten: de pagina kon zo traag worden dat hij leek vast te lopen
+- Knop om ontbrekende bijsluiters af te maken, bijvoorbeeld na een onderbreking
+- Antwoordt Claude niet meer, dan stopt de pagina zelf met een duidelijke melding
+- Lange lijsten tonen tien berichten tegelijk
+
 ## 1.5.0 - 30 december 2026
 - Zoeken op een eigen onderwerp: Claude zoekt artikelen en maakt bij elk artikel een bijsluiter. Ze blijven staan tot je ze verwijdert
 - Dezelfde mogelijkheid in de Copilot-versie

@@ -5,10 +5,11 @@ Omgevingsvariabelen:
   BIJSLUITER_API_URL    volledig adres, bijvoorbeeld http://localhost:11434/v1/chat/completions
   BIJSLUITER_API_MODEL  naam van het model
   BIJSLUITER_API_KEY    sleutel (leeg laten bij een lokaal model)
+  BIJSLUITER_VERBRUIK   bestand voor het verbruik (standaard verbruik.jsonl, leeg = niet bijhouden)
 
 Gebruik: python3 analyse_ander_model.py bericht.txt [kort|standaard|diep] > analyse.json
 Dit script zoekt niet op het web en zet daarom geen feit op 'bevestigd' of 'onjuist'."""
-import json, os, pathlib, sys, urllib.request
+import datetime, json, os, pathlib, sys, time, urllib.request
 
 if len(sys.argv) < 2:
     sys.exit(__doc__)
@@ -30,8 +31,22 @@ kop = {"Content-Type": "application/json"}
 if os.environ.get("BIJSLUITER_API_KEY"):
     kop["Authorization"] = "Bearer " + os.environ["BIJSLUITER_API_KEY"]
 req = urllib.request.Request(url, json.dumps({"model": model, "messages": [{"role": "user", "content": opdracht}]}).encode(), kop)
+begin = time.time()
 with urllib.request.urlopen(req, timeout=300) as r:
-    antwoord = json.load(r)["choices"][0]["message"]["content"]
+    reactie = json.load(r)
+antwoord = reactie["choices"][0]["message"]["content"]
+logboek = os.environ.get("BIJSLUITER_VERBRUIK", "verbruik.jsonl")
+if logboek:
+    nu, gebruik = datetime.datetime.now(), reactie.get("usage") or {}
+    rij = {"dag": nu.date().isoformat(), "u": nu.strftime("%H:%M"), "soort": "bijsluiter via ander model", "titel": pathlib.Path(sys.argv[1]).name,
+           "model": model, "in": len(opdracht), "uit": len(antwoord), "s": round(time.time() - begin), "af": "ok"}
+    if isinstance(gebruik.get("prompt_tokens"), int):
+        rij.update(tokens_in=gebruik["prompt_tokens"], tokens_uit=gebruik.get("completion_tokens") or 0)
+    try:
+        with open(logboek, "a", encoding="utf-8") as f:
+            f.write(json.dumps(rij, ensure_ascii=False) + "\n")
+    except OSError as e:
+        print(f"Verbruik niet opgeslagen: {e}", file=sys.stderr)
 try:
     a = json.loads(antwoord[antwoord.index("{"):antwoord.rindex("}") + 1])
 except ValueError:

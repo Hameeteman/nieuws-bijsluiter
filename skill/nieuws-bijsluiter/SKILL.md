@@ -1,6 +1,6 @@
 ---
 name: nieuws-bijsluiter
-description: Zet een eigen nieuwszender op waarbij elk bericht een feitelijke bijsluiter krijgt over echtheid, bevestigde feiten, beïnvloeding en wat ontbreekt. Gebruik bij "start mijn nieuwszender", "maak de editie van vandaag", "maak een bijsluiter bij dit artikel", "klopt dit bericht", "zoek artikelen over", "word ik hier beïnvloed", een factcheck van een nieuwsbericht, of als iemand onderwerpen, bronnen, model of diepgang van zijn zender wil wijzigen of zijn zender wil bijwerken naar de nieuwste versie.
+description: Zet een eigen nieuwszender op waarbij elk bericht een feitelijke bijsluiter krijgt over echtheid, bevestigde feiten, beïnvloeding en wat ontbreekt. Gebruik bij "start mijn nieuwszender", "maak de editie van vandaag", "maak een bijsluiter bij dit artikel", "klopt dit bericht", "zoek artikelen over", "word ik hier beïnvloed", een factcheck van een nieuwsbericht, of als iemand onderwerpen, bronnen, model of diepgang van zijn zender wil wijzigen, zijn zender wil bijwerken naar de nieuwste versie, of wil weten wat zijn zender verbruikt.
 ---
 
 # Nieuws met bijsluiter
@@ -22,6 +22,7 @@ Lees altijd eerst `references/methode.md`. Daar staan de regels voor de analyse 
 | Analyse door een niet-Claude-model | D |
 | Een app voor op de telefoon | E |
 | Een bestaande zender naar de nieuwste versie | F |
+| Wat verbruikt of kost mijn zender | G |
 
 ## A. Eén bericht
 
@@ -92,6 +93,19 @@ De pagina van een bestaande zender verandert niet vanzelf als de skill een nieuw
 2. Neem uit de huidige pagina over: de naam in `<title>`, in `.logo` en in de meta-omschrijving, en de standaardwaarden in `S={...}`. Zet die in een kopie van de nieuwe `assets/index.html`.
 3. Vervang alleen `index.html` in hetzelfde artifact. Laat `editie.json`, de database en het delen zoals ze zijn. Zo blijven berichten, keuzes en de link bewaard.
 4. Heeft de gebruiker zelf iets aan de pagina veranderd, zeg dan wat er verloren gaat en wacht op een ja.
+
+## G. Verbruik
+
+De pagina houdt vanaf versie 1.7.0 bij hoeveel werk Claude doet: per dag, soort werk, onderwerp en bericht. Lezers zien dat overzicht niet op de pagina. De telling staat in het afgeschermde deel van de database van de lezer zelf, `data/users/<id van de gebruiker>/lists/verbruik`.
+
+1. Lees alle documenten uit die lijst van het artifact, volgende pagina's inbegrepen, en bewaar ze in een bestand. Je ziet alleen het verbruik van de gebruiker zelf, niet dat van andere lezers.
+2. Draai `python3 scripts/verbruik.py bestand`. Voeg `verbruik.jsonl` toe als de gebruiker ook met een ander model werkt. Met `--dagen 7` beperk je de periode.
+3. Geef eerst het totaal en wat het meest verbruikt. Toon daarna de tabel waar de gebruiker om vroeg.
+4. Zeg altijd dat tokens van de pagina geschat zijn uit de tekstlengte, zonder denkwerk en gelezen zoekresultaten, en dat het echte verbruik hoger ligt. Noem alleen een bedrag als de gebruiker erom vraagt. Zoek dan de actuele prijs op en gebruik `--prijs`. Een abonnement rekent niet per keer af.
+5. Edities die jij als skill of geplande taak maakt, staan niet in deze telling.
+6. Stel gerust besparingen voor, zoals een kortere diepgang of een lichter model, maar wijzig niets zonder ja.
+
+Zet dit overzicht nooit op de pagina zelf en deel het niet in een gedeelde editie: titels en onderwerpen laten zien wat iemand leest.
 
 ## Grenzen
 

@@ -40,10 +40,22 @@ Typ bijvoorbeeld:
 - `Maak een bijsluiter bij dit artikel` en plak de tekst erbij
 - `Voeg Omroep Brabant en Teletekst toe aan mijn bronnen`
 - `Maak elke ochtend om 7 uur een nieuwe editie`
+- `Wat verbruikt mijn zender?`
 
 Op je zender zelf tik je op **Onderwerp** om artikelen over een eigen onderwerp te zoeken.
 
 Ophalen en analyseren gebruikt je eigen Claude-tegoed.
+
+### Wat verbruikt je zender?
+
+Je zender houdt op de achtergrond bij wat Claude doet: per dag, soort werk, onderwerp en bericht. Dat staat niet op de pagina. Vraag het in Claude met `Wat verbruikt mijn zender?` en de link van je zender. Je krijgt dan een overzicht met opdrachten, minuten en geschatte tokens.
+
+- **Alleen voor jou.** Deel je de zender, dan ziet niemand jouw verbruik en zie jij dat van anderen niet. Van zelf geplakte artikelen bewaart de telling geen titel.
+- **Een schatting.** Claude geeft de pagina geen echte tokenaantallen. De telling gaat uit van de tekstlengte, zonder denkwerk en gelezen zoekresultaten. Het echte verbruik ligt hoger.
+- **Edities uit een gesprek of geplande taak** tellen niet mee.
+- **Werk je met een eigen API**, dan bewaart `analyse_ander_model.py` de echte aantallen in `verbruik.jsonl`.
+
+Dit werkt in de Claude-versie, niet in Copilot.
 
 ## Bijwerken
 

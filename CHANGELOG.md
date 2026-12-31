@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## 1.7.0 - 31 december 2026
+- Je zender houdt op de achtergrond bij hoeveel hij Claude gebruikt: per dag, soort werk, onderwerp en bericht. Vraag in Claude: "Wat verbruikt mijn zender?"
+- Het overzicht staat niet op de pagina en is alleen voor jezelf te lezen
+- Tokens zijn een schatting uit de tekstlengte, want Claude geeft de pagina geen echte aantallen. Met een eigen API worden ze wel gemeten
+
 ## 1.6.0 - 31 december 2026
 - Bovenaan staan de drie belangrijkste berichten, compact en aan te tikken. Het grote blok met één bericht is weg
 - De keuze voor model en diepgang staat onder "Mijn zender"

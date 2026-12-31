@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## 1.6.0 - 31 december 2026
+- Bovenaan staan de drie belangrijkste berichten, compact en aan te tikken. Het grote blok met één bericht is weg
+- De keuze voor model en diepgang staat onder "Mijn zender"
+- Gezochte onderwerpen staan na het nieuws van vandaag
+
 ## 1.5.1 - 31 december 2026
 - Veel sneller bij een lange lijst berichten: de pagina kon zo traag worden dat hij leek vast te lopen
 - Knop om ontbrekende bijsluiters af te maken, bijvoorbeeld na een onderbreking

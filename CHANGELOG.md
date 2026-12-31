@@ -1,5 +1,8 @@
 # Wijzigingen
 
+## 1.9.1 - 31 december 2026
+- Ook de items in de themarij hebben een kruisje. Je haalt er de berichten van dat thema mee weg, en ze komen niet terug als je vers nieuws ophaalt
+
 ## 1.9.0 - 31 december 2026
 - Gezochte onderwerpen staan in een eigen rij, "Mijn onderwerpen". Met het kruisje verwijder je een onderwerp, met "Zet terug" haal je het laatste weer terug
 - Haal je veel nieuws op, dan verdwijnt gewoon nieuws eerder dan je eigen onderwerpen en geplakte artikelen

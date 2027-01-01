@@ -16,6 +16,21 @@ De AI analyseert, jij oordeelt.
 
 Je kiest zelf je onderwerpen, je bronnen, het Claude-model en hoe uitgebreid de analyse is.
 
+## Nieuw: de News Index (proef)
+
+Eén scherm met de hoofdpunten van jouw onderwerpen, zoals je vroeger door teletekst bladerde. [Probeer het voorbeeld](https://hameeteman.github.io/nieuws-bijsluiter/) in je browser. De berichten daarin zijn verzonnen.
+
+- **Achter elke kop** staan het aantal bronnen en drie blokjes. De blokjes zijn een snelle schatting door AI van hoe sterk de redactie je een kant op stuurt. Ze zeggen niet of het nieuws klopt.
+- **Tik op een kop** voor het bericht, de bijsluiter en de achtergrond. Die worden pas gemaakt als je erop tikt.
+- **Verberg koppen met drie blokjes** als je die liever niet ziet. Je ziet altijd hoeveel er verborgen zijn.
+- **Verversen** doe je zelf met een knop, of je laat Claude het op vaste tijden doen: `Ververs mijn News Index elke dag om 7, 12 en 18 uur`.
+
+De News Index is nog in ontwikkeling. [Vertel wat er beter kan](https://github.com/Hameeteman/nieuws-bijsluiter/issues). Hij werkt in de Claude-versie.
+
+**Werk je met Microsoft Copilot?** Daar krijg je de bijsluiter en de achtergrond in je chat, zonder News Index. Ook die controles worden steeds verder aangescherpt. [Zo installeer je de Copilot-versie](#microsoft-copilot).
+
+Er wordt ook gewerkt aan een app voor Android en iPhone. Eerst wordt het concept verder getest.
+
 ## Installeren
 
 Je hebt een Claude-account nodig. Skills werken op elk abonnement, ook gratis. Doe de installatie op een computer.
@@ -41,6 +56,7 @@ Typ bijvoorbeeld:
 - `Voeg Omroep Brabant en Teletekst toe aan mijn bronnen`
 - `Maak elke ochtend om 7 uur een nieuwe editie`
 - `Wat verbruikt mijn zender?`
+- `Ververs mijn News Index`
 
 Op je zender zelf tik je op **Onderwerp** om artikelen over een eigen onderwerp te zoeken. Ze komen onder **Mijn onderwerpen** te staan. Met het kruisje verwijder je een onderwerp weer. Dat werkt ook bij de thema's in de rij daaronder.
 

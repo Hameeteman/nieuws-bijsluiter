@@ -78,6 +78,17 @@ Loop vier onderdelen na en geef elk een eigen `groep`. Sla over wat niet speelt.
 
 Zijn er minder controleerbare claims, neem er dan minder.
 
+## Formaat van newsindex.json
+
+`{"stand":"2027-01-02T06:55:00+01:00","gemaakt":"model-id","categorieen":[{"naam":"","koppen":[{"kop":"","kort":"","sturing":0,"waarom":"","tijd":"","bronnen":[{"naam":"","url":"https://..."}]}]}]}`
+
+- Hooguit 8 categorieën en 8 koppen per categorie, alleen nieuws van de laatste 36 uur. Vul nooit op.
+- `kop`: eigen neutrale kop van hooguit 9 woorden. `kort`: twee eigen zinnen met alleen wat de bronnen melden.
+- `sturing`: snelle schatting van de sturing door de redactie in kop en inleiding. 0 geen, 1 een los woord of accent, 2 meerdere signalen, 3 de boodschap leunt op geladen taal of beweringen zonder bewijs. Uitspraken van geciteerde sprekers tellen niet mee. `waarom`: één zin, vanaf 1.
+- Laat een kop met 3 staan. De lezer verbergt die zelf met het filter.
+- `bronnen`: alleen artikelen die je echt zag en die de kop ondersteunen, de belangrijkste eerst.
+- Mag erbij als het al is uitgewerkt: `bericht`, `verschil`, `analyse`, `achtergrond` en `vragen`, in hetzelfde formaat als in editie.json.
+
 ## Formaat van editie.json
 
 ```json

@@ -1,5 +1,12 @@
 # Wijzigingen
 
+## 2.0.0 - 1 januari 2027
+- Nieuw, als proef: de News Index. Eén scherm met de hoofdpunten per categorie, zoals je vroeger door teletekst bladerde
+- Achter elke kop staan het aantal bronnen en een snelle schatting van de sturing door de redactie. Tik op een kop voor het bericht, de bijsluiter en de achtergrond
+- Koppen met drie blokjes kun je verbergen. Je ziet altijd hoeveel er verborgen zijn
+- Je kiest zelf je categorieën. Verversen kan met een knop of met een geplande taak op vaste tijden
+- Je bestaande overzicht blijft staan, onder "Mijn nieuws"
+
 ## 1.9.1 - 31 december 2026
 - Ook de items in de themarij hebben een kruisje. Je haalt er de berichten van dat thema mee weg, en ze komen niet terug als je vers nieuws ophaalt
 

@@ -46,3 +46,16 @@ Deze sites kon Claude niet openen. Lees het artikel zelf en plak de tekst voor e
 
 ## Teletekst
 Lees `https://nos.nl/teletekst/101` voor het overzicht en open daarna de genoemde pagina's. De inhoud van een pagina verandert steeds. Noteer daarom het tijdstip en noem Teletekst nooit als enige bewijs. Teletekst en NOS zijn samen één bron. Zet de koppen in eigen woorden in `teletekst` in `editie.json`.
+
+## Nieuwsfeeds voor de News Index
+
+Getest op 1 januari 2027. Een feed geeft titel, tijd en link van veel berichten tegelijk. Claude krijgt soms een bewaarde kopie. Kijk dus eerst naar de tijden en gebruik een kopie van meer dan 24 uur oud niet.
+
+- NOS: `https://feeds.nos.nl/nosnieuwsalgemeen`, `nosnieuwsbuitenland`, `nosnieuwseconomie` en `nosnieuwstech` op hetzelfde adres
+- NL Times: `https://nltimes.nl/rssfeed2`
+- Omroep Brabant: `https://www.omroepbrabant.nl/rss`
+- Euronews: `https://www.euronews.com/rss?level=theme&name=news`
+- Al Jazeera: `https://www.aljazeera.com/xml/rss/all.xml`
+- CBS News: `https://www.cbsnews.com/latest/rss/main`
+- South China Morning Post: `https://www.scmp.com/rss/91/feed`
+- TechCrunch: `https://techcrunch.com/feed/`

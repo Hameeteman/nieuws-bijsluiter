@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Maakt van de pagina en een editie een leesapp (PWA) die je op je telefoon kunt installeren.
 
-Gebruik: python3 maak_app.py editie.json uitvoermap [naam van de zender]
+Gebruik: python3 maak_app.py editie.json uitvoermap [naam van de zender] [newsindex.json]
 Zet de map daarna op een webadres met https, bijvoorbeeld met GitHub Pages."""
 import html, json, pathlib, shutil, sys
 
 from controleer_editie import controleer
+from controleer_index import controleer as controleer_index
 
 if len(sys.argv) < 3:
     sys.exit(__doc__)
@@ -16,6 +17,11 @@ assets = pathlib.Path(__file__).resolve().parent.parent / "assets"
 fouten = controleer(json.loads(bron.read_text(encoding="utf-8")))
 if fouten:
     sys.exit("Editie afgekeurd:\n" + "\n".join(fouten))
+index = pathlib.Path(sys.argv[4]) if len(sys.argv) > 4 else None
+if index:
+    fouten = controleer_index(json.loads(index.read_text(encoding="utf-8")))
+    if fouten:
+        sys.exit("News Index afgekeurd:\n" + "\n".join(fouten))
 uit.mkdir(parents=True, exist_ok=True)
 pagina = (assets / "index.html").read_text(encoding="utf-8")
 kop = """<link rel="manifest" href="manifest.webmanifest">
@@ -34,6 +40,8 @@ pagina = pagina.replace("<i></i>Bijsluiter</a>", f"<i></i>{n}</a>", 1).replace("
 }, ensure_ascii=False, indent=1), encoding="utf-8")
 if bron.resolve() != (uit / "editie.json").resolve():
     shutil.copy(bron, uit / "editie.json")
+if index and index.resolve() != (uit / "newsindex.json").resolve():
+    shutil.copy(index, uit / "newsindex.json")
 for f in (assets / "app").iterdir():
     shutil.copy(f, uit / f.name)
 print(f"App '{naam}' staat in {uit}")

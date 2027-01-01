@@ -1,0 +1,927 @@
+{
+ "stand": "2027-01-01T07:00:00+01:00",
+ "gemaakt": "claude-opus-5-6",
+ "voorbeeld": true,
+ "categorieen": [
+  {
+   "naam": "Eten",
+   "koppen": [
+    {
+     "kop": "Oliebol in Voorbeeldstad wordt 10 cent duurder",
+     "kort": "Bakkers in Voorbeeldstad verhogen de prijs. Volgens De Voorbeeldkrant staat de oliebol op het punt te verdwijnen.",
+     "sturing": 2,
+     "waarom": "De kop van één krant voorspelt het einde van de oliebol.",
+     "tijd": "2027-01-01T05:13:00+01:00",
+     "bronnen": [
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/oliebol"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/oliebol"
+      },
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/oliebol"
+      }
+     ],
+     "bericht": "Bakkers in Voorbeeldstad vragen dit jaar 10 cent meer voor een oliebol. De Bakkersbond noemt duurder meel als reden en past de adviesprijs aan naar 1,35 euro.\n\nEen verkoper op de markt zegt dat hij 3.000 oliebollen verkocht. De Voorbeeldkrant schrijft dat de oliebol verdwijnt, maar geeft daar geen cijfers bij.",
+     "verschil": "Radio Voorbeeld brengt het als een gewone prijsstijging. De Voorbeeldkrant ziet er het einde van de oliebol in.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "standaard",
+      "gelezen": "Hele artikel",
+      "oordeel": "De prijs klopt. Dat de oliebol verdwijnt, blijkt nergens uit.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij, en de Bakkersbond bevestigt de prijs."
+      },
+      "sturing": {
+       "redactie": 2,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "Een oliebol kost 10 cent meer dan vorig jaar.",
+        "status": "bevestigd",
+        "uitleg": "De Bakkersbond en Radio Voorbeeld noemen dezelfde prijs.",
+        "bronnen": [
+         {
+          "naam": "Bakkersbond",
+          "url": "https://example.org/oliebol"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/oliebol"
+         }
+        ]
+       },
+       {
+        "claim": "De kraam op de markt verkocht 3.000 oliebollen.",
+        "status": "een_bron",
+        "uitleg": "Alleen de verkoper zelf noemt dit aantal.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/oliebol"
+         }
+        ]
+       },
+       {
+        "claim": "De gemeente heeft oliebollenkramen verboden.",
+        "status": "onjuist",
+        "uitleg": "Er zijn zes vaste plekken aangewezen. Een verbod is er niet.",
+        "bronnen": [
+         {
+          "naam": "Gemeente",
+          "url": "https://example.com/oliebol"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/oliebol"
+         }
+        ]
+       },
+       {
+        "claim": "Met rozijnen is hij lekkerder.",
+        "status": "betwist",
+        "uitleg": "Dit is een mening, hoe stellig ook gebracht.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/oliebol"
+         }
+        ]
+       },
+       {
+        "claim": "Binnenkort eet niemand meer oliebollen.",
+        "status": "onbewezen",
+        "uitleg": "Er staat geen getal of onderzoek bij.",
+        "bronnen": []
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Iedereen doet het",
+        "van": "redactie",
+        "voorbeeld": "“iedereen weet dat”",
+        "uitleg": "Een mening klinkt zo als een feit."
+       }
+      ],
+      "ontbreekt": [
+       "Wat bakkers in andere plaatsen vragen"
+      ],
+      "vraag": "Wat zou je willen weten voordat je dit doorstuurt?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De prijs",
+       "wanneer": "1 december 2026",
+       "feit": "De Bakkersbond maakt de nieuwe adviesprijs van 1,35 euro bekend.",
+       "bronnen": [
+        {
+         "naam": "Bakkersbond",
+         "url": "https://example.org/oliebol"
+        },
+        {
+         "naam": "Gemeente",
+         "url": "https://example.com/oliebol"
+        }
+       ]
+      },
+      {
+       "groep": "De prijs",
+       "wanneer": "2025",
+       "feit": "De adviesprijs was 1,25 euro.",
+       "bronnen": [
+        {
+         "naam": "Bakkersbond",
+         "url": "https://example.org/oliebol"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/oliebol"
+        }
+       ]
+      },
+      {
+       "groep": "De regels",
+       "wanneer": "2019",
+       "feit": "De gemeente wijst zes vaste plekken aan voor oliebollenkramen.",
+       "bronnen": [
+        {
+         "naam": "Gemeente",
+         "url": "https://example.com/oliebol"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/oliebol"
+        }
+       ]
+      }
+     ],
+     "vragen": [
+      "Waarom heet een oliebol een oliebol?",
+      "Hoeveel bakkers telt Voorbeeldstad?",
+      "Wat kostte een oliebol in 2016?"
+     ]
+    },
+    {
+     "kop": "Nieuwe kaas wint prijs op boerenmarkt",
+     "kort": "De jury koos een kaas met venkel. De maker is pas twee jaar bezig.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T04:26:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/kaas"
+      },
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/kaas"
+      }
+     ]
+    },
+    {
+     "kop": "Stad telt dit jaar drie soepfestivals",
+     "kort": "De gemeente geeft drie vergunningen af. Vorig jaar was er één festival.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T03:39:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/soep"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/soep"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/soep"
+      }
+     ]
+    },
+    {
+     "kop": "Restaurants schrappen ananas van de pizza",
+     "kort": "Vijf zaken stoppen ermee. Een kok noemt het een opluchting.",
+     "sturing": 1,
+     "waarom": "Het woord schrappen klinkt als een ingreep.",
+     "tijd": "2027-01-01T02:52:00+01:00",
+     "bronnen": [
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/ananas"
+      },
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/ananas"
+      }
+     ]
+    },
+    {
+     "kop": "‘Niemand wil nog een boterham’",
+     "kort": "Een lunchketen zegt dat brood verdwijnt. Cijfers staan er niet bij.",
+     "sturing": 3,
+     "waarom": "De hele boodschap leunt op één bewering zonder bewijs.",
+     "tijd": "2027-01-01T06:05:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/boterham"
+      }
+     ]
+    },
+    {
+     "kop": "Kantine test een week zonder frituur",
+     "kort": "De proef loopt tot en met vrijdag. Daarna beslist het personeel.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T05:18:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/kantine"
+      },
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/kantine"
+      }
+     ]
+    },
+    {
+     "kop": "Appeltaart van oma krijgt eigen museumzaal",
+     "kort": "Het museum toont veertig recepten uit de streek.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T04:31:00+01:00",
+     "bronnen": [
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/appeltaart"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/appeltaart"
+      },
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/appeltaart"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Mijn stad",
+   "koppen": [
+    {
+     "kop": "Oude Brug gaat maanden dicht voor onderhoud",
+     "kort": "De gemeente sluit de brug vanaf 1 februari. Winkeliers vrezen voor hun omzet.",
+     "sturing": 1,
+     "waarom": "Eén kop legt de nadruk op de zorgen van winkeliers.",
+     "tijd": "2027-01-01T03:44:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/brug"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/brug"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/brug"
+      },
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/brug"
+      }
+     ]
+    },
+    {
+     "kop": "Zwembad De Plons blijft open tot 2030",
+     "kort": "De provincie betaalt mee. Daardoor gaat de sluiting niet door.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T02:57:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/zwembad"
+      },
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/zwembad"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/zwembad"
+      },
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/zwembad"
+      }
+     ]
+    },
+    {
+     "kop": "Bibliotheek op zondag open na proef",
+     "kort": "De proef trok meer bezoekers dan verwacht, zegt de bibliotheek.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T06:10:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/bibliotheek"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/bibliotheek"
+      }
+     ]
+    },
+    {
+     "kop": "Gemeente plant duizend bomen in het voorjaar",
+     "kort": "De eerste bomen komen langs de ringweg. Bewoners mogen soorten kiezen.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T05:23:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/bomen"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/bomen"
+      }
+     ]
+    },
+    {
+     "kop": "Lijn 4 rijdt een halte verder",
+     "kort": "De bus stopt vanaf maandag ook bij het station.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T04:36:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/lijn4"
+      },
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/lijn4"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/lijn4"
+      }
+     ]
+    },
+    {
+     "kop": "Buurt ruziet over hanen in de ochtend",
+     "kort": "Drie buren dienden een klacht in. De eigenaar wijst op de traditie.",
+     "sturing": 2,
+     "waarom": "Woorden als ruzie en terreur maken het conflict groter.",
+     "tijd": "2027-01-01T03:49:00+01:00",
+     "bronnen": [
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/haan"
+      },
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/haan"
+      }
+     ]
+    },
+    {
+     "kop": "‘Centrum wordt een spookstad’",
+     "kort": "Een ondernemer voorspelt leegstand. De gemeente ziet dat niet in de cijfers.",
+     "sturing": 3,
+     "waarom": "De kop neemt een voorspelling over alsof het vaststaat.",
+     "tijd": "2027-01-01T02:02:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/spookstad"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Techniek",
+   "koppen": [
+    {
+     "kop": "Slimme wekker zet ook koffie",
+     "kort": "De maker belooft koffie binnen een minuut. Onafhankelijke tests zijn er nog niet.",
+     "sturing": 2,
+     "waarom": "De tekst volgt vooral de belofte van de maker.",
+     "tijd": "2027-01-01T06:15:00+01:00",
+     "bronnen": [
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/wekker"
+      },
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/wekker"
+      }
+     ]
+    },
+    {
+     "kop": "School leert kinderen AI-teksten controleren",
+     "kort": "Leerlingen zoeken per bewering een tweede bron. Zes scholen doen mee.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T05:28:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/school"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/school"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/school"
+      }
+     ]
+    },
+    {
+     "kop": "Robot bezorgt post op de Voorbeelddijk",
+     "kort": "De proef duurt drie maanden. Er loopt altijd iemand mee.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T04:41:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/robot"
+      },
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/robot"
+      }
+     ]
+    },
+    {
+     "kop": "Update maakt oude telefoons weer sneller",
+     "kort": "De winst verschilt per toestel, meldt een testpanel.",
+     "sturing": 1,
+     "waarom": "De kop belooft meer dan de test laat zien.",
+     "tijd": "2027-01-01T03:54:00+01:00",
+     "bronnen": [
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/update"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/update"
+      }
+     ]
+    },
+    {
+     "kop": "Nieuwe laadpalen werken met elke pas",
+     "kort": "De regel geldt voor alle palen in de provincie.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T02:07:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/laadpaal"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/laadpaal"
+      }
+     ]
+    },
+    {
+     "kop": "Storing bij parkeerapp na vier uur voorbij",
+     "kort": "Boetes uit die uren vervallen, zegt de gemeente.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T06:20:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/parkeerapp"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/parkeerapp"
+      },
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/parkeerapp"
+      }
+     ]
+    },
+    {
+     "kop": "Studenten bouwen zonneboot voor de gracht",
+     "kort": "De boot vaart in mei de eerste ronde.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T05:33:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/zonneboot"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Economie",
+   "koppen": [
+    {
+     "kop": "Markt op dinsdag trekt meer kramen",
+     "kort": "Het aantal kramen steeg van 40 naar 52.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T04:46:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/markt"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/markt"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/markt"
+      }
+     ]
+    },
+    {
+     "kop": "Fietsenmaker zoekt twintig leerlingen",
+     "kort": "De wachttijd voor een reparatie is drie weken.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T03:59:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/fiets"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/fiets"
+      }
+     ]
+    },
+    {
+     "kop": "Huur van winkels blijft gelijk in 2027",
+     "kort": "Dat spraken verhuurders en winkeliers af.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T02:12:00+01:00",
+     "bronnen": [
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/huur"
+      },
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/huur"
+      },
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/huur"
+      }
+     ]
+    },
+    {
+     "kop": "Bakkersbond waarschuwt voor duur meel",
+     "kort": "De bond verwacht hogere prijzen. Een onderzoeker ziet dat anders.",
+     "sturing": 1,
+     "waarom": "Het woord waarschuwt maakt een verwachting zwaarder.",
+     "tijd": "2027-01-01T06:25:00+01:00",
+     "bronnen": [
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/meel"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/meel"
+      }
+     ]
+    },
+    {
+     "kop": "Kwart van de bedrijven test vierdaagse week",
+     "kort": "De cijfers komen uit een peiling onder tachtig bedrijven.",
+     "sturing": 1,
+     "waarom": "De kop noemt niet hoe klein de peiling is.",
+     "tijd": "2027-01-01T05:38:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/vierdaags"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/vierdaags"
+      }
+     ]
+    },
+    {
+     "kop": "Haven krijgt tweede kade",
+     "kort": "De bouw start in het najaar en duurt twee jaar.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T04:51:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/haven"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/haven"
+      }
+     ]
+    },
+    {
+     "kop": "‘Contant geld is volgend jaar weg’",
+     "kort": "Een betaalbedrijf doet die voorspelling. Het heeft er zelf belang bij.",
+     "sturing": 3,
+     "waarom": "Een belanghebbende krijgt ruimte zonder tegenstem.",
+     "tijd": "2027-01-01T03:04:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/contant"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Sport",
+   "koppen": [
+    {
+     "kop": "Voorbeeldstad wint derby in laatste minuut",
+     "kort": "Het doelpunt viel uit een hoekschop. De club staat nu derde.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T02:17:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/derby"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/derby"
+      }
+     ]
+    },
+    {
+     "kop": "Roeiclub haalt goud op de Voorbeeldplas",
+     "kort": "De vier won met een halve lengte voorsprong.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T06:30:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/roeien"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/roeien"
+      }
+     ]
+    },
+    {
+     "kop": "Nieuwjaarsduik begint een uur later",
+     "kort": "De start is om 13.00 uur. De reddingsbrigade vroeg om daglicht.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T05:43:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/duik"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/duik"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/duik"
+      }
+     ]
+    },
+    {
+     "kop": "Trainer vertrekt na onrust in de kleedkamer",
+     "kort": "De club noemt geen reden. Spelers zwijgen.",
+     "sturing": 2,
+     "waarom": "De tekst wekt verdenking zonder feiten te noemen.",
+     "tijd": "2027-01-01T04:56:00+01:00",
+     "bronnen": [
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/trainer"
+      },
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/trainer"
+      }
+     ]
+    },
+    {
+     "kop": "Marathon krijgt route langs de dijk",
+     "kort": "De start blijft op het plein.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T03:09:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/marathon"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/marathon"
+      }
+     ]
+    },
+    {
+     "kop": "Schaatsbaan opent ondanks zacht weer",
+     "kort": "De baan gebruikt koeling en blijft tot maart open.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T02:22:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/schaats"
+      },
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/schaats"
+      }
+     ]
+    },
+    {
+     "kop": "Dorpsclub speelt voor het eerst tegen profs",
+     "kort": "De wedstrijd is in februari.",
+     "sturing": 1,
+     "waarom": "De kop noemt de club een dwerg.",
+     "tijd": "2027-01-01T06:35:00+01:00",
+     "bronnen": [
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/beker"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/beker"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Reizen",
+   "koppen": [
+    {
+     "kop": "Nachttrein naar de kust rijdt vanaf april",
+     "kort": "De trein gaat drie keer per week. Kaarten zijn er vanaf maart.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T05:48:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/nachttrein"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/nachttrein"
+      },
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/nachttrein"
+      }
+     ]
+    },
+    {
+     "kop": "Pont vaart gratis in de winter",
+     "kort": "De gemeente wil zo de brug ontlasten.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T04:01:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/pont"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/pont"
+      }
+     ]
+    },
+    {
+     "kop": "Camping gaat dicht voor auto’s",
+     "kort": "Gasten parkeren voortaan aan de rand. Niet iedereen is blij.",
+     "sturing": 1,
+     "waarom": "De kop klinkt alsof de camping sluit.",
+     "tijd": "2027-01-01T03:14:00+01:00",
+     "bronnen": [
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/camping"
+      },
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/camping"
+      }
+     ]
+    },
+    {
+     "kop": "Wandelroute van 90 kilometer geopend",
+     "kort": "De route loopt langs twaalf dorpen.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T02:27:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Gemeente Voorbeeldstad",
+       "url": "https://example.com/index/wandelen"
+      },
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/wandelen"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/wandelen"
+      }
+     ]
+    },
+    {
+     "kop": "Vliegveld test scan zonder uitpakken",
+     "kort": "De laptop mag in de tas blijven. De proef loopt tot juni.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T06:40:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/vliegveld"
+      },
+      {
+       "naam": "De Voorbeeldkrant",
+       "url": "https://example.org/index/vliegveld"
+      }
+     ]
+    },
+    {
+     "kop": "Toeristen mijden het Meer van Voorbeeld",
+     "kort": "Hotels melden minder boekingen. Een oorzaak is niet bekend.",
+     "sturing": 2,
+     "waarom": "De kop geeft een reden die in het stuk ontbreekt.",
+     "tijd": "2027-01-01T05:53:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Voorbeeld Vandaag",
+       "url": "https://example.edu/index/meer"
+      }
+     ]
+    },
+    {
+     "kop": "Oude stoomtrein rijdt weer op zondag",
+     "kort": "Vrijwilligers werkten er acht jaar aan.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T04:06:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Radio Voorbeeld",
+       "url": "https://radio.example.org/index/stoomtrein"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

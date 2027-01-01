@@ -1,5 +1,8 @@
 # Wijzigingen
 
+## 2.0.1 - 1 januari 2027
+- In het voorbeeld van de News Index heeft nu elke kop een bericht, een bijsluiter en achtergrond. Eerst had alleen de eerste kop die
+
 ## 2.0.0 - 1 januari 2027
 - Nieuw, als proef: de News Index. Eén scherm met de hoofdpunten per categorie, zoals je vroeger door teletekst bladerde
 - Achter elke kop staan het aantal bronnen en een snelle schatting van de sturing door de redactie. Tik op een kop voor het bericht, de bijsluiter en de achtergrond

@@ -182,6 +182,101 @@
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/kaas"
       }
+     ],
+     "bericht": "Een kaas met venkel is de winnaar van de jaarlijkse boerenmarkt. De jury prees de zachte smaak en de korst.\n\nDe maker begon twee jaar geleden in een oude schuur. Hij maakt nu zestig kazen per week.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Een zakelijk bericht dat goed te controleren is.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De kaas met venkel won de eerste prijs.",
+        "status": "bevestigd",
+        "uitleg": "Beide redacties noemen dezelfde winnaar.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/kaas"
+         },
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/kaas"
+         }
+        ]
+       },
+       {
+        "claim": "De maker is twee jaar bezig.",
+        "status": "bevestigd",
+        "uitleg": "De gemeente schreef het bedrijf twee jaar geleden in.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/kaas"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/kaas"
+         }
+        ]
+       },
+       {
+        "claim": "Hij maakt zestig kazen per week.",
+        "status": "een_bron",
+        "uitleg": "Alleen de maker zelf noemt dit aantal.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/kaas"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Hoeveel kazen er meededen"
+      ],
+      "vraag": "Zou je hem proeven zonder de prijs te kennen?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De prijs",
+       "wanneer": "2011",
+       "feit": "De boerenmarkt reikt voor het eerst een kaasprijs uit.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/kaas"
+        },
+        {
+         "naam": "Voorbeeld Vandaag",
+         "url": "https://example.edu/index/kaas"
+        }
+       ]
+      },
+      {
+       "groep": "De prijs",
+       "wanneer": "Jury",
+       "feit": "Een jury van vijf mensen proeft zonder te weten wie de maker is.",
+       "bronnen": [
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/kaas"
+        },
+        {
+         "naam": "Voorbeeld Vandaag",
+         "url": "https://example.edu/index/kaas"
+        }
+       ]
+      }
      ]
     },
     {
@@ -203,6 +298,90 @@
        "naam": "De Voorbeeldkrant",
        "url": "https://example.org/index/soep"
       }
+     ],
+     "bericht": "De gemeente geeft dit jaar vergunningen af voor drie soepfestivals. Vorig jaar was er één.\n\nDe festivals zijn in maart, juni en oktober. Het festival in juni is op het stadsplein.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Alle feiten staan in de vergunningen zelf.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "Er komen drie soepfestivals.",
+        "status": "bevestigd",
+        "uitleg": "De gemeente noemt drie vergunningen en twee redacties melden hetzelfde.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/soep"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/soep"
+         }
+        ]
+       },
+       {
+        "claim": "Vorig jaar was er één festival.",
+        "status": "bevestigd",
+        "uitleg": "Dat staat ook in het jaaroverzicht van de gemeente.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/soep"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/soep"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Wat de festivals de gemeente kosten"
+      ],
+      "vraag": "Is drie keer soep te veel of te weinig?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De regels",
+       "wanneer": "Vergunning",
+       "feit": "Voor een evenement met meer dan 500 bezoekers is een vergunning nodig.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/soep"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/soep"
+        }
+       ]
+      },
+      {
+       "groep": "Wat eraan voorafging",
+       "wanneer": "2025",
+       "feit": "Het eerste soepfestival trekt 4.000 bezoekers.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/soep"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/soep"
+        }
+       ]
+      }
      ]
     },
     {
@@ -220,6 +399,111 @@
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/ananas"
       }
+     ],
+     "bericht": "Vijf restaurants halen de pizza met ananas van de kaart. Ze zeggen dat bijna niemand hem bestelt.\n\nEen kok noemt het een opluchting. Andere zaken houden de pizza gewoon op de kaart.",
+     "verschil": "De Voorbeeldkrant telt vijf zaken, Voorbeeld Vandaag spreekt van een trend.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Vijf zaken stoppen ermee. Dat het een trend is, blijkt nergens uit.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 1,
+       "sprekers": 2
+      },
+      "feiten": [
+       {
+        "claim": "Vijf restaurants stoppen met de ananaspizza.",
+        "status": "bevestigd",
+        "uitleg": "Beide redacties noemen dezelfde vijf zaken.",
+        "bronnen": [
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/ananas"
+         },
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/ananas"
+         }
+        ]
+       },
+       {
+        "claim": "Bijna niemand bestelt hem nog.",
+        "status": "een_bron",
+        "uitleg": "Dit zeggen de restaurants zelf, zonder aantallen.",
+        "bronnen": [
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/ananas"
+         }
+        ]
+       },
+       {
+        "claim": "Ananas hoort niet op pizza.",
+        "status": "betwist",
+        "uitleg": "Dit is een mening. Daar valt niets aan te controleren.",
+        "bronnen": [
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/ananas"
+         }
+        ]
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Geladen woord",
+        "van": "redactie",
+        "voorbeeld": "“schrappen”",
+        "uitleg": "Het klinkt als een ingreep. Het gaat om een menukaart."
+       },
+       {
+        "techniek": "Mening als nieuws",
+        "van": "sprekers",
+        "voorbeeld": "“een opluchting”",
+        "uitleg": "De kok vertelt wat hij vindt, niet wat er gebeurt."
+       }
+      ],
+      "ontbreekt": [
+       "Hoeveel restaurants de pizza wel houden"
+      ],
+      "vraag": "Wanneer worden vijf restaurants een trend?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De pizza",
+       "wanneer": "1962",
+       "feit": "Een kok in Canada zet de eerste pizza met ananas op de kaart.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/ananas"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/ananas"
+        }
+       ]
+      },
+      {
+       "groep": "In de stad",
+       "wanneer": "2026",
+       "feit": "Voorbeeldstad telt 31 restaurants met pizza.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/ananas"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/ananas"
+        }
+       ]
+      }
      ]
     },
     {
@@ -232,6 +516,112 @@
       {
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/boterham"
+      }
+     ],
+     "bericht": "Een lunchketen zegt dat bijna niemand nog een boterham wil. De keten verkoopt zelf salades en soep.\n\nHet artikel geeft geen verkoopcijfers. De Bakkersbond herkent het beeld niet.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Hele artikel",
+      "oordeel": "De hele boodschap komt van een bedrijf dat iets anders verkoopt. De cijfers zeggen iets anders.",
+      "echt": {
+       "status": "let op",
+       "tekst": "Datum en redactie staan erbij. Het artikel heeft maar één bron."
+      },
+      "sturing": {
+       "redactie": 3,
+       "sprekers": 3
+      },
+      "feiten": [
+       {
+        "claim": "Niemand wil nog een boterham.",
+        "status": "onjuist",
+        "uitleg": "Volgens het cijferbureau eet 7 op de 10 inwoners dagelijks brood.",
+        "bronnen": [
+         {
+          "naam": "Cijferbureau Voorbeeld",
+          "url": "https://cijfers.example.org/index/boterham"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/boterham"
+         }
+        ]
+       },
+       {
+        "claim": "De keten stopt met brood.",
+        "status": "een_bron",
+        "uitleg": "Alleen de keten zelf meldt dit.",
+        "bronnen": [
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/boterham"
+         }
+        ]
+       },
+       {
+        "claim": "Brood verdwijnt binnen vijf jaar.",
+        "status": "onbewezen",
+        "uitleg": "Er staat geen onderzoek of berekening bij.",
+        "bronnen": []
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Iedereen doet het",
+        "van": "redactie",
+        "voorbeeld": "“niemand wil nog”",
+        "uitleg": "Eén bedrijf wordt zo iedereen."
+       },
+       {
+        "techniek": "Belang niet genoemd",
+        "van": "redactie",
+        "voorbeeld": "“zegt een kenner van de markt”",
+        "uitleg": "De kenner blijkt de baas van de keten te zijn."
+       },
+       {
+        "techniek": "Overdrijven",
+        "van": "sprekers",
+        "voorbeeld": "“brood is dood”",
+        "uitleg": "De baas van de keten verkoopt zelf iets anders."
+       }
+      ],
+      "ontbreekt": [
+       "Dat de keten vooral salades verkoopt",
+       "Cijfers over hoeveel brood mensen eten"
+      ],
+      "vraag": "Wie verdient eraan als jij dit gelooft?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Brood in cijfers",
+       "wanneer": "2026",
+       "feit": "Een inwoner van Voorbeeld eet gemiddeld vier boterhammen per dag.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/boterham"
+        },
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/boterham"
+        }
+       ]
+      },
+      {
+       "groep": "De partijen",
+       "wanneer": "De lunchketen",
+       "feit": "De keten heeft twaalf winkels en haalt de meeste omzet uit salades.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/boterham"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/boterham"
+        }
+       ]
       }
      ]
     },
@@ -249,6 +639,101 @@
       {
        "naam": "Gemeente Voorbeeldstad",
        "url": "https://example.com/index/kantine"
+      }
+     ],
+     "bericht": "De kantine van het stadhuis serveert een week lang niets uit de frituur. In plaats daarvan is er warme groente en soep.\n\nDe proef duurt tot en met vrijdag. Daarna stemt het personeel over het vervolg.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Het bericht klopt en belooft niet meer dan er is.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De proef duurt tot en met vrijdag.",
+        "status": "bevestigd",
+        "uitleg": "Gemeente en radio noemen dezelfde datum.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/kantine"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/kantine"
+         }
+        ]
+       },
+       {
+        "claim": "Het personeel beslist daarna.",
+        "status": "bevestigd",
+        "uitleg": "Zo staat het ook in de brief aan het personeel.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/kantine"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/kantine"
+         }
+        ]
+       },
+       {
+        "claim": "De eerste dag was het drukker dan normaal.",
+        "status": "een_bron",
+        "uitleg": "Alleen de kantinebaas zegt dit.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/kantine"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Wat het eten in de proefweek kost"
+      ],
+      "vraag": "Zou jij voor of tegen stemmen?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De kantine",
+       "wanneer": "Bezoekers",
+       "feit": "Er eten gemiddeld 180 mensen per dag in de kantine.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/kantine"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/kantine"
+        }
+       ]
+      },
+      {
+       "groep": "Wat eraan voorafging",
+       "wanneer": "2024",
+       "feit": "Een eerdere proef met een vleesloze dag werd na een maand vast beleid.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/kantine"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/kantine"
+        }
+       ]
       }
      ]
     },
@@ -270,6 +755,109 @@
       {
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/appeltaart"
+      }
+     ],
+     "bericht": "Het stadsmuseum opent een zaal over appeltaart. Er hangen veertig familierecepten uit de streek.\n\nBezoekers kunnen hun eigen recept inleveren. De zaal blijft open tot september.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Klopt, en het museum bevestigt de details.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De zaal toont veertig recepten.",
+        "status": "bevestigd",
+        "uitleg": "Drie redacties noemen hetzelfde aantal.",
+        "bronnen": [
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/appeltaart"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/appeltaart"
+         },
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/appeltaart"
+         }
+        ]
+       },
+       {
+        "claim": "De zaal blijft open tot september.",
+        "status": "bevestigd",
+        "uitleg": "Dat staat ook op de agenda van de gemeente.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/appeltaart"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/appeltaart"
+         }
+        ]
+       },
+       {
+        "claim": "Het oudste recept is uit 1794.",
+        "status": "deels",
+        "uitleg": "Het papier is uit die tijd. Of het recept even oud is, weet het museum niet zeker.",
+        "bronnen": [
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/appeltaart"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/appeltaart"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Of je de taart ook kunt proeven"
+      ],
+      "vraag": "Welk recept mag in jouw familie niet verloren gaan?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Het museum",
+       "wanneer": "1968",
+       "feit": "Het stadsmuseum opent in een oude school.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/appeltaart"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/appeltaart"
+        }
+       ]
+      },
+      {
+       "groep": "De verzameling",
+       "wanneer": "Herkomst",
+       "feit": "De recepten komen van inwoners die in 2026 reageerden op een oproep.",
+       "bronnen": [
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/appeltaart"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/appeltaart"
+        }
+       ]
       }
      ]
     }
@@ -301,6 +889,125 @@
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/brug"
       }
+     ],
+     "bericht": "De gemeente sluit de Oude Brug vanaf 1 februari. Het wegdek is versleten en wordt vervangen.\n\nHet werk duurt ongeveer vier maanden. Er komt een pont voor fietsers en voetgangers. Winkeliers in de binnenstad zijn bang dat ze klanten verliezen.",
+     "verschil": "De gemeente noemt vooral de veiligheid. Voorbeeld Vandaag begint met de omzet van winkels.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "De sluiting klopt. Dat winkels hierdoor omzet verliezen, is een verwachting.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 1,
+       "sprekers": 2
+      },
+      "feiten": [
+       {
+        "claim": "De brug gaat op 1 februari dicht.",
+        "status": "bevestigd",
+        "uitleg": "Gemeente en drie redacties noemen dezelfde datum.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/brug"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/brug"
+         }
+        ]
+       },
+       {
+        "claim": "Het werk duurt vier maanden.",
+        "status": "deels",
+        "uitleg": "De gemeente zegt ongeveer vier maanden, afhankelijk van het weer.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/brug"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/brug"
+         }
+        ]
+       },
+       {
+        "claim": "Winkels verliezen een kwart van hun omzet.",
+        "status": "onbewezen",
+        "uitleg": "Een winkelier noemt dit. Er is geen berekening.",
+        "bronnen": []
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Angst",
+        "van": "sprekers",
+        "voorbeeld": "“straks is het hier uitgestorven”",
+        "uitleg": "Een sombere verwachting klinkt als een feit."
+       },
+       {
+        "techniek": "Nadruk",
+        "van": "redactie",
+        "voorbeeld": "“winkeliers vrezen het ergste”",
+        "uitleg": "De zorgen staan in één kop vooraan, het onderhoud pas later."
+       }
+      ],
+      "ontbreekt": [
+       "Of winkels een vergoeding kunnen krijgen"
+      ],
+      "vraag": "Wat zou je willen weten voordat je boos wordt?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De brug",
+       "wanneer": "1931",
+       "feit": "De Oude Brug gaat open.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/brug"
+        },
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/brug"
+        }
+       ]
+      },
+      {
+       "groep": "Het besluit",
+       "wanneer": "12 november 2026",
+       "feit": "De gemeenteraad trekt 4 miljoen euro uit voor het onderhoud.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/brug"
+        },
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/brug"
+        }
+       ]
+      },
+      {
+       "groep": "Eerder werk",
+       "wanneer": "2009",
+       "feit": "De brug was toen zes weken dicht voor herstel.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/brug"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/brug"
+        }
+       ]
+      }
      ]
     },
     {
@@ -326,6 +1033,105 @@
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/zwembad"
       }
+     ],
+     "bericht": "Zwembad De Plons blijft zeker tot 2030 open. De provincie betaalt jaarlijks mee aan de kosten.\n\nDe gemeente had de sluiting al aangekondigd. Die gaat nu niet door.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Een zakelijk bericht dat volledig klopt.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De provincie betaalt mee.",
+        "status": "bevestigd",
+        "uitleg": "Provincie en gemeente melden dit allebei.",
+        "bronnen": [
+         {
+          "naam": "Provincie Voorbeeld",
+          "url": "https://example.net/index/zwembad"
+         },
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/zwembad"
+         }
+        ]
+       },
+       {
+        "claim": "Het zwembad blijft open tot 2030.",
+        "status": "bevestigd",
+        "uitleg": "Beide noemen hetzelfde jaar.",
+        "bronnen": [
+         {
+          "naam": "Provincie Voorbeeld",
+          "url": "https://example.net/index/zwembad"
+         },
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/zwembad"
+         }
+        ]
+       },
+       {
+        "claim": "Het is het enige zwembad van de provincie.",
+        "status": "onjuist",
+        "uitleg": "De provincie telt er vier.",
+        "bronnen": [
+         {
+          "naam": "Provincie Voorbeeld",
+          "url": "https://example.net/index/zwembad"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/zwembad"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Wat er na 2030 gebeurt"
+      ],
+      "vraag": "Wie zou de rekening moeten betalen?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Het besluit",
+       "wanneer": "3 december 2026",
+       "feit": "De provincie besluit het zwembad te steunen.",
+       "bronnen": [
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/zwembad"
+        },
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/zwembad"
+        }
+       ]
+      },
+      {
+       "groep": "Het zwembad",
+       "wanneer": "Bezoekers",
+       "feit": "De Plons ontving in 2025 ruim 90.000 bezoekers.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/zwembad"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/zwembad"
+        }
+       ]
+      }
      ]
     },
     {
@@ -343,6 +1149,86 @@
        "naam": "Radio Voorbeeld",
        "url": "https://radio.example.org/index/bibliotheek"
       }
+     ],
+     "bericht": "De bibliotheek blijft op zondag open. Een proef van drie maanden trok meer bezoekers dan verwacht.\n\nDe deuren gaan op zondag open van 12.00 tot 17.00 uur.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Het besluit klopt. De bezoekcijfers komen van de bibliotheek zelf.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De bibliotheek is voortaan op zondag open.",
+        "status": "bevestigd",
+        "uitleg": "Gemeente en radio melden hetzelfde.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/bibliotheek"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/bibliotheek"
+         }
+        ]
+       },
+       {
+        "claim": "Er kwamen 300 bezoekers per zondag.",
+        "status": "een_bron",
+        "uitleg": "Alleen de bibliotheek noemt dit aantal.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/bibliotheek"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Hoeveel bezoekers er vooraf werden verwacht"
+      ],
+      "vraag": "Wanneer was jij er voor het laatst?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De proef",
+       "wanneer": "Oktober 2026",
+       "feit": "De proef met de zondag begint.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/bibliotheek"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/bibliotheek"
+        }
+       ]
+      },
+      {
+       "groep": "De bibliotheek",
+       "wanneer": "Leden",
+       "feit": "De bibliotheek heeft 21.000 leden.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/bibliotheek"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/bibliotheek"
+        }
+       ]
+      }
      ]
     },
     {
@@ -359,6 +1245,96 @@
       {
        "naam": "De Voorbeeldkrant",
        "url": "https://example.org/index/bomen"
+      }
+     ],
+     "bericht": "De gemeente plant dit voorjaar duizend bomen. De eerste komen langs de ringweg.\n\nBewoners kunnen kiezen uit zes soorten. Dat kan tot 1 maart.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Het plan klopt. Of de stad er koeler van wordt, hangt af van de plek.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "Er komen duizend bomen bij.",
+        "status": "bevestigd",
+        "uitleg": "Het aantal staat in de begroting en in de krant.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/bomen"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/bomen"
+         }
+        ]
+       },
+       {
+        "claim": "Bewoners mogen kiezen uit zes soorten.",
+        "status": "bevestigd",
+        "uitleg": "De gemeente heeft de lijst op haar site gezet.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/bomen"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/bomen"
+         }
+        ]
+       },
+       {
+        "claim": "De stad wordt hierdoor twee graden koeler.",
+        "status": "onbewezen",
+        "uitleg": "Een wethouder zegt dit. Er is geen berekening bij.",
+        "bronnen": []
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Hoeveel bomen er dit jaar worden gekapt"
+      ],
+      "vraag": "Welke boom zou jij voor de deur willen?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Bomen in de stad",
+       "wanneer": "2026",
+       "feit": "Voorbeeldstad telt 38.000 bomen.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/bomen"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/bomen"
+        }
+       ]
+      },
+      {
+       "groep": "Het plan",
+       "wanneer": "Kosten",
+       "feit": "Voor de bomen is 600.000 euro gereserveerd.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/bomen"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/bomen"
+        }
+       ]
       }
      ]
     },
@@ -381,6 +1357,88 @@
        "naam": "De Voorbeeldkrant",
        "url": "https://example.org/index/lijn4"
       }
+     ],
+     "bericht": "Bus 4 rijdt vanaf maandag een halte verder. De bus stopt dan ook bij het station.\n\nDe rit duurt vier minuten langer. De prijs verandert niet.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Klopt helemaal.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De bus stopt vanaf maandag bij het station.",
+        "status": "bevestigd",
+        "uitleg": "Gemeente en twee redacties melden dit.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/lijn4"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/lijn4"
+         }
+        ]
+       },
+       {
+        "claim": "De prijs blijft gelijk.",
+        "status": "bevestigd",
+        "uitleg": "De provincie stelt de prijs vast en bevestigt dit.",
+        "bronnen": [
+         {
+          "naam": "Provincie Voorbeeld",
+          "url": "https://example.net/index/lijn4"
+         },
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/lijn4"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [],
+      "vraag": "Scheelt dit jou een overstap?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De buslijn",
+       "wanneer": "1987",
+       "feit": "Lijn 4 rijdt voor het eerst.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/lijn4"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/lijn4"
+        }
+       ]
+      },
+      {
+       "groep": "Het station",
+       "wanneer": "Reizigers",
+       "feit": "Per dag stappen er 6.000 mensen in of uit.",
+       "bronnen": [
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/lijn4"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/lijn4"
+        }
+       ]
+      }
      ]
     },
     {
@@ -398,6 +1456,115 @@
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/haan"
       }
+     ],
+     "bericht": "Drie buren hebben geklaagd over hanen die vroeg kraaien. De eigenaar zegt dat zijn familie al zestig jaar hanen houdt.\n\nDe gemeente meet volgende week het geluid. Tot die tijd verandert er niets.",
+     "verschil": "De Voorbeeldkrant laat beide kanten aan het woord. Voorbeeld Vandaag citeert alleen de buren.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Er zijn drie klachten. Van een ruziënde buurt is geen sprake.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 2,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "Drie buren dienden een klacht in.",
+        "status": "bevestigd",
+        "uitleg": "De gemeente bevestigt het aantal.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/haan"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/haan"
+         }
+        ]
+       },
+       {
+        "claim": "De hele buurt ligt met elkaar overhoop.",
+        "status": "onjuist",
+        "uitleg": "Er zijn drie klachten in een straat met 84 huizen.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/haan"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/haan"
+         }
+        ]
+       },
+       {
+        "claim": "De hanen beginnen om vier uur.",
+        "status": "een_bron",
+        "uitleg": "Alleen een van de buren noemt dit tijdstip.",
+        "bronnen": [
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/haan"
+         }
+        ]
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Groter maken",
+        "van": "redactie",
+        "voorbeeld": "“hanenterreur”",
+        "uitleg": "Drie klachten worden zo een crisis."
+       },
+       {
+        "techniek": "Eenzijdig",
+        "van": "redactie",
+        "voorbeeld": "“buurt is het zat”",
+        "uitleg": "De eigenaar komt niet aan het woord."
+       }
+      ],
+      "ontbreekt": [
+       "Wat de andere buren ervan vinden"
+      ],
+      "vraag": "Hoe zou de kop luiden als de haan de krant maakte?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De regels",
+       "wanneer": "Geluid",
+       "feit": "’s Nachts geldt een lagere grens voor geluid dan overdag.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/haan"
+        },
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/haan"
+        }
+       ]
+      },
+      {
+       "groep": "Wat eraan voorafging",
+       "wanneer": "2022",
+       "feit": "Een eerdere klacht over dezelfde hanen werd afgewezen.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/haan"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/haan"
+        }
+       ]
+      }
      ]
     },
     {
@@ -410,6 +1577,111 @@
       {
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/spookstad"
+      }
+     ],
+     "bericht": "Een ondernemer voorspelt dat de binnenstad leegloopt. Hij ziet steeds meer lege winkels.\n\nVolgens de gemeente staat 6 procent van de winkels leeg. Dat is minder dan vorig jaar.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Hele artikel",
+      "oordeel": "De voorspelling klopt niet met de cijfers.",
+      "echt": {
+       "status": "let op",
+       "tekst": "Datum en redactie staan erbij. Het artikel heeft maar één bron."
+      },
+      "sturing": {
+       "redactie": 3,
+       "sprekers": 3
+      },
+      "feiten": [
+       {
+        "claim": "Het centrum loopt leeg.",
+        "status": "onjuist",
+        "uitleg": "De leegstand daalde van 8 naar 6 procent.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/spookstad"
+         },
+         {
+          "naam": "Cijferbureau Voorbeeld",
+          "url": "https://cijfers.example.org/index/spookstad"
+         }
+        ]
+       },
+       {
+        "claim": "De ondernemer sluit zijn winkel.",
+        "status": "een_bron",
+        "uitleg": "Alleen hij vertelt dit.",
+        "bronnen": [
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/spookstad"
+         }
+        ]
+       },
+       {
+        "claim": "Over drie jaar is alles dicht.",
+        "status": "onbewezen",
+        "uitleg": "Dit is een voorspelling zonder onderbouwing.",
+        "bronnen": []
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Angst",
+        "van": "redactie",
+        "voorbeeld": "“spookstad”",
+        "uitleg": "Het woord roept een beeld op dat niet bij de cijfers past."
+       },
+       {
+        "techniek": "Voorspelling als feit",
+        "van": "redactie",
+        "voorbeeld": "“wordt”",
+        "uitleg": "De kop laat weg dat één man dit denkt."
+       },
+       {
+        "techniek": "Overdrijven",
+        "van": "sprekers",
+        "voorbeeld": "“over drie jaar is alles dicht”",
+        "uitleg": "De ondernemer noemt geen cijfers."
+       }
+      ],
+      "ontbreekt": [
+       "De leegstandcijfers van de gemeente"
+      ],
+      "vraag": "Had je dit ook geloofd met het cijfer erbij?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Leegstand",
+       "wanneer": "2026",
+       "feit": "In Voorbeeldstad staat 6 procent van de winkels leeg.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/spookstad"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/spookstad"
+        }
+       ]
+      },
+      {
+       "groep": "Leegstand",
+       "wanneer": "2025",
+       "feit": "Toen was dat 8 procent.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/spookstad"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/spookstad"
+        }
+       ]
       }
      ]
     }
@@ -433,6 +1705,106 @@
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/wekker"
       }
+     ],
+     "bericht": "Een bedrijf uit de stad verkoopt een wekker die koffie zet. Volgens de maker is de koffie binnen een minuut klaar.\n\nDe wekker kost 149 euro. Er zijn nog geen onafhankelijke tests.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "De wekker bestaat. Of hij doet wat de maker belooft, weet nog niemand.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 2,
+       "sprekers": 2
+      },
+      "feiten": [
+       {
+        "claim": "De wekker kost 149 euro.",
+        "status": "bevestigd",
+        "uitleg": "De prijs staat in de winkel en in de krant.",
+        "bronnen": [
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/wekker"
+         },
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/wekker"
+         }
+        ]
+       },
+       {
+        "claim": "De koffie is binnen een minuut klaar.",
+        "status": "een_bron",
+        "uitleg": "Dit komt alleen van de maker.",
+        "bronnen": [
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/wekker"
+         }
+        ]
+       },
+       {
+        "claim": "Je slaapt er beter door.",
+        "status": "onbewezen",
+        "uitleg": "Er is geen onderzoek naar gedaan.",
+        "bronnen": []
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Reclame als nieuws",
+        "van": "redactie",
+        "voorbeeld": "“nooit meer moeizaam opstaan”",
+        "uitleg": "De zin komt uit de folder van de maker."
+       },
+       {
+        "techniek": "Groot beloven",
+        "van": "sprekers",
+        "voorbeeld": "“revolutie op je nachtkastje”",
+        "uitleg": "De maker prijst zijn eigen product."
+       }
+      ],
+      "ontbreekt": [
+       "Hoeveel stroom hij gebruikt",
+       "Wat gebruikers ervan vinden"
+      ],
+      "vraag": "Zou je hem ook kopen zonder deze kop?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Het bedrijf",
+       "wanneer": "2024",
+       "feit": "Twee studenten richten het bedrijf op.",
+       "bronnen": [
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/wekker"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/wekker"
+        }
+       ]
+      },
+      {
+       "groep": "Techniek",
+       "wanneer": "Opwarmen",
+       "feit": "Een klein kopje water verhitten kost met een gewoon stopcontact ongeveer een minuut.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/wekker"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/wekker"
+        }
+       ]
+      }
      ]
     },
     {
@@ -454,6 +1826,96 @@
        "naam": "De Voorbeeldkrant",
        "url": "https://example.org/index/school"
       }
+     ],
+     "bericht": "Leerlingen van zes scholen leren teksten van AI controleren. Ze zoeken bij elke bewering een tweede bron.\n\nDe lessen duren acht weken. Daarna maken de leerlingen een eigen schoolkrant.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Een helder bericht. Het resultaat moet nog blijken.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "Zes scholen doen mee.",
+        "status": "bevestigd",
+        "uitleg": "De gemeente noemt de scholen bij naam.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/school"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/school"
+         }
+        ]
+       },
+       {
+        "claim": "De lessen duren acht weken.",
+        "status": "bevestigd",
+        "uitleg": "Zo staat het ook in het lesplan.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/school"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/school"
+         }
+        ]
+       },
+       {
+        "claim": "Leerlingen trappen daarna niet meer in nepnieuws.",
+        "status": "onbewezen",
+        "uitleg": "Dat hoopt een docent. Het is nog niet gemeten.",
+        "bronnen": []
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Hoe de scholen het resultaat gaan meten"
+      ],
+      "vraag": "Welke bewering controleerde jij vandaag?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De lessen",
+       "wanneer": "Leeftijd",
+       "feit": "De lessen zijn voor leerlingen van 11 tot 14 jaar.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/school"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/school"
+        }
+       ]
+      },
+      {
+       "groep": "Wat eraan voorafging",
+       "wanneer": "2026",
+       "feit": "Een proef op één school kreeg van ouders een 8.",
+       "bronnen": [
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/school"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/school"
+        }
+       ]
+      }
      ]
     },
     {
@@ -470,6 +1932,101 @@
       {
        "naam": "Gemeente Voorbeeldstad",
        "url": "https://example.com/index/robot"
+      }
+     ],
+     "bericht": "Een robot bezorgt drie maanden lang post op de Voorbeelddijk. Er loopt altijd iemand mee.\n\nDe robot rijdt zo snel als een voetganger. Hij stopt vanzelf voor mensen en honden.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "De proef klopt. Over banen zegt het bericht terecht niets.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De proef duurt drie maanden.",
+        "status": "bevestigd",
+        "uitleg": "Gemeente en radio noemen dezelfde periode.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/robot"
+         },
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/robot"
+         }
+        ]
+       },
+       {
+        "claim": "Er loopt altijd iemand mee.",
+        "status": "bevestigd",
+        "uitleg": "Dat is een eis in de vergunning.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/robot"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/robot"
+         }
+        ]
+       },
+       {
+        "claim": "De robot stopt voor honden.",
+        "status": "een_bron",
+        "uitleg": "Alleen de maker zegt dit.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/robot"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Wat er na de proef gebeurt"
+      ],
+      "vraag": "Zou jij hem gedag zeggen?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De regels",
+       "wanneer": "Stoep",
+       "feit": "Een robot op de stoep mag niet sneller dan 6 kilometer per uur.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/robot"
+        },
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/robot"
+        }
+       ]
+      },
+      {
+       "groep": "Wat eraan voorafging",
+       "wanneer": "2025",
+       "feit": "In een andere stad stopte zo’n proef na klachten over smalle stoepen.",
+       "bronnen": [
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/robot"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/robot"
+        }
+       ]
       }
      ]
     },
@@ -488,6 +2045,98 @@
        "naam": "Radio Voorbeeld",
        "url": "https://radio.example.org/index/update"
       }
+     ],
+     "bericht": "Een nieuwe update maakt oude telefoons sneller. Dat zegt een testpanel dat zes toestellen probeerde.\n\nBij drie toestellen was het verschil goed te merken. Bij de andere drie bijna niet.",
+     "verschil": "De Voorbeeldkrant noemt de winst groot. Radio Voorbeeld zegt dat het per toestel verschilt.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Half waar: bij drie van de zes toestellen merk je het.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 1,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "De update maakt oude telefoons sneller.",
+        "status": "deels",
+        "uitleg": "Bij drie van de zes geteste toestellen was er duidelijk verschil.",
+        "bronnen": [
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/update"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/update"
+         }
+        ]
+       },
+       {
+        "claim": "De update is gratis.",
+        "status": "bevestigd",
+        "uitleg": "Maker en testpanel melden dit.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/update"
+         },
+         {
+          "naam": "Cijferbureau Voorbeeld",
+          "url": "https://cijfers.example.org/index/update"
+         }
+        ]
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Halve waarheid",
+        "van": "redactie",
+        "voorbeeld": "“weer als nieuw”",
+        "uitleg": "Dat gold voor de helft van de toestellen."
+       }
+      ],
+      "ontbreekt": [
+       "Welke toestellen niet sneller werden"
+      ],
+      "vraag": "Wat staat er in de kop, en wat in de test?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De update",
+       "wanneer": "Toestellen",
+       "feit": "De update werkt op telefoons vanaf bouwjaar 2021.",
+       "bronnen": [
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/update"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/update"
+        }
+       ]
+      },
+      {
+       "groep": "Waarom trager?",
+       "wanneer": "Accu",
+       "feit": "Een oude accu kan een telefoon langzamer maken.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/update"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/update"
+        }
+       ]
+      }
      ]
     },
     {
@@ -504,6 +2153,90 @@
       {
        "naam": "De Voorbeeldkrant",
        "url": "https://example.org/index/laadpaal"
+      }
+     ],
+     "bericht": "Nieuwe laadpalen in de provincie werken voortaan met elke laadpas. Je hoeft geen aparte pas per bedrijf meer te hebben.\n\nDe regel geldt vanaf vandaag. Oude palen worden voor 2028 aangepast.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Klopt, maar let op het woord ‘nieuwe’.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "Nieuwe palen werken met elke pas.",
+        "status": "bevestigd",
+        "uitleg": "Provincie en gemeente bevestigen de regel.",
+        "bronnen": [
+         {
+          "naam": "Provincie Voorbeeld",
+          "url": "https://example.net/index/laadpaal"
+         },
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/laadpaal"
+         }
+        ]
+       },
+       {
+        "claim": "Dat geldt nu voor alle palen.",
+        "status": "onjuist",
+        "uitleg": "Oude palen hebben tot 2028 de tijd.",
+        "bronnen": [
+         {
+          "naam": "Provincie Voorbeeld",
+          "url": "https://example.net/index/laadpaal"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/laadpaal"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Of de prijs per paal gelijk wordt"
+      ],
+      "vraag": "Hoeveel passen heb jij in je auto?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De regels",
+       "wanneer": "1 januari 2027",
+       "feit": "De nieuwe regel van de provincie gaat in.",
+       "bronnen": [
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/laadpaal"
+        },
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/laadpaal"
+        }
+       ]
+      },
+      {
+       "groep": "Laadpalen",
+       "wanneer": "Aantal",
+       "feit": "In de provincie staan 2.400 openbare laadpalen.",
+       "bronnen": [
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/laadpaal"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/laadpaal"
+        }
+       ]
       }
      ]
     },
@@ -526,6 +2259,96 @@
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/parkeerapp"
       }
+     ],
+     "bericht": "De parkeerapp lag gisteren vier uur plat. De storing is voorbij.\n\nBoetes uit die uren vervallen, zegt de gemeente. Je hoeft daar niets voor te doen.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Klopt, en de gemeente zegt zelf wat je kunt verwachten.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De storing duurde vier uur.",
+        "status": "bevestigd",
+        "uitleg": "Gemeente en twee redacties noemen dezelfde tijden.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/parkeerapp"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/parkeerapp"
+         }
+        ]
+       },
+       {
+        "claim": "Boetes uit die uren vervallen.",
+        "status": "bevestigd",
+        "uitleg": "Dat staat op de site van de gemeente.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/parkeerapp"
+         },
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/parkeerapp"
+         }
+        ]
+       },
+       {
+        "claim": "De storing kwam door een hack.",
+        "status": "onbewezen",
+        "uitleg": "Dat gaat rond op sociale media. Niemand heeft het bevestigd.",
+        "bronnen": []
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "De oorzaak van de storing"
+      ],
+      "vraag": "Van wie hoorde je de oorzaak het eerst?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De app",
+       "wanneer": "Gebruikers",
+       "feit": "Ruim 60.000 mensen gebruiken de parkeerapp.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/parkeerapp"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/parkeerapp"
+        }
+       ]
+      },
+      {
+       "groep": "Eerdere storing",
+       "wanneer": "Juni 2026",
+       "feit": "Toen lag de app een uur plat door een fout in een update.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/parkeerapp"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/parkeerapp"
+        }
+       ]
+      }
      ]
     },
     {
@@ -538,6 +2361,86 @@
       {
        "naam": "Radio Voorbeeld",
        "url": "https://radio.example.org/index/zonneboot"
+      }
+     ],
+     "bericht": "Studenten bouwen een boot die op zonlicht vaart. In mei vaart hij voor het eerst door de gracht.\n\nEr passen acht mensen in. De studenten zoeken nog een naam.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Hele artikel",
+      "oordeel": "De bouw klopt. De rest moet blijken in mei.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "Studenten bouwen een zonneboot.",
+        "status": "bevestigd",
+        "uitleg": "Ook de gemeente noemt het plan, bij de aanvraag voor een ligplaats.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/zonneboot"
+         },
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/zonneboot"
+         }
+        ]
+       },
+       {
+        "claim": "De boot vaart de hele dag zonder opladen.",
+        "status": "een_bron",
+        "uitleg": "Alleen de studenten zeggen dit.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/zonneboot"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Wat er gebeurt als het regent"
+      ],
+      "vraag": "Hoe zou jij hem noemen?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De regels",
+       "wanneer": "Gracht",
+       "feit": "Boten in de gracht mogen niet sneller dan 6 kilometer per uur.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/zonneboot"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/zonneboot"
+        }
+       ]
+      },
+      {
+       "groep": "Wat eraan voorafging",
+       "wanneer": "2026",
+       "feit": "De gemeente geeft de studenten een plek in de haven.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/zonneboot"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/zonneboot"
+        }
+       ]
       }
      ]
     }
@@ -565,6 +2468,90 @@
        "naam": "Radio Voorbeeld",
        "url": "https://radio.example.org/index/markt"
       }
+     ],
+     "bericht": "De dinsdagmarkt groeit van 40 naar 52 kramen. Er komen vooral kramen met eten bij.\n\nDe markt schuift daardoor een straat op. De tijden blijven hetzelfde.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "De cijfers kloppen en zijn na te tellen.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "Er staan nu 52 kramen.",
+        "status": "bevestigd",
+        "uitleg": "De gemeente telt en verhuurt de plekken.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/markt"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/markt"
+         }
+        ]
+       },
+       {
+        "claim": "Het waren er 40.",
+        "status": "bevestigd",
+        "uitleg": "Dat aantal staat in het jaarverslag van 2025.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/markt"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/markt"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Hoeveel klanten er komen"
+      ],
+      "vraag": "Welke kraam mis jij nog?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De markt",
+       "wanneer": "1874",
+       "feit": "Voorbeeldstad krijgt een vaste weekmarkt.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/markt"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/markt"
+        }
+       ]
+      },
+      {
+       "groep": "De markt",
+       "wanneer": "Kosten",
+       "feit": "Een plek kost 38 euro per dag.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/markt"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/markt"
+        }
+       ]
+      }
      ]
     },
     {
@@ -581,6 +2568,101 @@
       {
        "naam": "De Voorbeeldkrant",
        "url": "https://example.org/index/fiets"
+      }
+     ],
+     "bericht": "Een fietsenmaker zoekt twintig leerlingen. De wachttijd voor een reparatie is drie weken.\n\nLeerlingen krijgen loon en een diploma. De opleiding duurt een jaar.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Klopt. Het is wel een oproep van het bedrijf zelf.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "Het bedrijf zoekt twintig leerlingen.",
+        "status": "bevestigd",
+        "uitleg": "De vacature staat open en twee redacties melden het.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/fiets"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/fiets"
+         }
+        ]
+       },
+       {
+        "claim": "De wachttijd is drie weken.",
+        "status": "bevestigd",
+        "uitleg": "Het cijferbureau noemt drie weken als gemiddelde in de stad.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/fiets"
+         },
+         {
+          "naam": "Cijferbureau Voorbeeld",
+          "url": "https://cijfers.example.org/index/fiets"
+         }
+        ]
+       },
+       {
+        "claim": "Iedereen krijgt daarna een baan.",
+        "status": "een_bron",
+        "uitleg": "Alleen de eigenaar belooft dit.",
+        "bronnen": [
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/fiets"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Wat leerlingen verdienen"
+      ],
+      "vraag": "Repareer jij je eigen band?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De opleiding",
+       "wanneer": "Duur",
+       "feit": "De opleiding duurt een jaar, met één schooldag per week.",
+       "bronnen": [
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/fiets"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/fiets"
+        }
+       ]
+      },
+      {
+       "groep": "Fietsen in cijfers",
+       "wanneer": "2026",
+       "feit": "In Voorbeeldstad gaan per dag 70.000 mensen op de fiets.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/fiets"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/fiets"
+        }
+       ]
       }
      ]
     },
@@ -603,6 +2685,90 @@
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/huur"
       }
+     ],
+     "bericht": "Winkels in het centrum betalen in 2027 dezelfde huur als vorig jaar. Verhuurders en winkeliers spraken dat samen af.\n\nDe afspraak geldt voor één jaar en voor 140 winkels.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "De afspraak klopt. Niet elke winkel valt eronder.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De huur blijft in 2027 gelijk.",
+        "status": "bevestigd",
+        "uitleg": "Beide partijen en de gemeente bevestigen dit.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/huur"
+         },
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/huur"
+         }
+        ]
+       },
+       {
+        "claim": "Dat geldt voor alle winkels in de stad.",
+        "status": "onjuist",
+        "uitleg": "Het gaat om 140 winkels in het centrum.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/huur"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/huur"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Wat er in 2028 gebeurt"
+      ],
+      "vraag": "Wie onderhandelde hier voor wie?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De afspraak",
+       "wanneer": "December 2026",
+       "feit": "Verhuurders en winkeliers tekenen de afspraak.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/huur"
+        },
+        {
+         "naam": "Voorbeeld Vandaag",
+         "url": "https://example.edu/index/huur"
+        }
+       ]
+      },
+      {
+       "groep": "Huur in cijfers",
+       "wanneer": "2026",
+       "feit": "De gemiddelde huur steeg dat jaar met 4 procent.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/huur"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/huur"
+        }
+       ]
+      }
      ]
     },
     {
@@ -619,6 +2785,104 @@
       {
        "naam": "Radio Voorbeeld",
        "url": "https://radio.example.org/index/meel"
+      }
+     ],
+     "bericht": "De Bakkersbond verwacht dat meel dit jaar duurder wordt. Brood en gebak kunnen dan ook meer kosten.\n\nEen onderzoeker ziet dat anders. Volgens haar was de oogst juist goed.",
+     "verschil": "Radio Voorbeeld laat de onderzoeker aan het woord. De Voorbeeldkrant noemt haar niet.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Twee deskundigen, twee verwachtingen. Niemand weet het nog.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 1,
+       "sprekers": 2
+      },
+      "feiten": [
+       {
+        "claim": "Meel wordt dit jaar duurder.",
+        "status": "betwist",
+        "uitleg": "De bond verwacht een stijging, een onderzoeker niet.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/meel"
+         },
+         {
+          "naam": "Cijferbureau Voorbeeld",
+          "url": "https://cijfers.example.org/index/meel"
+         }
+        ]
+       },
+       {
+        "claim": "De oogst van 2026 was goed.",
+        "status": "bevestigd",
+        "uitleg": "Cijferbureau en provincie melden dit.",
+        "bronnen": [
+         {
+          "naam": "Cijferbureau Voorbeeld",
+          "url": "https://cijfers.example.org/index/meel"
+         },
+         {
+          "naam": "Provincie Voorbeeld",
+          "url": "https://example.net/index/meel"
+         }
+        ]
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Dreiging",
+        "van": "redactie",
+        "voorbeeld": "“waarschuwt”",
+        "uitleg": "Een verwachting klinkt zo zwaarder."
+       },
+       {
+        "techniek": "Belang",
+        "van": "sprekers",
+        "voorbeeld": "“wij kunnen niet anders”",
+        "uitleg": "De bond komt op voor bakkers die hun prijs willen verhogen."
+       }
+      ],
+      "ontbreekt": [
+       "De mening van de onderzoeker, in één van de twee artikelen"
+      ],
+      "vraag": "Van wie wil je het derde geluid horen?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De prijs",
+       "wanneer": "December 2026",
+       "feit": "Een kilo meel kost in de winkel gemiddeld 1,10 euro.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/meel"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/meel"
+        }
+       ]
+      },
+      {
+       "groep": "De bond",
+       "wanneer": "Leden",
+       "feit": "De Bakkersbond telt 64 bakkers.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/meel"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/meel"
+        }
+       ]
       }
      ]
     },
@@ -637,6 +2901,93 @@
        "naam": "De Voorbeeldkrant",
        "url": "https://example.org/index/vierdaags"
       }
+     ],
+     "bericht": "Een kwart van de ondervraagde bedrijven probeert een werkweek van vier dagen. Dat blijkt uit een peiling onder tachtig bedrijven.\n\nDe meeste zijn kleine kantoren. Winkels en zorg deden niet mee.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Het cijfer klopt voor tachtig bedrijven, niet voor alle bedrijven.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 1,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "Een kwart van de bedrijven test de vierdaagse week.",
+        "status": "deels",
+        "uitleg": "Dat geldt voor 20 van de 80 ondervraagde bedrijven.",
+        "bronnen": [
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/vierdaags"
+         },
+         {
+          "naam": "Cijferbureau Voorbeeld",
+          "url": "https://cijfers.example.org/index/vierdaags"
+         }
+        ]
+       },
+       {
+        "claim": "Werknemers doen in vier dagen evenveel.",
+        "status": "een_bron",
+        "uitleg": "Alleen het onderzoeksbureau zegt dit.",
+        "bronnen": [
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/vierdaags"
+         }
+        ]
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Cijfer zonder maat",
+        "van": "redactie",
+        "voorbeeld": "“een kwart van de bedrijven”",
+        "uitleg": "Pas onderaan staat dat het om tachtig bedrijven gaat."
+       }
+      ],
+      "ontbreekt": [
+       "Wie de peiling betaalde"
+      ],
+      "vraag": "Hoe groot moet een peiling zijn voordat jij hem deelt?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De peiling",
+       "wanneer": "Aantal",
+       "feit": "Er deden 80 bedrijven mee. De stad telt er ruim 5.000.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/vierdaags"
+        },
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/vierdaags"
+        }
+       ]
+      },
+      {
+       "groep": "De peiling",
+       "wanneer": "Opdracht",
+       "feit": "Een bureau dat advies geeft over werktijden betaalde de peiling.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/vierdaags"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/vierdaags"
+        }
+       ]
+      }
      ]
     },
     {
@@ -654,6 +3005,101 @@
        "naam": "Radio Voorbeeld",
        "url": "https://radio.example.org/index/haven"
       }
+     ],
+     "bericht": "De haven krijgt een tweede kade. De bouw begint dit najaar en duurt twee jaar.\n\nDaarna kunnen er twee schepen tegelijk lossen. Het plan kost 18 miljoen euro.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Het plan en het bedrag kloppen.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "De bouw begint dit najaar.",
+        "status": "bevestigd",
+        "uitleg": "Gemeente en provincie noemen dezelfde planning.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/haven"
+         },
+         {
+          "naam": "Provincie Voorbeeld",
+          "url": "https://example.net/index/haven"
+         }
+        ]
+       },
+       {
+        "claim": "Het kost 18 miljoen euro.",
+        "status": "bevestigd",
+        "uitleg": "Dat bedrag staat in de begroting.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/haven"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/haven"
+         }
+        ]
+       },
+       {
+        "claim": "Het levert 200 banen op.",
+        "status": "een_bron",
+        "uitleg": "Alleen het havenbedrijf noemt dit aantal.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/haven"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Hoe het aantal banen is berekend"
+      ],
+      "vraag": "Wie telt straks die banen na?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De haven",
+       "wanneer": "1922",
+       "feit": "De eerste kade gaat open.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/haven"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/haven"
+        }
+       ]
+      },
+      {
+       "groep": "Het besluit",
+       "wanneer": "November 2026",
+       "feit": "De provincie betaalt 7 van de 18 miljoen euro.",
+       "bronnen": [
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/haven"
+        },
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/haven"
+        }
+       ]
+      }
      ]
     },
     {
@@ -666,6 +3112,125 @@
       {
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/contant"
+      }
+     ],
+     "bericht": "Een betaalbedrijf voorspelt dat contant geld volgend jaar verdwijnt. Het bedrijf verdient aan betalen met een pas.\n\nWinkels moeten contant geld nog steeds aannemen. Dat staat in de regels van de provincie.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Hele artikel",
+      "oordeel": "De voorspelling klopt niet en komt van een bedrijf met een belang.",
+      "echt": {
+       "status": "let op",
+       "tekst": "Datum en redactie staan erbij. Het artikel heeft maar één bron."
+      },
+      "sturing": {
+       "redactie": 3,
+       "sprekers": 3
+      },
+      "feiten": [
+       {
+        "claim": "Contant geld is volgend jaar weg.",
+        "status": "onjuist",
+        "uitleg": "De regel om contant geld aan te nemen loopt tot 2032.",
+        "bronnen": [
+         {
+          "naam": "Provincie Voorbeeld",
+          "url": "https://example.net/index/contant"
+         },
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/contant"
+         }
+        ]
+       },
+       {
+        "claim": "Mensen betalen vaker met een pas.",
+        "status": "bevestigd",
+        "uitleg": "Het cijferbureau ziet dat ook.",
+        "bronnen": [
+         {
+          "naam": "Cijferbureau Voorbeeld",
+          "url": "https://cijfers.example.org/index/contant"
+         },
+         {
+          "naam": "Provincie Voorbeeld",
+          "url": "https://example.net/index/contant"
+         }
+        ]
+       },
+       {
+        "claim": "Contant geld is onveilig.",
+        "status": "betwist",
+        "uitleg": "Daar denken deskundigen verschillend over.",
+        "bronnen": [
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/contant"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/contant"
+         }
+        ]
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Belang niet genoemd",
+        "van": "redactie",
+        "voorbeeld": "“volgens een betaalexpert”",
+        "uitleg": "De expert werkt bij het betaalbedrijf."
+       },
+       {
+        "techniek": "Voorspelling als feit",
+        "van": "redactie",
+        "voorbeeld": "“is volgend jaar weg”",
+        "uitleg": "De kop laat geen twijfel toe."
+       },
+       {
+        "techniek": "Druk zetten",
+        "van": "sprekers",
+        "voorbeeld": "“wie nu niet overstapt, is te laat”",
+        "uitleg": "Het bedrijf wil pinautomaten verkopen."
+       }
+      ],
+      "ontbreekt": [
+       "Dat winkels contant geld moeten aannemen",
+       "Dat het bedrijf er zelf aan verdient"
+      ],
+      "vraag": "Wie heeft er baat bij dat jij dit deelt?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De regels",
+       "wanneer": "Tot 2032",
+       "feit": "Winkels in Voorbeeld moeten contant geld aannemen.",
+       "bronnen": [
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/contant"
+        },
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/contant"
+        }
+       ]
+      },
+      {
+       "groep": "Betalen in cijfers",
+       "wanneer": "2026",
+       "feit": "Van alle betalingen was 1 op de 5 contant.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/contant"
+        },
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/contant"
+        }
+       ]
       }
      ]
     }
@@ -689,6 +3254,103 @@
        "naam": "De Voorbeeldkrant",
        "url": "https://example.org/index/derby"
       }
+     ],
+     "bericht": "Voorbeeldstad won de derby met 2-1. Het beslissende doelpunt viel in de laatste minuut, uit een hoekschop.\n\nDe club staat nu derde. Volgende week wacht de koploper.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "De uitslag klopt. Over de hoekschop wordt nog gepraat.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "Het werd 2-1.",
+        "status": "bevestigd",
+        "uitleg": "Beide redacties melden dezelfde uitslag.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/derby"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/derby"
+         }
+        ]
+       },
+       {
+        "claim": "De club staat derde.",
+        "status": "bevestigd",
+        "uitleg": "Dat klopt met de stand van de bond.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/derby"
+         },
+         {
+          "naam": "Cijferbureau Voorbeeld",
+          "url": "https://cijfers.example.org/index/derby"
+         }
+        ]
+       },
+       {
+        "claim": "De hoekschop was onterecht.",
+        "status": "betwist",
+        "uitleg": "De tegenstander vindt van wel, de scheidsrechter van niet.",
+        "bronnen": [
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/derby"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/derby"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [],
+      "vraag": "Zou je hetzelfde lezen als je voor de ander was?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De derby",
+       "wanneer": "1926",
+       "feit": "De clubs spelen voor het eerst tegen elkaar.",
+       "bronnen": [
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/derby"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/derby"
+        }
+       ]
+      },
+      {
+       "groep": "De derby",
+       "wanneer": "Stand",
+       "feit": "Voorbeeldstad won 41 van de 97 derby’s.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/derby"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/derby"
+        }
+       ]
+      }
      ]
     },
     {
@@ -705,6 +3367,90 @@
       {
        "naam": "De Voorbeeldkrant",
        "url": "https://example.org/index/roeien"
+      }
+     ],
+     "bericht": "De vier van de roeiclub won goud op de Voorbeeldplas. Het verschil was een halve lengte.\n\nDe ploeg roeit pas sinds september samen. In april is de volgende wedstrijd.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Klopt tot op de halve lengte.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De vier won goud.",
+        "status": "bevestigd",
+        "uitleg": "Beide redacties en de uitslagenlijst melden dit.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/roeien"
+         },
+         {
+          "naam": "Cijferbureau Voorbeeld",
+          "url": "https://cijfers.example.org/index/roeien"
+         }
+        ]
+       },
+       {
+        "claim": "Het verschil was een halve lengte.",
+        "status": "bevestigd",
+        "uitleg": "Zo staat het ook in het verslag van de jury.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/roeien"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/roeien"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "De tijd van de ploeg"
+      ],
+      "vraag": "Hoe ver is een halve lengte volgens jou?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De club",
+       "wanneer": "1903",
+       "feit": "De roeiclub wordt opgericht.",
+       "bronnen": [
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/roeien"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/roeien"
+        }
+       ]
+      },
+      {
+       "groep": "Een lengte",
+       "wanneer": "Betekenis",
+       "feit": "Een lengte is de lengte van één boot. Bij een vier is dat ruim 13 meter.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/roeien"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/roeien"
+        }
+       ]
       }
      ]
     },
@@ -727,6 +3473,99 @@
        "naam": "De Voorbeeldkrant",
        "url": "https://example.org/index/duik"
       }
+     ],
+     "bericht": "De nieuwjaarsduik begint vandaag om 13.00 uur in plaats van 12.00 uur. De reddingsbrigade vroeg daarom.\n\nOm 12.00 uur was er nog te veel mist. Na afloop is er soep.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Een praktisch bericht dat klopt.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De duik begint om 13.00 uur.",
+        "status": "bevestigd",
+        "uitleg": "Gemeente en organisatie melden dezelfde tijd.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/duik"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/duik"
+         }
+        ]
+       },
+       {
+        "claim": "Het water is 4 graden.",
+        "status": "een_bron",
+        "uitleg": "Alleen de organisatie noemt dit.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/duik"
+         }
+        ]
+       },
+       {
+        "claim": "Er is soep na afloop.",
+        "status": "bevestigd",
+        "uitleg": "Beide redacties melden dit.",
+        "bronnen": [
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/duik"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/duik"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [],
+      "vraag": "Durf jij?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De duik",
+       "wanneer": "1998",
+       "feit": "De eerste nieuwjaarsduik heeft 40 deelnemers.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/duik"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/duik"
+        }
+       ]
+      },
+      {
+       "groep": "Veiligheid",
+       "wanneer": "Advies",
+       "feit": "De reddingsbrigade raadt aan hooguit een paar minuten in het water te blijven.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/duik"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/duik"
+        }
+       ]
+      }
      ]
     },
     {
@@ -743,6 +3582,95 @@
       {
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/trainer"
+      }
+     ],
+     "bericht": "De trainer van Voorbeeldstad vertrekt per direct. De club geeft geen reden.\n\nVolgens Voorbeeld Vandaag was er onrust in de kleedkamer. Spelers willen niets zeggen.",
+     "verschil": "De Voorbeeldkrant meldt alleen het vertrek. Voorbeeld Vandaag legt een verband met ruzie.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Het vertrek klopt. De reden is niet bekend.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 2,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De trainer vertrekt per direct.",
+        "status": "bevestigd",
+        "uitleg": "De club en beide redacties melden dit.",
+        "bronnen": [
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/trainer"
+         },
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/trainer"
+         }
+        ]
+       },
+       {
+        "claim": "Er was ruzie met spelers.",
+        "status": "onbewezen",
+        "uitleg": "Het artikel noemt geen naam, geen bron en geen voorbeeld.",
+        "bronnen": []
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Verdenking zonder feit",
+        "van": "redactie",
+        "voorbeeld": "“het rommelde al langer”",
+        "uitleg": "Er staat niet wie dat zegt of wat er gebeurde."
+       },
+       {
+        "techniek": "Stilte als bewijs",
+        "van": "redactie",
+        "voorbeeld": "“spelers zwijgen”",
+        "uitleg": "Niets zeggen kan veel redenen hebben."
+       }
+      ],
+      "ontbreekt": [
+       "Een reactie van de trainer"
+      ],
+      "vraag": "Wat weet je nu echt?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De trainer",
+       "wanneer": "Sinds 2024",
+       "feit": "Hij begon in de zomer van 2024 bij de club.",
+       "bronnen": [
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/trainer"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/trainer"
+        }
+       ]
+      },
+      {
+       "groep": "De club",
+       "wanneer": "Resultaten",
+       "feit": "De club won dit seizoen 9 van de 17 wedstrijden.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/trainer"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/trainer"
+        }
+       ]
       }
      ]
     },
@@ -761,6 +3689,96 @@
        "naam": "Radio Voorbeeld",
        "url": "https://radio.example.org/index/marathon"
       }
+     ],
+     "bericht": "De marathon gaat dit jaar langs de dijk. De start en finish blijven op het plein.\n\nDoor de nieuwe route hoeven er minder straten dicht. De marathon is op 11 april.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Klopt, en de kaart staat online.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De route gaat langs de dijk.",
+        "status": "bevestigd",
+        "uitleg": "De gemeente publiceerde de kaart.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/marathon"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/marathon"
+         }
+        ]
+       },
+       {
+        "claim": "Er gaan minder straten dicht.",
+        "status": "bevestigd",
+        "uitleg": "Het zijn er 14 in plaats van 31.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/marathon"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/marathon"
+         }
+        ]
+       },
+       {
+        "claim": "De route is sneller.",
+        "status": "onbewezen",
+        "uitleg": "Dat zegt een loper. Het is niet gemeten.",
+        "bronnen": []
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Hoeveel wind er op de dijk staat"
+      ],
+      "vraag": "Dijk of stad, wat loop jij liever?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De marathon",
+       "wanneer": "2004",
+       "feit": "De eerste marathon heeft 600 lopers.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/marathon"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/marathon"
+        }
+       ]
+      },
+      {
+       "groep": "Afstand",
+       "wanneer": "Lengte",
+       "feit": "Een marathon is 42,195 kilometer.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/marathon"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/marathon"
+        }
+       ]
+      }
      ]
     },
     {
@@ -778,6 +3796,90 @@
        "naam": "Gemeente Voorbeeldstad",
        "url": "https://example.com/index/schaats"
       }
+     ],
+     "bericht": "De schaatsbaan gaat vandaag open, ook al is het tien graden. De baan gebruikt koeling.\n\nDe baan blijft open tot en met 1 maart. Een kaartje kost 4 euro.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Klopt. Over het stroomverbruik lees je niets.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De baan gaat vandaag open.",
+        "status": "bevestigd",
+        "uitleg": "Gemeente en radio melden dit.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/schaats"
+         },
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/schaats"
+         }
+        ]
+       },
+       {
+        "claim": "Een kaartje kost 4 euro.",
+        "status": "bevestigd",
+        "uitleg": "De prijs staat op de site van de gemeente.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/schaats"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/schaats"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Hoeveel stroom de koeling gebruikt"
+      ],
+      "vraag": "Wat zou je nog willen weten van deze baan?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De baan",
+       "wanneer": "Techniek",
+       "feit": "Onder het ijs liggen buizen met een koude vloeistof.",
+       "bronnen": [
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/schaats"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/schaats"
+        }
+       ]
+      },
+      {
+       "groep": "De baan",
+       "wanneer": "2025",
+       "feit": "Vorig jaar kwamen er 32.000 bezoekers.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/schaats"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/schaats"
+        }
+       ]
+      }
      ]
     },
     {
@@ -794,6 +3896,101 @@
       {
        "naam": "Radio Voorbeeld",
        "url": "https://radio.example.org/index/beker"
+      }
+     ],
+     "bericht": "Een dorpsclub speelt in februari voor de beker tegen een profclub. Dat is nog nooit gebeurd.\n\nDe club heeft 210 leden. De wedstrijd is in het stadion van de profs.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Het nieuws klopt. De kop maakt het verschil groter dan nodig.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 1,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "De club speelt voor het eerst tegen profs.",
+        "status": "bevestigd",
+        "uitleg": "De club en de bond bevestigen dit.",
+        "bronnen": [
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/beker"
+         },
+         {
+          "naam": "Cijferbureau Voorbeeld",
+          "url": "https://cijfers.example.org/index/beker"
+         }
+        ]
+       },
+       {
+        "claim": "De club heeft 210 leden.",
+        "status": "bevestigd",
+        "uitleg": "Beide redacties noemen dit aantal.",
+        "bronnen": [
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/beker"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/beker"
+         }
+        ]
+       },
+       {
+        "claim": "De club is kansloos.",
+        "status": "onbewezen",
+        "uitleg": "Dat is een verwachting van een oud-speler.",
+        "bronnen": []
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Klein maken",
+        "van": "redactie",
+        "voorbeeld": "“dwerg tegen reus”",
+        "uitleg": "Het beeld bepaalt al wie er gaat verliezen."
+       }
+      ],
+      "ontbreekt": [],
+      "vraag": "Voor wie ben jij nu, en waarom?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De beker",
+       "wanneer": "Opzet",
+       "feit": "Ook amateurclubs mogen meedoen aan de beker.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/beker"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/beker"
+        }
+       ]
+      },
+      {
+       "groep": "De club",
+       "wanneer": "1951",
+       "feit": "De club wordt opgericht door boeren uit het dorp.",
+       "bronnen": [
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/beker"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/beker"
+        }
+       ]
       }
      ]
     }
@@ -821,6 +4018,105 @@
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/nachttrein"
       }
+     ],
+     "bericht": "Vanaf april rijdt er een nachttrein naar de kust. Hij gaat drie keer per week.\n\nKaarten zijn er vanaf 1 maart. De reis duurt negen uur.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Klopt. De prijs is nog niet bekend.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De trein rijdt vanaf april.",
+        "status": "bevestigd",
+        "uitleg": "Provincie en twee redacties melden dit.",
+        "bronnen": [
+         {
+          "naam": "Provincie Voorbeeld",
+          "url": "https://example.net/index/nachttrein"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/nachttrein"
+         }
+        ]
+       },
+       {
+        "claim": "Hij gaat drie keer per week.",
+        "status": "bevestigd",
+        "uitleg": "Dat staat in de dienstregeling.",
+        "bronnen": [
+         {
+          "naam": "Provincie Voorbeeld",
+          "url": "https://example.net/index/nachttrein"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/nachttrein"
+         }
+        ]
+       },
+       {
+        "claim": "Een kaartje kost 29 euro.",
+        "status": "deels",
+        "uitleg": "Dat is de laagste prijs. De gewone prijs is nog niet bekend.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/nachttrein"
+         },
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/nachttrein"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "De gewone prijs van een bed"
+      ],
+      "vraag": "Bij welke prijs zou jij instappen?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De trein",
+       "wanneer": "2014",
+       "feit": "De vorige nachttrein stopt door te weinig reizigers.",
+       "bronnen": [
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/nachttrein"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/nachttrein"
+        }
+       ]
+      },
+      {
+       "groep": "De trein",
+       "wanneer": "Plaatsen",
+       "feit": "Er zijn 320 plaatsen, waarvan 180 bedden.",
+       "bronnen": [
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/nachttrein"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/nachttrein"
+        }
+       ]
+      }
      ]
     },
     {
@@ -838,6 +4134,90 @@
        "naam": "Radio Voorbeeld",
        "url": "https://radio.example.org/index/pont"
       }
+     ],
+     "bericht": "De pont is deze winter gratis. De gemeente hoopt zo dat er minder verkeer over de brug gaat.\n\nHet geldt tot 1 april, voor voetgangers en fietsers.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Klopt. Of het werkt, weten we in april.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De pont is gratis tot 1 april.",
+        "status": "bevestigd",
+        "uitleg": "Gemeente en radio melden dit.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/pont"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/pont"
+         }
+        ]
+       },
+       {
+        "claim": "Auto’s varen ook gratis mee.",
+        "status": "onjuist",
+        "uitleg": "Het geldt alleen voor voetgangers en fietsers.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/pont"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/pont"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Wat dit de gemeente kost"
+      ],
+      "vraag": "Zou jij de auto laten staan?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De pont",
+       "wanneer": "Normaal",
+       "feit": "Een overtocht kost normaal 1,20 euro.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/pont"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/pont"
+        }
+       ]
+      },
+      {
+       "groep": "De pont",
+       "wanneer": "Reizigers",
+       "feit": "De pont vervoert ongeveer 900 mensen per dag.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/pont"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/pont"
+        }
+       ]
+      }
      ]
     },
     {
@@ -854,6 +4234,108 @@
       {
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/camping"
+      }
+     ],
+     "bericht": "Auto’s mogen niet meer op camping Het Voorbeeld staan. Gasten parkeren aan de rand en krijgen een bolderkar.\n\nDe camping zelf blijft gewoon open. Sommige gasten zijn niet blij met de maatregel.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "De camping blijft open. Alleen de auto moet naar de rand.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 1,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "Auto’s moeten aan de rand parkeren.",
+        "status": "bevestigd",
+        "uitleg": "Beide redacties en de camping melden dit.",
+        "bronnen": [
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/camping"
+         },
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/camping"
+         }
+        ]
+       },
+       {
+        "claim": "De camping gaat dicht.",
+        "status": "onjuist",
+        "uitleg": "Dat denk je misschien door de kop. De camping blijft open.",
+        "bronnen": [
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/camping"
+         },
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/camping"
+         }
+        ]
+       },
+       {
+        "claim": "De meeste gasten zijn tegen.",
+        "status": "een_bron",
+        "uitleg": "Alleen één gast zegt dit.",
+        "bronnen": [
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/camping"
+         }
+        ]
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Misleidende kop",
+        "van": "redactie",
+        "voorbeeld": "“camping gaat dicht”",
+        "uitleg": "De rest van de zin staat op de volgende regel."
+       }
+      ],
+      "ontbreekt": [
+       "Hoe ver lopen het is vanaf de parkeerplaats"
+      ],
+      "vraag": "Las je de kop of het artikel?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De camping",
+       "wanneer": "Plekken",
+       "feit": "De camping heeft 160 plekken.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/camping"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/camping"
+        }
+       ]
+      },
+      {
+       "groep": "Waarom",
+       "wanneer": "2026",
+       "feit": "De camping kreeg klachten over drukte en stof van auto’s.",
+       "bronnen": [
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/camping"
+        },
+        {
+         "naam": "Voorbeeld Vandaag",
+         "url": "https://example.edu/index/camping"
+        }
+       ]
       }
      ]
     },
@@ -876,6 +4358,90 @@
        "naam": "De Voorbeeldkrant",
        "url": "https://example.org/index/wandelen"
       }
+     ],
+     "bericht": "Er is een nieuwe wandelroute van 90 kilometer. De route gaat langs twaalf dorpen.\n\nJe kunt hem in zes dagen lopen. Bij elk dorp is een plek om te slapen.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Klopt, en de route is overal aangegeven.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De route is 90 kilometer lang.",
+        "status": "bevestigd",
+        "uitleg": "Gemeente en krant noemen dezelfde afstand.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/wandelen"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/wandelen"
+         }
+        ]
+       },
+       {
+        "claim": "Hij gaat langs twaalf dorpen.",
+        "status": "bevestigd",
+        "uitleg": "De kaart laat ze alle twaalf zien.",
+        "bronnen": [
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/wandelen"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/wandelen"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Hoe zwaar de route is"
+      ],
+      "vraag": "Zes dagen of één dorp?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De route",
+       "wanneer": "Borden",
+       "feit": "Langs de route staan 240 bordjes.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/wandelen"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/wandelen"
+        }
+       ]
+      },
+      {
+       "groep": "De route",
+       "wanneer": "1890",
+       "feit": "Een deel volgt een oud pad van postbodes.",
+       "bronnen": [
+        {
+         "naam": "Gemeente Voorbeeldstad",
+         "url": "https://example.com/index/wandelen"
+        },
+        {
+         "naam": "De Voorbeeldkrant",
+         "url": "https://example.org/index/wandelen"
+        }
+       ]
+      }
      ]
     },
     {
@@ -893,6 +4459,90 @@
        "naam": "De Voorbeeldkrant",
        "url": "https://example.org/index/vliegveld"
       }
+     ],
+     "bericht": "Op het vliegveld mag je laptop bij een proef in de tas blijven. Nieuwe scanners maken een beeld van alle kanten.\n\nDe proef loopt tot juni en geldt voor twee van de acht rijen.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Alle artikelen",
+      "oordeel": "Klopt, maar alleen bij twee van de acht rijen.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De laptop mag in de tas blijven.",
+        "status": "deels",
+        "uitleg": "Dat geldt alleen bij de twee rijen van de proef.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/vliegveld"
+         },
+         {
+          "naam": "De Voorbeeldkrant",
+          "url": "https://example.org/index/vliegveld"
+         }
+        ]
+       },
+       {
+        "claim": "De proef loopt tot juni.",
+        "status": "bevestigd",
+        "uitleg": "Vliegveld en provincie noemen dezelfde maand.",
+        "bronnen": [
+         {
+          "naam": "Provincie Voorbeeld",
+          "url": "https://example.net/index/vliegveld"
+         },
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/vliegveld"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Of de rijen er korter van worden"
+      ],
+      "vraag": "Welke rij zou jij kiezen?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De scanner",
+       "wanneer": "Techniek",
+       "feit": "De scanner draait om de tas en maakt een beeld in 3D.",
+       "bronnen": [
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/vliegveld"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/vliegveld"
+        }
+       ]
+      },
+      {
+       "groep": "Het vliegveld",
+       "wanneer": "Reizigers",
+       "feit": "In 2026 vertrokken er 1,1 miljoen mensen.",
+       "bronnen": [
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/vliegveld"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/vliegveld"
+        }
+       ]
+      }
      ]
     },
     {
@@ -906,6 +4556,101 @@
        "naam": "Voorbeeld Vandaag",
        "url": "https://example.edu/index/meer"
       }
+     ],
+     "bericht": "Hotels aan het Meer van Voorbeeld hebben minder boekingen dan vorig jaar. Hoe groot het verschil is, staat er niet bij.\n\nVoorbeeld Vandaag wijst naar drukte en hoge prijzen. De hotels noemen zelf geen oorzaak.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Hele artikel",
+      "oordeel": "Er zijn minder boekingen. De oorzaak is gegokt.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 2,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "Hotels melden minder boekingen.",
+        "status": "bevestigd",
+        "uitleg": "Ook het cijferbureau ziet een daling, van 3 procent.",
+        "bronnen": [
+         {
+          "naam": "Voorbeeld Vandaag",
+          "url": "https://example.edu/index/meer"
+         },
+         {
+          "naam": "Cijferbureau Voorbeeld",
+          "url": "https://cijfers.example.org/index/meer"
+         }
+        ]
+       },
+       {
+        "claim": "Toeristen mijden het meer.",
+        "status": "onbewezen",
+        "uitleg": "Niemand heeft toeristen naar hun reden gevraagd.",
+        "bronnen": []
+       },
+       {
+        "claim": "Het komt door de hoge prijzen.",
+        "status": "onbewezen",
+        "uitleg": "Het artikel noemt geen bron voor deze oorzaak.",
+        "bronnen": []
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Oorzaak verzinnen",
+        "van": "redactie",
+        "voorbeeld": "“mijden”",
+        "uitleg": "Het woord zegt dat mensen bewust wegblijven. Dat is niet onderzocht."
+       },
+       {
+        "techniek": "Vaag cijfer",
+        "van": "redactie",
+        "voorbeeld": "“veel minder”",
+        "uitleg": "Het gaat om 3 procent."
+       }
+      ],
+      "ontbreekt": [
+       "Dat de daling 3 procent is",
+       "Het slechte weer van die zomer"
+      ],
+      "vraag": "Welke andere oorzaak kun je bedenken?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Cijfers",
+       "wanneer": "2026",
+       "feit": "De hotels aan het meer hadden 3 procent minder gasten dan in 2025.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/meer"
+        },
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/meer"
+        }
+       ]
+      },
+      {
+       "groep": "Het weer",
+       "wanneer": "Zomer 2026",
+       "feit": "Het regende die zomer op 41 dagen.",
+       "bronnen": [
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/meer"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/meer"
+        }
+       ]
+      }
      ]
     },
     {
@@ -918,6 +4663,86 @@
       {
        "naam": "Radio Voorbeeld",
        "url": "https://radio.example.org/index/stoomtrein"
+      }
+     ],
+     "bericht": "Op zondag rijdt er weer een stoomtrein. Vrijwilligers werkten acht jaar aan de locomotief.\n\nDe trein rijdt een rondje van een uur. De eerste rit is op 7 februari.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Hele artikel",
+      "oordeel": "Klopt. Een mooi verhaal dat niets mooier maakt.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Datum en redactie staan erbij."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "De stoomtrein rijdt weer op zondag.",
+        "status": "bevestigd",
+        "uitleg": "Ook de gemeente noemt de ritten in de agenda.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/stoomtrein"
+         },
+         {
+          "naam": "Gemeente Voorbeeldstad",
+          "url": "https://example.com/index/stoomtrein"
+         }
+        ]
+       },
+       {
+        "claim": "Vrijwilligers werkten er acht jaar aan.",
+        "status": "een_bron",
+        "uitleg": "Alleen de vrijwilligers vertellen dit.",
+        "bronnen": [
+         {
+          "naam": "Radio Voorbeeld",
+          "url": "https://radio.example.org/index/stoomtrein"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Wat een kaartje kost"
+      ],
+      "vraag": "Wie neem jij mee?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De locomotief",
+       "wanneer": "1929",
+       "feit": "De locomotief wordt gebouwd.",
+       "bronnen": [
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/stoomtrein"
+        },
+        {
+         "naam": "Cijferbureau Voorbeeld",
+         "url": "https://cijfers.example.org/index/stoomtrein"
+        }
+       ]
+      },
+      {
+       "groep": "De spoorlijn",
+       "wanneer": "1972",
+       "feit": "De gewone treinen op deze lijn stoppen.",
+       "bronnen": [
+        {
+         "naam": "Provincie Voorbeeld",
+         "url": "https://example.net/index/stoomtrein"
+        },
+        {
+         "naam": "Radio Voorbeeld",
+         "url": "https://radio.example.org/index/stoomtrein"
+        }
+       ]
       }
      ]
     }

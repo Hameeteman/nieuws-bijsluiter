@@ -4,7 +4,7 @@
 
 De AI analyseert, jij oordeelt.
 
-[Download de skill](https://github.com/Hameeteman/nieuws-bijsluiter/raw/main/nieuws-bijsluiter.skill) · [Versie voor Microsoft Copilot](#microsoft-copilot) · [Bekijk het voorbeeld](https://hameeteman.github.io/nieuws-bijsluiter/) (met verzonnen berichten) · [Bronnenlijst](skill/nieuws-bijsluiter/references/bronnen.md)
+[Download de skill](https://github.com/Hameeteman/nieuws-bijsluiter/raw/main/nieuws-bijsluiter.skill) · [Versie voor Microsoft Copilot](#microsoft-copilot) · [Bekijk het voorbeeld](https://hameeteman.github.io/nieuws-bijsluiter/) · [Bronnenlijst](skill/nieuws-bijsluiter/references/bronnen.md)
 
 ## Wat krijg je per bericht?
 
@@ -18,7 +18,7 @@ Je kiest zelf je onderwerpen, je bronnen, het Claude-model en hoe uitgebreid de 
 
 ## Nieuw: de News Index (proef)
 
-Eén scherm met de hoofdpunten van jouw onderwerpen, zoals je vroeger door teletekst bladerde. [Probeer het voorbeeld](https://hameeteman.github.io/nieuws-bijsluiter/) in je browser. De berichten daarin zijn verzonnen.
+Eén scherm met de hoofdpunten van jouw onderwerpen, zoals je vroeger door teletekst bladerde. [Probeer het voorbeeld](https://hameeteman.github.io/nieuws-bijsluiter/) in je browser, met echt nieuws over Microsoft en AI van 1 januari 2027. De teksten en bijsluiters zijn gemaakt door AI. Controleer belangrijke punten bij de bron.
 
 - **Achter elke kop** staan het aantal bronnen en drie blokjes. De blokjes zijn een snelle schatting door AI van hoe sterk de redactie je een kant op stuurt. Ze zeggen niet of het nieuws klopt.
 - **Tik op een kop** voor het bericht, de bijsluiter en de achtergrond. Die worden pas gemaakt als je erop tikt.

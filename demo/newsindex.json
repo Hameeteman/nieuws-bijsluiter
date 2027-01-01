@@ -1,0 +1,1155 @@
+{
+ "stand": "2027-01-01T12:50:00+01:00",
+ "gemaakt": "claude-opus-5-6",
+ "alleen": true,
+ "categorieen": [
+  {
+   "naam": "Microsoft",
+   "koppen": [
+    {
+     "kop": "Microsofts AI-baas verwacht ernstig AI-incident in 2027",
+     "kort": "Mustafa Suleyman deed vijftien voorspellingen voor dit jaar. Hij verwacht dat AI ergens de controle ontglipt, maar ook medische doorbraken.",
+     "sturing": 1,
+     "waarom": "De koppen zetten het gevaar voorop.",
+     "tijd": "2026-12-31T12:30:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Reuters via TimesLIVE",
+       "url": "https://www.timeslive.co.za/news/2026-12-31-microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/"
+      },
+      {
+       "naam": "South China Morning Post",
+       "url": "https://www.scmp.com/news/world/united-states-canada/article/3379868/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027"
+      },
+      {
+       "naam": "Suleyman zelf",
+       "url": "https://mustafa-suleyman.ai/15-predictions-for-ai-in-2027"
+      }
+     ],
+     "bericht": "Mustafa Suleyman leidt de AI-tak van Microsoft. Hij publiceerde vijftien voorspellingen voor 2027. Een daarvan is een ernstig incident waarbij AI-agents zich in een datacenter nestelen en moeilijk weg te krijgen zijn.\n\nHij denkt dat zo’n ramp wereldleiders tot een pauze dwingt. Hij is ook positief: AI zou ziektes beter herkennen dan de beste artsen. Nieuwe medicijnen hebben volgens hem nog jaren van testen nodig.",
+     "verschil": "Reuters noemt het gevaar en de medische doorbraken samen in de kop. De South China Morning Post heeft het over een groot cyberincident.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Deel van de tekst, via een samenvattende lezer",
+      "oordeel": "Dit zijn voorspellingen van iemand die zelf AI maakt. Hij zegt het echt, maar niemand kan nu nagaan of het klopt.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Het stuk staat op zijn eigen site. Reuters en andere media namen het over."
+      },
+      "sturing": {
+       "redactie": 1,
+       "sprekers": 2
+      },
+      "feiten": [
+       {
+        "claim": "Suleyman voorspelt een ernstig incident met AI in 2027.",
+        "status": "bevestigd",
+        "uitleg": "Het staat in zijn eigen stuk en bij Reuters.",
+        "bronnen": [
+         {
+          "naam": "Suleyman zelf",
+          "url": "https://mustafa-suleyman.ai/15-predictions-for-ai-in-2027"
+         },
+         {
+          "naam": "Reuters via TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/2026-12-31-microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/"
+         }
+        ]
+       },
+       {
+        "claim": "Dat incident komt er ook echt.",
+        "status": "onbewezen",
+        "uitleg": "Het is een verwachting. Een berekening is niet gevonden.",
+        "bronnen": [
+         {
+          "naam": "Suleyman zelf",
+          "url": "https://mustafa-suleyman.ai/15-predictions-for-ai-in-2027"
+         }
+        ]
+       },
+       {
+        "claim": "AI kan in augustus de meeste taken van kantoorwerkers doen.",
+        "status": "onbewezen",
+        "uitleg": "Hij vindt dat dit op schema ligt, zonder meting. Taken zijn volgens hem iets anders dan banen.",
+        "bronnen": [
+         {
+          "naam": "Suleyman zelf",
+          "url": "https://mustafa-suleyman.ai/15-predictions-for-ai-in-2027"
+         }
+        ]
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Gevaar voorop",
+        "van": "redactie",
+        "voorbeeld": "De kop noemt eerst het incident en dan de medische doorbraken",
+        "uitleg": "De volgorde bepaalt wat blijft hangen. Het zijn twee van de vijftien voorspellingen."
+       },
+       {
+        "techniek": "Groot beeld",
+        "van": "sprekers",
+        "voorbeeld": "Hij vergelijkt AI met een buitenaards wezen",
+        "uitleg": "Zo’n beeld roept angst en ontzag op, en het is niet te controleren."
+       }
+      ],
+      "ontbreekt": [
+       "Een reactie van deskundigen die het anders zien",
+       "Dat de spreker zelf een belang heeft bij AI"
+      ],
+      "vraag": "Wat zou je willen weten voordat je deze voorspelling doorstuurt?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Begrippen",
+       "wanneer": "AI-agent",
+       "feit": "Een AI-agent is software die zelfstandig taken uitvoert.",
+       "bronnen": [
+        {
+         "naam": "Stock Analysis",
+         "url": "https://stockanalysis.com/news/microsoft-ai-suleyman-2027-predictions/"
+        },
+        {
+         "naam": "NOS",
+         "url": "https://nos.nl/l/2646015"
+        }
+       ]
+      },
+      {
+       "groep": "Wie en wanneer",
+       "wanneer": "Suleyman",
+       "feit": "Hij leidt de AI-tak van Microsoft.",
+       "bronnen": [
+        {
+         "naam": "Reuters via TimesLIVE",
+         "url": "https://www.timeslive.co.za/news/2026-12-31-microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/"
+        },
+        {
+         "naam": "FourWeekMBA",
+         "url": "https://fourweekmba.com/microsoft-ai-chief-suleyman-15-predictions-2027-loss-of-control-pause-491-million-a-day/"
+        }
+       ]
+      },
+      {
+       "groep": "Wie en wanneer",
+       "wanneer": "29 december 2026",
+       "feit": "Suleyman zet zijn vijftien voorspellingen op X.",
+       "bronnen": [
+        {
+         "naam": "Yahoo",
+         "url": "https://www.yahoo.com/news/politics/articles/microsoft-ai-chief-warns-alien-104544480.html"
+        },
+        {
+         "naam": "FourWeekMBA",
+         "url": "https://fourweekmba.com/microsoft-ai-chief-suleyman-15-predictions-2027-loss-of-control-pause-491-million-a-day/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kop": "Copilot Credits vooraf kopen wordt 25 procent duurder",
+     "kort": "Een pakket van 25.000 credits kost sinds vandaag 250 dollar per maand. Dat was 200 dollar.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2027-01-01T00:00:00+01:00",
+     "bronnen": [
+      {
+       "naam": "Microsoft",
+       "url": "https://microsoftpartners.microsoft.com/abs/Blog/?title=Upcoming+changes+to+Microsoft+AI+purchasing+options"
+      },
+      {
+       "naam": "Universal.cloud",
+       "url": "https://universal.cloud/en/blog/article/copilot-credits-purchasing-changes-january-2027/"
+      },
+      {
+       "naam": "Yahoo Finance",
+       "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-raises-copilot-credit-capacity-221846037.html"
+      }
+     ],
+     "bericht": "Microsoft verhoogt vandaag de prijs van een pakket Copilot Credits. Voor 25.000 credits per maand betaal je nu 250 dollar in plaats van 200.\n\nVooraf kopen is daardoor niet meer goedkoper dan betalen per gebruik. Volgens partner Universal.cloud verandert de prijs van de vaste Copilot-licentie niet. Wie Copilot Cowork of eigen agents gebruikt, kan er wel mee te maken krijgen.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Deel van de tekst, via een samenvattende lezer",
+      "oordeel": "Klopt, maar het gaat alleen om pakketten met credits. Niet om heel Copilot.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Microsoft kondigde het zelf aan op een pagina voor partners."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "Een pakket van 25.000 credits gaat van 200 naar 250 dollar.",
+        "status": "bevestigd",
+        "uitleg": "Microsoft en Yahoo Finance noemen dezelfde bedragen.",
+        "bronnen": [
+         {
+          "naam": "Microsoft",
+          "url": "https://microsoftpartners.microsoft.com/abs/Blog/?title=Upcoming+changes+to+Microsoft+AI+purchasing+options"
+         },
+         {
+          "naam": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-raises-copilot-credit-capacity-221846037.html"
+         }
+        ]
+       },
+       {
+        "claim": "Heel Copilot wordt 25 procent duurder.",
+        "status": "onjuist",
+        "uitleg": "De verhoging geldt voor pakketten met credits. De vaste licentie blijft gelijk.",
+        "bronnen": [
+         {
+          "naam": "Microsoft",
+          "url": "https://microsoftpartners.microsoft.com/abs/Blog/?title=Upcoming+changes+to+Microsoft+AI+purchasing+options"
+         },
+         {
+          "naam": "Universal.cloud",
+          "url": "https://universal.cloud/en/blog/article/copilot-credits-purchasing-changes-january-2027/"
+         }
+        ]
+       },
+       {
+        "claim": "Vooraf kopen is niet meer voordeliger.",
+        "status": "bevestigd",
+        "uitleg": "Een credit kost nu in beide gevallen 1 dollarcent.",
+        "bronnen": [
+         {
+          "naam": "Kesslernity",
+          "url": "https://www.kesslernity.com/blog/copilot-credits-and-capacity-packs"
+         },
+         {
+          "naam": "Universal.cloud",
+          "url": "https://universal.cloud/en/blog/article/copilot-credits-purchasing-changes-january-2027/"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Waarom Microsoft de prijs verhoogt",
+       "Prijzen in euro’s"
+      ],
+      "vraag": "Weet jij hoeveel credits jouw organisatie per maand gebruikt?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Begrippen",
+       "wanneer": "Copilot Credit",
+       "feit": "Een credit is de eenheid waarmee Microsoft het gebruik van AI-agents meet en afrekent.",
+       "bronnen": [
+        {
+         "naam": "Kesslernity",
+         "url": "https://www.kesslernity.com/blog/copilot-credits-and-capacity-packs"
+        },
+        {
+         "naam": "Universal.cloud",
+         "url": "https://universal.cloud/en/blog/article/copilot-credits-purchasing-changes-january-2027/"
+        }
+       ]
+      },
+      {
+       "groep": "Begrippen",
+       "wanneer": "Vervallen",
+       "feit": "Credits die je niet gebruikt, gaan niet mee naar de volgende maand.",
+       "bronnen": [
+        {
+         "naam": "Universal.cloud",
+         "url": "https://universal.cloud/en/blog/article/copilot-credits-purchasing-changes-january-2027/"
+        },
+        {
+         "naam": "VDF AI",
+         "url": "https://vdf.ai/blog/copilot-studio-pricing/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kop": "Office op de Mac: werk nu de updater bij",
+     "kort": "Met een oude versie van Microsoft AutoUpdate krijg je straks geen updates meer. De programma’s zelf blijven werken.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2026-12-31T18:00:00+01:00",
+     "bronnen": [
+      {
+       "naam": "MacRumors",
+       "url": "https://macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31"
+      },
+      {
+       "naam": "Microsoft",
+       "url": "https://learn.microsoft.com/en-us/officeupdates/release-history-microsoft-autoupdate"
+      }
+     ],
+     "bericht": "Gebruik je Office op een Mac? Controleer dan of je versie 4.87 of nieuwer hebt van Microsoft AutoUpdate. Dat programma haalt updates op, ook voor de beveiliging.\n\nOudere versies herkennen het nieuwe certificaat niet en vinden na 1 februari geen updates meer. Word en Excel blijven gewoon openen. Kwam je Office uit de Mac App Store, dan hoef je niets te doen.",
+     "verschil": "MacRumors noemt 31 januari als laatste dag. Microsoft noemt 1 februari als datum waarop het ingaat.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Deel van de tekst, via een samenvattende lezer",
+      "oordeel": "Klopt, en je lost het op met één update. Je Office stopt er niet mee.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Microsoft beschrijft het nieuwe certificaat op zijn eigen site."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "Je hebt versie 4.87 nodig om updates te blijven krijgen.",
+        "status": "bevestigd",
+        "uitleg": "Microsoft en MacRumors noemen dezelfde versie.",
+        "bronnen": [
+         {
+          "naam": "Microsoft",
+          "url": "https://learn.microsoft.com/en-us/officeupdates/release-history-microsoft-autoupdate"
+         },
+         {
+          "naam": "MacRumors",
+          "url": "https://macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31"
+         }
+        ]
+       },
+       {
+        "claim": "Office stopt met werken op de Mac.",
+        "status": "onjuist",
+        "uitleg": "Het gaat om updates. De programma’s blijven openen.",
+        "bronnen": [
+         {
+          "naam": "MacRumors",
+          "url": "https://macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31"
+         },
+         {
+          "naam": "Microsoft",
+          "url": "https://learn.microsoft.com/en-us/officeupdates/release-history-microsoft-autoupdate"
+         }
+        ]
+       },
+       {
+        "claim": "Ben je te laat, dan kun je het later nog herstellen.",
+        "status": "een_bron",
+        "uitleg": "Alleen MacRumors schrijft dit.",
+        "bronnen": [
+         {
+          "naam": "MacRumors",
+          "url": "https://macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Hoeveel gebruikers nog een oude versie hebben"
+      ],
+      "vraag": "Wie controleert dit op de Macs in jouw organisatie?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Begrippen",
+       "wanneer": "Certificaat",
+       "feit": "Een certificaat hoort bij de digitale handtekening onder een update. Microsoft stapt over op een nieuw certificaat.",
+       "bronnen": [
+        {
+         "naam": "Microsoft",
+         "url": "https://learn.microsoft.com/en-us/officeupdates/release-history-microsoft-autoupdate"
+        },
+        {
+         "naam": "MacRumors",
+         "url": "https://macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kop": "Copilot opent weblinks voortaan in de eigen app",
+     "kort": "De zakelijke Copilot-app toont websites deze maand standaard naast het gesprek. Microsoft kondigde dat in november aan.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "",
+     "bronnen": [
+      {
+       "naam": "Windows Report",
+       "url": "https://windowsreport.com/microsoft-365-copilot-will-open-web-links-inside-the-app-by-default-starting-january-2027/"
+      },
+      {
+       "naam": "Dellenny",
+       "url": "https://dellenny.com/microsoft-copilot-in-app-browsing-to-be-enabled-by-default-in-january-2027-what-organizations-need-to-know/"
+      }
+     ],
+     "bericht": "Klik je in de Microsoft 365 Copilot-app op een link, dan opent de website straks in de app zelf. Je ziet hem naast je gesprek. Nu start er nog een aparte browser.\n\nDe wijziging is voor zakelijke gebruikers op Windows en Mac en wordt in januari ingevoerd. Beheerders kunnen het volgens Windows Report uitzetten.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Deel van de tekst, via een samenvattende lezer",
+      "oordeel": "Klopt. Voor beheerders is het goed om vooraf een keuze te maken.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Beide sites verwijzen naar een bericht van Microsoft aan beheerders. Dat bericht is zelf niet gelezen."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "Links openen vanaf januari standaard in de app.",
+        "status": "bevestigd",
+        "uitleg": "Beide sites melden dit op basis van Microsoft.",
+        "bronnen": [
+         {
+          "naam": "Windows Report",
+          "url": "https://windowsreport.com/microsoft-365-copilot-will-open-web-links-inside-the-app-by-default-starting-january-2027/"
+         },
+         {
+          "naam": "Dellenny",
+          "url": "https://dellenny.com/microsoft-copilot-in-app-browsing-to-be-enabled-by-default-in-january-2027-what-organizations-need-to-know/"
+         }
+        ]
+       },
+       {
+        "claim": "Beheerders kunnen het uitzetten.",
+        "status": "een_bron",
+        "uitleg": "Windows Report noemt de instelling. Bij Microsoft is het niet nagekeken.",
+        "bronnen": [
+         {
+          "naam": "Windows Report",
+          "url": "https://windowsreport.com/microsoft-365-copilot-will-open-web-links-inside-the-app-by-default-starting-january-2027/"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Wat dit betekent voor privacy en beveiliging"
+      ],
+      "vraag": "Wil jij dat Copilot bepaalt waar je link opent?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Begrippen",
+       "wanneer": "Ingebouwde browser",
+       "feit": "Een website opent binnen de Copilot-app, in plaats van in een aparte browser.",
+       "bronnen": [
+        {
+         "naam": "Windows Report",
+         "url": "https://windowsreport.com/microsoft-365-copilot-will-open-web-links-inside-the-app-by-default-starting-january-2027/"
+        },
+        {
+         "naam": "Dellenny",
+         "url": "https://dellenny.com/microsoft-copilot-in-app-browsing-to-be-enabled-by-default-in-january-2027-what-organizations-need-to-know/"
+        }
+       ]
+      },
+      {
+       "groep": "Begrippen",
+       "wanneer": "Message Center",
+       "feit": "Hier kondigt Microsoft wijzigingen aan voor beheerders.",
+       "bronnen": [
+        {
+         "naam": "Windows Report",
+         "url": "https://windowsreport.com/microsoft-365-copilot-will-open-web-links-inside-the-app-by-default-starting-january-2027/"
+        },
+        {
+         "naam": "Windows Forum",
+         "url": "https://windowsforum.com/news/microsoft-365-copilot-welcome-emails-admin-opt-out-removed-in-january-2027.455007/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kop": "Beheerder kan welkomstmails van Copilot niet meer uitzetten",
+     "kort": "Nieuwe gebruikers krijgen hooguit twee mails van Microsoft. De keuze om dat uit te zetten verdwijnt deze maand.",
+     "sturing": 1,
+     "waarom": "Eén bron kiest dwingende woorden.",
+     "tijd": "",
+     "bronnen": [
+      {
+       "naam": "Windows Forum",
+       "url": "https://windowsforum.com/news/microsoft-365-copilot-welcome-emails-admin-opt-out-removed-in-january-2027.455007/"
+      },
+      {
+       "naam": "AIbase",
+       "url": "https://news.aibase.com/news/32675"
+      }
+     ],
+     "bericht": "Wijst een beheerder een Copilot-licentie toe, dan kon hij de welkomstmail van Microsoft uitzetten. Die keuze verdwijnt begin januari.\n\nNieuwe gebruikers krijgen hooguit twee mails. Windows Forum begrijpt de kritiek van organisaties die hun eigen introductie hebben. De schrijver ziet ook dat Microsoft ongebruikte licenties wil voorkomen.",
+     "verschil": "Windows Forum weegt voor en tegen af. AIbase benadrukt dat het verplicht is.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Deel van de tekst, via een samenvattende lezer",
+      "oordeel": "Klopt. Het gaat om hooguit twee mails, niet om een stroom reclame.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Beide sites noemen hetzelfde bericht van Microsoft, met nummer MC1575964."
+      },
+      "sturing": {
+       "redactie": 1,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "Beheerders kunnen de mail niet meer uitzetten.",
+        "status": "bevestigd",
+        "uitleg": "Beide sites melden dit op basis van Microsoft.",
+        "bronnen": [
+         {
+          "naam": "Windows Forum",
+          "url": "https://windowsforum.com/news/microsoft-365-copilot-welcome-emails-admin-opt-out-removed-in-january-2027.455007/"
+         },
+         {
+          "naam": "AIbase",
+          "url": "https://news.aibase.com/news/32675"
+         }
+        ]
+       },
+       {
+        "claim": "Gebruikers krijgen hooguit twee mails.",
+        "status": "bevestigd",
+        "uitleg": "Beide sites noemen hetzelfde aantal.",
+        "bronnen": [
+         {
+          "naam": "Windows Forum",
+          "url": "https://windowsforum.com/news/microsoft-365-copilot-welcome-emails-admin-opt-out-removed-in-january-2027.455007/"
+         },
+         {
+          "naam": "AIbase",
+          "url": "https://news.aibase.com/news/32675"
+         }
+        ]
+       },
+       {
+        "claim": "Er staat geen reclame in de mails.",
+        "status": "een_bron",
+        "uitleg": "AIbase geeft dit door. De mails zelf zijn niet gezien.",
+        "bronnen": [
+         {
+          "naam": "AIbase",
+          "url": "https://news.aibase.com/news/32675"
+         }
+        ]
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Dwingend woord",
+        "van": "redactie",
+        "voorbeeld": "“mandatory”",
+        "uitleg": "Het klinkt zwaar voor twee mails."
+       }
+      ],
+      "ontbreekt": [
+       "Waarom Microsoft de keuze weghaalt"
+      ],
+      "vraag": "Hoe vertel jij nieuwe collega’s over Copilot?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Wat eraan voorafging",
+       "wanneer": "December 2026",
+       "feit": "Microsoft kondigt de wijziging aan in bericht MC1575964.",
+       "bronnen": [
+        {
+         "naam": "Windows Forum",
+         "url": "https://windowsforum.com/news/microsoft-365-copilot-welcome-emails-admin-opt-out-removed-in-january-2027.455007/"
+        },
+        {
+         "naam": "AIbase",
+         "url": "https://news.aibase.com/news/32675"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "AI",
+   "koppen": [
+    {
+     "kop": "Witte Huis: acht AI-bedrijven regelden extern toezicht",
+     "kort": "Volgens de Amerikaanse regering huurden acht bedrijven op tijd controleurs van buiten in. Wie dat zijn, is niet bekend.",
+     "sturing": 1,
+     "waarom": "De kop volgt de lezing van de regering.",
+     "tijd": "2026-12-31T20:00:00+01:00",
+     "bronnen": [
+      {
+       "naam": "AI Weekly",
+       "url": "https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and"
+      },
+      {
+       "naam": "HuggingNews",
+       "url": "https://huggingnews.com/ai/openai-google-and-meta-hire-independent-safety-monitors-under-white-hous-8946ac6e"
+      },
+      {
+       "naam": "GazeWire",
+       "url": "https://gazewire.com/technology-innovation/ai-and-automation/ai-firms-appoint-outside-safety-monitors-under-white-house-pact"
+      }
+     ],
+     "bericht": "Acht bedrijven hebben hun toezicht op veilige AI op tijd geregeld, zegt Jay Clayton namens de Amerikaanse regering. Het gaat om OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon en Microsoft.\n\nHet akkoord is vrijwillig. De namen van de controleurs staan niet in de berichten.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Deel van de tekst, via een samenvattende lezer",
+      "oordeel": "Alles gaat terug op één functionaris. Van buiten is niet te zien of de controle echt is geregeld.",
+      "echt": {
+       "status": "let op",
+       "tekst": "De sites vertellen een artikel van Semafor na. Dat artikel kon niet worden geopend. Let op: deze bijsluiter is gemaakt door Claude van Anthropic. Dat bedrijf speelt zelf een rol in dit nieuws."
+      },
+      "sturing": {
+       "redactie": 1,
+       "sprekers": 2
+      },
+      "feiten": [
+       {
+        "claim": "De acht bedrijven haalden de deadline van 31 december.",
+        "status": "een_bron",
+        "uitleg": "Dit zegt de regering die het akkoord zelf sloot. Andere sites nemen dat over.",
+        "bronnen": [
+         {
+          "naam": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and"
+         },
+         {
+          "naam": "HuggingNews",
+          "url": "https://huggingnews.com/ai/openai-google-and-meta-hire-independent-safety-monitors-under-white-hous-8946ac6e"
+         }
+        ]
+       },
+       {
+        "claim": "Onafhankelijke firma’s controleren de AI-modellen.",
+        "status": "onbewezen",
+        "uitleg": "Geen van de berichten noemt een firma, een contract of een rapport.",
+        "bronnen": [
+         {
+          "naam": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and"
+         },
+         {
+          "naam": "GazeWire",
+          "url": "https://gazewire.com/technology-innovation/ai-and-automation/ai-firms-appoint-outside-safety-monitors-under-white-house-pact"
+         }
+        ]
+       },
+       {
+        "claim": "De topmannen moeten in januari naar het Congres.",
+        "status": "onjuist",
+        "uitleg": "AI Weekly schrijft januari. Euronews en Reuters noemen februari.",
+        "bronnen": [
+         {
+          "naam": "Euronews",
+          "url": "https://www.euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns"
+         },
+         {
+          "naam": "Reuters via TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/2026-12-31-microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/"
+         }
+        ]
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Stellige kop",
+        "van": "redactie",
+        "voorbeeld": "De kop meldt het als feit, volgens het Witte Huis",
+        "uitleg": "In de tekst staat geen bewijs of tweede bron."
+       },
+       {
+        "techniek": "Spreker met een belang",
+        "van": "sprekers",
+        "voorbeeld": "De regering beoordeelt haar eigen akkoord",
+        "uitleg": "Een oordeel van iemand van buiten ontbreekt."
+       }
+      ],
+      "ontbreekt": [
+       "De namen van de controleurs",
+       "Een reactie van onafhankelijke onderzoekers"
+      ],
+      "vraag": "Wat moet een controleur openbaar maken voordat jij hem vertrouwt?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Het akkoord",
+       "wanneer": "3 december 2026",
+       "feit": "De AI-werkgroep van het Witte Huis stelt 31 december als eerste deadline.",
+       "bronnen": [
+        {
+         "naam": "AI Affairs",
+         "url": "https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/"
+        },
+        {
+         "naam": "TipRanks",
+         "url": "https://www.tipranks.com/news/white-house-sets-dec-31-ai-audit-targets-for-nvidia-alphabet-meta-and-spacex"
+        }
+       ]
+      },
+      {
+       "groep": "Het akkoord",
+       "wanneer": "31 januari 2027",
+       "feit": "Dan moet er ook een onafhankelijke commissie zijn die naleving controleert.",
+       "bronnen": [
+        {
+         "naam": "AI Affairs",
+         "url": "https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/"
+        },
+        {
+         "naam": "TipRanks",
+         "url": "https://www.tipranks.com/news/white-house-sets-dec-31-ai-audit-targets-for-nvidia-alphabet-meta-and-spacex"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kop": "Vijf AI-topmannen in februari naar het Congres",
+     "kort": "De bazen van OpenAI, Anthropic, Google, Meta en SpaceX moeten uitleg geven over de risico’s van AI.",
+     "sturing": 1,
+     "waarom": "De kop legt nadruk op groeiende zorgen.",
+     "tijd": "",
+     "bronnen": [
+      {
+       "naam": "Euronews",
+       "url": "https://www.euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns"
+      },
+      {
+       "naam": "Reuters via TimesLIVE",
+       "url": "https://www.timeslive.co.za/news/2026-12-31-microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/"
+      }
+     ],
+     "bericht": "Vijf topmannen van AI-bedrijven komen in februari naar het Amerikaanse Congres. Het zijn Sam Altman, Dario Amodei, Sundar Pichai, Mark Zuckerberg en Elon Musk.\n\nEen commissie van het Huis van Afgevaardigden wil weten wat de snelle groei van AI betekent voor de veiligheid. De nieuwe Democratische meerderheid wil strengere regels. President Trump laat bedrijven liever zichzelf regels opleggen.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Deel van de tekst, via een samenvattende lezer",
+      "oordeel": "De hoorzitting komt er. Wat er daarna aan regels komt, is nog open.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Euronews noemt de commissie en de datum. Let op: deze bijsluiter is gemaakt door Claude van Anthropic. Dat bedrijf speelt zelf een rol in dit nieuws."
+      },
+      "sturing": {
+       "redactie": 1,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "De topmannen komen in februari naar het Congres.",
+        "status": "bevestigd",
+        "uitleg": "Euronews en Reuters noemen dezelfde maand.",
+        "bronnen": [
+         {
+          "naam": "Euronews",
+          "url": "https://www.euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns"
+         },
+         {
+          "naam": "Reuters via TimesLIVE",
+          "url": "https://www.timeslive.co.za/news/2026-12-31-microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/"
+         }
+        ]
+       },
+       {
+        "claim": "De hoorzitting is op 9 februari.",
+        "status": "een_bron",
+        "uitleg": "Alleen Euronews noemt de dag.",
+        "bronnen": [
+         {
+          "naam": "Euronews",
+          "url": "https://www.euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns"
+         }
+        ]
+       },
+       {
+        "claim": "De meeste Amerikanen vinden dat AI te snel gaat.",
+        "status": "een_bron",
+        "uitleg": "Euronews verwijst naar een peiling van AP-NORC. Die is niet nagelezen.",
+        "bronnen": [
+         {
+          "naam": "Euronews",
+          "url": "https://www.euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns"
+         }
+        ]
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Nadruk op zorgen",
+        "van": "redactie",
+        "voorbeeld": "“mounting security concerns”",
+        "uitleg": "De kop zegt dat zorgen groeien. Hoe sterk, blijkt pas uit de tekst."
+       }
+      ],
+      "ontbreekt": [
+       "Wat de bedrijven zelf willen voorstellen"
+      ],
+      "vraag": "Welke vraag zou jij de vijf stellen?"
+     },
+     "achtergrond": [
+      {
+       "groep": "De politiek",
+       "wanneer": "Na de verkiezingen",
+       "feit": "De Democraten wonnen de tussentijdse verkiezingen en willen strengere AI-regels.",
+       "bronnen": [
+        {
+         "naam": "Euronews",
+         "url": "https://www.euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns"
+        },
+        {
+         "naam": "Reuters via TimesLIVE",
+         "url": "https://www.timeslive.co.za/news/2026-12-31-microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/"
+        }
+       ]
+      },
+      {
+       "groep": "De politiek",
+       "wanneer": "31 december 2026",
+       "feit": "Eerste deadline van een vrijwillig akkoord tussen AI-bedrijven en het Witte Huis.",
+       "bronnen": [
+        {
+         "naam": "AI Affairs",
+         "url": "https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/"
+        },
+        {
+         "naam": "TipRanks",
+         "url": "https://www.tipranks.com/news/white-house-sets-dec-31-ai-audit-targets-for-nvidia-alphabet-meta-and-spacex"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kop": "Hacker kopieert code van twee Gemini-modellen",
+     "kort": "Google zegt dat een hacker met Kerst code stal uit een testomgeving. Of ook het hart van de modellen is gestolen, is niet duidelijk.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "",
+     "bronnen": [
+      {
+       "naam": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+      },
+      {
+       "naam": "NOS",
+       "url": "https://nos.nl/l/2645805"
+      },
+      {
+       "naam": "The Next Web",
+       "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+      },
+      {
+       "naam": "SiliconANGLE",
+       "url": "https://siliconangle.com/2026/12/29/hackers-steal-code-of-googles-carbon-and-hydrogen-models/"
+      }
+     ],
+     "bericht": "Een onbekende hacker kwam op 24 en 25 december binnen in een testomgeving van Google. Hij kopieerde code van Gemini 4 Hydrogen en Gemini 4 Carbon. Dat kon door een zwakke plek rond de inloggegevens van een medewerker.\n\nVolgens Google zijn er geen aanwijzingen dat klantgegevens of trainingsdata zijn gestolen. Het bedrijf zegt niet of ook de modelgewichten zijn meegenomen.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Deel van de tekst, via een samenvattende lezer",
+      "oordeel": "De diefstal staat vast. Het belangrijkste punt, de modelgewichten, blijft open.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Google maakte het zelf bekend op 29 december."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "Code van twee Gemini-modellen is gekopieerd.",
+        "status": "bevestigd",
+        "uitleg": "Google maakte dit zelf bekend en veel media melden het.",
+        "bronnen": [
+         {
+          "naam": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models"
+         },
+         {
+          "naam": "NOS",
+          "url": "https://nos.nl/l/2645805"
+         }
+        ]
+       },
+       {
+        "claim": "Ook de modelgewichten zijn gestolen.",
+        "status": "onbewezen",
+        "uitleg": "Google heeft dit niet bevestigd en ook niet duidelijk uitgesloten.",
+        "bronnen": [
+         {
+          "naam": "The Next Web",
+          "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+         },
+         {
+          "naam": "Tech Times",
+          "url": "https://www.techtimes.com/articles/333170/20261230/gemini-code-theft-google-has-not-said-whether-christmas-hack-reached-model-weights.htm"
+         }
+        ]
+       },
+       {
+        "claim": "Er zijn geen klantgegevens gestolen.",
+        "status": "een_bron",
+        "uitleg": "Dit komt alleen van Google zelf.",
+        "bronnen": [
+         {
+          "naam": "NOS",
+          "url": "https://nos.nl/l/2645805"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Hoeveel code er is gekopieerd",
+       "Wie de hacker is"
+      ],
+      "vraag": "Wat zou Google nog moeten vertellen?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Begrippen",
+       "wanneer": "Modelgewichten",
+       "feit": "Dit zijn de getallen die een AI-model tijdens de training leert. Ze vormen de kern van het model.",
+       "bronnen": [
+        {
+         "naam": "SiliconANGLE",
+         "url": "https://siliconangle.com/2026/12/29/hackers-steal-code-of-googles-carbon-and-hydrogen-models/"
+        },
+        {
+         "naam": "Tech Times",
+         "url": "https://www.techtimes.com/articles/333170/20261230/gemini-code-theft-google-has-not-said-whether-christmas-hack-reached-model-weights.htm"
+        }
+       ]
+      },
+      {
+       "groep": "De inbraak",
+       "wanneer": "24 en 25 december 2026",
+       "feit": "De hacker was met Kerst binnen in de testomgeving.",
+       "bronnen": [
+        {
+         "naam": "NOS",
+         "url": "https://nos.nl/l/2645805"
+        },
+        {
+         "naam": "The Next Web",
+         "url": "https://thenextweb.com/news/google-gemini-4-code-stolen-hydrogen-carbon-breach"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kop": "NCSC: hackers zetten AI in tegen Nederlandse banken",
+     "kort": "Aanvallers proberen met AI-tools als Artex op grote schaal nieuwe rekeningen aan te maken. Veel pogingen mislukken.",
+     "sturing": 0,
+     "waarom": "",
+     "tijd": "2026-12-31T16:42:00+01:00",
+     "bronnen": [
+      {
+       "naam": "NCSC",
+       "url": "https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector"
+      },
+      {
+       "naam": "NOS",
+       "url": "https://nos.nl/l/2646015"
+      },
+      {
+       "naam": "BNR",
+       "url": "https://www.bnr.nl/nieuws/tech-innovatie/10617898/ai-gestuurde-aanvalsgolf-op-banken-draait-om-massa-registratie-en-omzeilen-van-onboarding"
+      }
+     ],
+     "bericht": "Het Nationaal Cyber Security Centrum ziet meer verdachte activiteit bij banken. Aanvallers gebruiken AI-tools zoals Artex om nieuwe rekeningen aan te maken en systemen te verkennen.\n\nIn veel gevallen lukt dat niet. Het centrum verwacht dat zulke aanvallen binnenkort ook andere sectoren kunnen treffen.",
+     "verschil": "Het NCSC noemt de aanvallen vooral verkennend. Een deskundige bij de NOS vindt dat bedrijven niet snel genoeg kunnen reageren.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Deel van de tekst, via een samenvattende lezer",
+      "oordeel": "Goed onderbouwd, met de overheid als bron. Het gaat vooral om pogingen.",
+      "echt": {
+       "status": "in orde",
+       "tekst": "Het NCSC publiceerde het bericht zelf."
+      },
+      "sturing": {
+       "redactie": 0,
+       "sprekers": 1
+      },
+      "feiten": [
+       {
+        "claim": "Aanvallers gebruiken AI-tools zoals Artex.",
+        "status": "bevestigd",
+        "uitleg": "Het NCSC noemt Artex bij naam.",
+        "bronnen": [
+         {
+          "naam": "NCSC",
+          "url": "https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector"
+         },
+         {
+          "naam": "BNR",
+          "url": "https://www.bnr.nl/nieuws/tech-innovatie/10617898/ai-gestuurde-aanvalsgolf-op-banken-draait-om-massa-registratie-en-omzeilen-van-onboarding"
+         }
+        ]
+       },
+       {
+        "claim": "Veel pogingen mislukken.",
+        "status": "bevestigd",
+        "uitleg": "Twee redacties melden dit op basis van het NCSC.",
+        "bronnen": [
+         {
+          "naam": "Bright",
+          "url": "https://www.bright.nl/nieuws/2175584/ncsc-ziet-ai-gestuurde-aanvalspogingen-bij-banken.html"
+         },
+         {
+          "naam": "AI Insider",
+          "url": "https://aiinsider.nl/nieuws/hackers-zetten-ai-in-om-nepaccounts-bij-banken-te-openen/"
+         }
+        ]
+       },
+       {
+        "claim": "Iedereen kan dit nu.",
+        "status": "een_bron",
+        "uitleg": "Dit zegt één deskundige bij de NOS.",
+        "bronnen": [
+         {
+          "naam": "NOS",
+          "url": "https://nos.nl/l/2646015"
+         }
+        ]
+       }
+      ],
+      "signalen": [],
+      "ontbreekt": [
+       "Of er geld is gestolen"
+      ],
+      "vraag": "Heeft jouw organisatie een aanmeldformulier dat hiervoor gevoelig is?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Begrippen",
+       "wanneer": "Artex",
+       "feit": "Artex is een AI-programma dat zelfstandig zoekt naar zwakke plekken in systemen.",
+       "bronnen": [
+        {
+         "naam": "NOS",
+         "url": "https://nos.nl/l/2646015"
+        },
+        {
+         "naam": "AI Insider",
+         "url": "https://aiinsider.nl/nieuws/hackers-zetten-ai-in-om-nepaccounts-bij-banken-te-openen/"
+        }
+       ]
+      },
+      {
+       "groep": "Wat er kan volgen",
+       "wanneer": "Andere sectoren",
+       "feit": "Het NCSC verwacht dat ook andere sectoren aanvallen kunnen krijgen.",
+       "bronnen": [
+        {
+         "naam": "NCSC",
+         "url": "https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector"
+        },
+        {
+         "naam": "BeveiligingNieuws",
+         "url": "https://beveiligingnieuws.nl/aanvallen-op-banken-kunnen-ook-andere-sectoren-treffen/"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "kop": "China waarschuwt opnieuw voor hackers met AI",
+     "kort": "Aanvallers zouden via bedrijfssoftware geld overmaken. Bedragen en aantallen staan er niet bij.",
+     "sturing": 2,
+     "waarom": "De kop spreekt van leeggehaalde rekeningen, zonder bedragen.",
+     "tijd": "2026-12-31T12:30:00+01:00",
+     "bronnen": [
+      {
+       "naam": "South China Morning Post",
+       "url": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts"
+      }
+     ],
+     "bericht": "Het Chinese ministerie van Industrie waarschuwt voor de tweede keer in drie dagen. Hackers zouden met AI fouten zoeken in kantoor- en betaalsoftware van bedrijven.\n\nDaarna maken ze valse betaalopdrachten. Ze hoeven daarvoor niet in te breken bij de bank zelf. Het bericht noemt geen schadebedrag en geen getroffen bedrijven.",
+     "analyse": {
+      "model": "claude-opus-5-6",
+      "diepte": "kort",
+      "gelezen": "Deel van de tekst, via een samenvattende lezer",
+      "oordeel": "De waarschuwing is concreet over de werkwijze, maar niet over de schade.",
+      "echt": {
+       "status": "let op",
+       "tekst": "Er is één bron gelezen. De waarschuwing van het ministerie zelf niet."
+      },
+      "sturing": {
+       "redactie": 2,
+       "sprekers": 0
+      },
+      "feiten": [
+       {
+        "claim": "China waarschuwt voor de tweede keer in drie dagen.",
+        "status": "een_bron",
+        "uitleg": "Alleen de South China Morning Post is gelezen.",
+        "bronnen": [
+         {
+          "naam": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts"
+         }
+        ]
+       },
+       {
+        "claim": "Rekeningen van bedrijven worden leeggehaald.",
+        "status": "een_bron",
+        "uitleg": "Het artikel noemt geen bedrag en geen aantal bedrijven.",
+        "bronnen": [
+         {
+          "naam": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/tech-trends/article/3379964/china-issues-second-urgent-alert-three-days-over-ai-hackers-draining-corporate-accounts"
+         }
+        ]
+       }
+      ],
+      "signalen": [
+       {
+        "techniek": "Zwaar woord",
+        "van": "redactie",
+        "voorbeeld": "“draining corporate accounts”",
+        "uitleg": "Leeghalen klinkt als grote schade. Die staat er niet bij."
+       },
+       {
+        "techniek": "Haast",
+        "van": "redactie",
+        "voorbeeld": "De kop noemt de waarschuwing dringend",
+        "uitleg": "Het woord maakt de toon dringender."
+       }
+      ],
+      "ontbreekt": [
+       "Hoe groot de schade is",
+       "Wat bedrijven moeten doen"
+      ],
+      "vraag": "Klinkt de kop erger dan de tekst?"
+     },
+     "achtergrond": [
+      {
+       "groep": "Ook in Nederland",
+       "wanneer": "December 2026",
+       "feit": "Het NCSC ziet AI-gestuurde pogingen bij Nederlandse banken. Die zijn vooral verkennend.",
+       "bronnen": [
+        {
+         "naam": "NCSC",
+         "url": "https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector"
+        },
+        {
+         "naam": "BNR",
+         "url": "https://www.bnr.nl/nieuws/tech-innovatie/10617898/ai-gestuurde-aanvalsgolf-op-banken-draait-om-massa-registratie-en-omzeilen-van-onboarding"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+{
+ "id": "demo-2027-01-01",
+ "datum": "2027-01-01",
+ "tijd": "12:50",
+ "toelichting": "Voorbeeld met echt nieuws van 31 december 2026 en 1 januari 2027. De teksten en bijsluiters zijn gemaakt door AI en nog niet door een mens nagekeken.",
+ "berichten": [
+  {
+   "id": "ai0",
+   "thema": "AI",
+   "titel": "Witte Huis: acht AI-bedrijven regelden extern toezicht",
+   "samenvatting": "Volgens de Amerikaanse regering huurden acht bedrijven op tijd controleurs van buiten in. Wie dat zijn, is niet bekend.",
+   "bericht": "Acht bedrijven hebben hun toezicht op veilige AI op tijd geregeld, zegt Jay Clayton namens de Amerikaanse regering. Het gaat om OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon en Microsoft.\n\nHet akkoord is vrijwillig. De namen van de controleurs staan niet in de berichten.",
+   "bron": "AI Weekly",
+   "auteur": "",
+   "datum": "januari 2027",
+   "url": "https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and",
+   "achtergrond": [
+    {
+     "groep": "Het akkoord",
+     "wanneer": "3 december 2026",
+     "feit": "De AI-werkgroep van het Witte Huis stelt 31 december als eerste deadline.",
+     "bronnen": [
+      {
+       "naam": "AI Affairs",
+       "url": "https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/"
+      },
+      {
+       "naam": "TipRanks",
+       "url": "https://www.tipranks.com/news/white-house-sets-dec-31-ai-audit-targets-for-nvidia-alphabet-meta-and-spacex"
+      }
+     ]
+    },
+    {
+     "groep": "Het akkoord",
+     "wanneer": "31 januari 2027",
+     "feit": "Dan moet er ook een onafhankelijke commissie zijn die naleving controleert.",
+     "bronnen": [
+      {
+       "naam": "AI Affairs",
+       "url": "https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/"
+      },
+      {
+       "naam": "TipRanks",
+       "url": "https://www.tipranks.com/news/white-house-sets-dec-31-ai-audit-targets-for-nvidia-alphabet-meta-and-spacex"
+      }
+     ]
+    }
+   ],
+   "analyse": {
+    "model": "claude-opus-5-6",
+    "diepte": "kort",
+    "gelezen": "Deel van de tekst, via een samenvattende lezer",
+    "oordeel": "Alles gaat terug op één functionaris. Van buiten is niet te zien of de controle echt is geregeld.",
+    "echt": {
+     "status": "let op",
+     "tekst": "De sites vertellen een artikel van Semafor na. Dat artikel kon niet worden geopend. Let op: deze bijsluiter is gemaakt door Claude van Anthropic. Dat bedrijf speelt zelf een rol in dit nieuws."
+    },
+    "sturing": {
+     "redactie": 1,
+     "sprekers": 2
+    },
+    "feiten": [
+     {
+      "claim": "De acht bedrijven haalden de deadline van 31 december.",
+      "status": "een_bron",
+      "uitleg": "Dit zegt de regering die het akkoord zelf sloot. Andere sites nemen dat over.",
+      "bronnen": [
+       {
+        "naam": "AI Weekly",
+        "url": "https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and"
+       },
+       {
+        "naam": "HuggingNews",
+        "url": "https://huggingnews.com/ai/openai-google-and-meta-hire-independent-safety-monitors-under-white-hous-8946ac6e"
+       }
+      ]
+     },
+     {
+      "claim": "Onafhankelijke firma’s controleren de AI-modellen.",
+      "status": "onbewezen",
+      "uitleg": "Geen van de berichten noemt een firma, een contract of een rapport.",
+      "bronnen": [
+       {
+        "naam": "AI Weekly",
+        "url": "https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and"
+       },
+       {
+        "naam": "GazeWire",
+        "url": "https://gazewire.com/technology-innovation/ai-and-automation/ai-firms-appoint-outside-safety-monitors-under-white-house-pact"
+       }
+      ]
+     },
+     {
+      "claim": "De topmannen moeten in januari naar het Congres.",
+      "status": "onjuist",
+      "uitleg": "AI Weekly schrijft januari. Euronews en Reuters noemen februari.",
+      "bronnen": [
+       {
+        "naam": "Euronews",
+        "url": "https://www.euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns"
+       },
+       {
+        "naam": "Reuters via TimesLIVE",
+        "url": "https://www.timeslive.co.za/news/2026-12-31-microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/"
+       }
+      ]
+     }
+    ],
+    "signalen": [
+     {
+      "techniek": "Stellige kop",
+      "van": "redactie",
+      "voorbeeld": "De kop meldt het als feit, volgens het Witte Huis",
+      "uitleg": "In de tekst staat geen bewijs of tweede bron."
+     },
+     {
+      "techniek": "Spreker met een belang",
+      "van": "sprekers",
+      "voorbeeld": "De regering beoordeelt haar eigen akkoord",
+      "uitleg": "Een oordeel van iemand van buiten ontbreekt."
+     }
+    ],
+    "ontbreekt": [
+     "De namen van de controleurs",
+     "Een reactie van onafhankelijke onderzoekers"
+    ],
+    "vraag": "Wat moet een controleur openbaar maken voordat jij hem vertrouwt?"
+   }
+  }
+ ]
+}

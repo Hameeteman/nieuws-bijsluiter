@@ -1,155 +1,47 @@
 {
- "id": "voorbeeld",
- "datum": "2027-01-04",
- "tijd": "07:30",
- "voorbeeld": true,
- "teletekst": {
-  "stand": "voorbeeld",
-  "koppen": [
-   {
-    "p": 101,
-    "t": "Zo ziet een teletekstkop eruit"
-   }
-  ]
- },
+ "id": "demo-2027-01-01",
+ "datum": "2027-01-01",
+ "tijd": "12:50",
+ "toelichting": "Voorbeeld met echt nieuws van 31 december 2026 en 1 januari 2027. De teksten en bijsluiters zijn gemaakt door AI en nog niet door een mens nagekeken.",
  "berichten": [
   {
-   "id": "brug",
-   "thema": "Regio",
-   "titel": "Brug in Voorbeeldstad gaat maanden dicht",
-   "samenvatting": "De Oude Brug in Voorbeeldstad sluit voor onderhoud. Winkeliers maken zich zorgen over hun omzet.",
-   "bericht": "De gemeente Voorbeeldstad sluit de Oude Brug vanaf 1 februari voor onderhoud. Volgens het Bruggenbureau is het wegdek versleten.\n\nWinkeliers in de binnenstad verwachten minder klanten. De gemeente zet een pontje in.",
-   "bron": "De Voorbeeldkrant",
-   "auteur": "Redactie",
-   "datum": "4 januari 2027",
-   "url": "https://example.edu/brug",
-   "keuze": "Raakt iedereen die de brug gebruikt, en de kern is goed te controleren.",
+   "id": "ai0",
+   "thema": "AI",
+   "titel": "Witte Huis: acht AI-bedrijven regelden extern toezicht",
+   "samenvatting": "Volgens de Amerikaanse regering huurden acht bedrijven op tijd controleurs van buiten in. Wie dat zijn, is niet bekend.",
+   "bericht": "Acht bedrijven hebben hun toezicht op veilige AI op tijd geregeld, zegt Jay Clayton namens de Amerikaanse regering. Het gaat om OpenAI, Anthropic, Google, Meta, SpaceX, Nvidia, Amazon en Microsoft.\n\nHet akkoord is vrijwillig. De namen van de controleurs staan niet in de berichten.",
+   "bron": "AI Weekly",
+   "auteur": "",
+   "datum": "januari 2027",
+   "url": "https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and",
    "achtergrond": [
     {
-     "wanneer": "1931",
-     "feit": "De Oude Brug wordt geopend.",
-     "bronnen": [
-      {
-       "naam": "Voorbeeldstad",
-       "url": "https://example.com/brug"
-      },
-      {
-       "naam": "Bruggenbureau",
-       "url": "https://example.org/rapport"
-      }
-     ],
-     "groep": "Wat eraan voorafging"
-    },
-    {
-     "wanneer": "12 november 2026",
-     "feit": "De gemeenteraad trekt 4 miljoen euro uit voor het onderhoud.",
-     "bronnen": [
-      {
-       "naam": "Voorbeeldstad",
-       "url": "https://example.com/brug"
-      },
-      {
-       "naam": "Provincie Voorbeeld",
-       "url": "https://example.net/besluit"
-      }
-     ],
-     "groep": "Wat eraan voorafging"
-    }
-   ],
-   "analyse": {
-    "model": "claude-opus-5-6",
-    "diepte": "kort",
-    "gelezen": "Hele artikel",
-    "oordeel": "De sluiting klopt. Dat winkels hierdoor failliet gaan, is niet onderbouwd.",
-    "echt": {
-     "status": "in orde",
-     "tekst": "Datum en redactie staan erbij en de gemeente heeft het besluit zelf bekendgemaakt."
-    },
-    "sturing": {
-     "redactie": 2,
-     "sprekers": 1
-    },
-    "feiten": [
-     {
-      "claim": "De brug sluit op 1 februari.",
-      "status": "bevestigd",
-      "uitleg": "De gemeente en het Bruggenbureau noemen dezelfde datum.",
-      "bronnen": [
-       {
-        "naam": "Voorbeeldstad",
-        "url": "https://example.com/brug"
-       },
-       {
-        "naam": "Bruggenbureau",
-        "url": "https://example.org/rapport"
-       }
-      ]
-     },
-     {
-      "claim": "Het onderhoud kost 4 miljoen euro.",
-      "status": "een_bron",
-      "uitleg": "Alleen de gemeente noemt dit bedrag.",
-      "bronnen": [
-       {
-        "naam": "Voorbeeldstad",
-        "url": "https://example.com/brug"
-       }
-      ]
-     },
-     {
-      "claim": "Winkels gaan failliet door de sluiting.",
-      "status": "onbewezen",
-      "uitleg": "Er staat geen onderzoek of getal bij.",
-      "bronnen": []
-     }
-    ],
-    "signalen": [
-     {
-      "techniek": "Angst in de kop",
-      "van": "redactie",
-      "voorbeeld": "“doodsteek”",
-      "uitleg": "Het woord suggereert een gevolg dat nergens is aangetoond."
-     },
-     {
-      "techniek": "Spreker met belang",
-      "van": "sprekers",
-      "voorbeeld": "Een winkelier vraagt om compensatie",
-      "uitleg": "Dat mag, maar het weegt mee in wat hij zegt."
-     }
-    ],
-    "ontbreekt": [
-     "Hoeveel mensen de brug per dag gebruiken",
-     "Of er een andere route is"
-    ],
-    "vraag": "Zou je anders over de sluiting denken als er ‘onderhoud’ in de kop stond?"
-   },
-   "vragen": [
-    "Hoeveel mensen gebruiken de brug per dag?"
-   ]
-  },
-  {
-   "id": "zwembad",
-   "thema": "Regio",
-   "titel": "Zwembad blijft open na steun van provincie",
-   "samenvatting": "De provincie Voorbeeld betaalt mee aan het zwembad. Daardoor blijft het tot 2030 open.",
-   "bericht": "Zwembad De Plons blijft tot 2030 open. De provincie Voorbeeld draagt jaarlijks bij aan de kosten. Het zou het enige zwembad van de provincie zijn.\n\nDe gemeente had de sluiting al aangekondigd.",
-   "bron": "Radio Voorbeeld",
-   "auteur": "Redactie",
-   "datum": "4 januari 2027",
-   "url": "https://example.edu/zwembad",
-   "keuze": "",
-   "achtergrond": [
-    {
+     "groep": "Het akkoord",
      "wanneer": "3 december 2026",
-     "feit": "De provincie besluit het zwembad te steunen.",
+     "feit": "De AI-werkgroep van het Witte Huis stelt 31 december als eerste deadline.",
      "bronnen": [
       {
-       "naam": "Provincie Voorbeeld",
-       "url": "https://example.net/besluit"
+       "naam": "AI Affairs",
+       "url": "https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/"
       },
       {
-       "naam": "Voorbeeldstad",
-       "url": "https://example.com/brug"
+       "naam": "TipRanks",
+       "url": "https://www.tipranks.com/news/white-house-sets-dec-31-ai-audit-targets-for-nvidia-alphabet-meta-and-spacex"
+      }
+     ]
+    },
+    {
+     "groep": "Het akkoord",
+     "wanneer": "31 januari 2027",
+     "feit": "Dan moet er ook een onafhankelijke commissie zijn die naleving controleert.",
+     "bronnen": [
+      {
+       "naam": "AI Affairs",
+       "url": "https://www.aiaffairs.com/government/white-house-ai-task-force-safety-teams-auditors-december-deadline/"
+      },
+      {
+       "naam": "TipRanks",
+       "url": "https://www.tipranks.com/news/white-house-sets-dec-31-ai-audit-targets-for-nvidia-alphabet-meta-and-spacex"
       }
      ]
     }
@@ -157,68 +49,82 @@
    "analyse": {
     "model": "claude-opus-5-6",
     "diepte": "kort",
-    "gelezen": "Hele artikel",
-    "oordeel": "Een zakelijk bericht dat goed te controleren is.",
+    "gelezen": "Deel van de tekst, via een samenvattende lezer",
+    "oordeel": "Alles gaat terug op één functionaris. Van buiten is niet te zien of de controle echt is geregeld.",
     "echt": {
-     "status": "in orde",
-     "tekst": "Het besluit staat ook op de site van de provincie."
+     "status": "let op",
+     "tekst": "De sites vertellen een artikel van Semafor na. Dat artikel kon niet worden geopend. Let op: deze bijsluiter is gemaakt door Claude van Anthropic. Dat bedrijf speelt zelf een rol in dit nieuws."
     },
     "sturing": {
-     "redactie": 0,
-     "sprekers": 0
+     "redactie": 1,
+     "sprekers": 2
     },
     "feiten": [
      {
-      "claim": "De provincie betaalt mee.",
-      "status": "bevestigd",
-      "uitleg": "Provincie en gemeente melden dit allebei.",
+      "claim": "De acht bedrijven haalden de deadline van 31 december.",
+      "status": "een_bron",
+      "uitleg": "Dit zegt de regering die het akkoord zelf sloot. Andere sites nemen dat over.",
       "bronnen": [
        {
-        "naam": "Provincie Voorbeeld",
-        "url": "https://example.net/besluit"
+        "naam": "AI Weekly",
+        "url": "https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and"
        },
        {
-        "naam": "Voorbeeldstad",
-        "url": "https://example.com/brug"
+        "naam": "HuggingNews",
+        "url": "https://huggingnews.com/ai/openai-google-and-meta-hire-independent-safety-monitors-under-white-hous-8946ac6e"
        }
       ]
      },
      {
-      "claim": "Het zwembad blijft open tot 2030.",
-      "status": "bevestigd",
-      "uitleg": "Beide noemen hetzelfde jaar.",
+      "claim": "Onafhankelijke firma’s controleren de AI-modellen.",
+      "status": "onbewezen",
+      "uitleg": "Geen van de berichten noemt een firma, een contract of een rapport.",
       "bronnen": [
        {
-        "naam": "Provincie Voorbeeld",
-        "url": "https://example.net/besluit"
+        "naam": "AI Weekly",
+        "url": "https://aiweekly.co/alerts/white-house-says-openai-anthropic-google-meta-spacex-nvidia-amazon-and"
        },
        {
-        "naam": "Voorbeeldstad",
-        "url": "https://example.com/brug"
+        "naam": "GazeWire",
+        "url": "https://gazewire.com/technology-innovation/ai-and-automation/ai-firms-appoint-outside-safety-monitors-under-white-house-pact"
        }
       ]
      },
      {
-      "claim": "Dit is het enige zwembad van de provincie.",
+      "claim": "De topmannen moeten in januari naar het Congres.",
       "status": "onjuist",
-      "uitleg": "De gemeente en een rapport noemen er nog twee.",
+      "uitleg": "AI Weekly schrijft januari. Euronews en Reuters noemen februari.",
       "bronnen": [
        {
-        "naam": "Gemeente (voorbeeld)",
-        "url": "https://example.com/zwembaden"
+        "naam": "Euronews",
+        "url": "https://www.euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns"
        },
        {
-        "naam": "Rapport (voorbeeld)",
-        "url": "https://example.org/zwembaden"
+        "naam": "Reuters via TimesLIVE",
+        "url": "https://www.timeslive.co.za/news/2026-12-31-microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-in-2027/"
        }
       ]
      }
     ],
-    "signalen": [],
-    "ontbreekt": [
-     "Hoe hoog de bijdrage is"
+    "signalen": [
+     {
+      "techniek": "Stellige kop",
+      "van": "redactie",
+      "voorbeeld": "De kop meldt het als feit, volgens het Witte Huis",
+      "uitleg": "In de tekst staat geen bewijs of tweede bron."
+     },
+     {
+      "techniek": "Spreker met een belang",
+      "van": "sprekers",
+      "voorbeeld": "De regering beoordeelt haar eigen akkoord",
+      "uitleg": "Een oordeel van iemand van buiten ontbreekt."
+     }
     ],
-    "vraag": "Welk getal zou je nog willen weten?"
+    "ontbreekt": [
+     "De namen van de controleurs",
+     "Een reactie van onafhankelijke onderzoekers"
+    ],
+    "vraag": "Wat moet een controleur openbaar maken voordat jij hem vertrouwt?"
    }
   }
  ]

@@ -1,5 +1,9 @@
 # Wijzigingen
 
+## 2.0.2 - 1 januari 2027
+- De demo in je browser toont nu echt nieuws over Microsoft en AI, met bij elk bericht een bijsluiter en achtergrond
+- De verzonnen voorbeelden in de skill blijven alleen het formaat laten zien
+
 ## 2.0.1 - 1 januari 2027
 - In het voorbeeld van de News Index heeft nu elke kop een bericht, een bijsluiter en achtergrond. Eerst had alleen de eerste kop die
 

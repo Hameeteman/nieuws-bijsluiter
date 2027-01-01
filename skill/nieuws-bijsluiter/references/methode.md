@@ -88,6 +88,7 @@ Zijn er minder controleerbare claims, neem er dan minder.
 - Laat een kop met 3 staan. De lezer verbergt die zelf met het filter.
 - `bronnen`: alleen artikelen die je echt zag en die de kop ondersteunen, de belangrijkste eerst.
 - Mag erbij als het al is uitgewerkt: `bericht`, `verschil`, `analyse`, `achtergrond` en `vragen`, in hetzelfde formaat als in editie.json.
+- Met `"alleen": true` toont een leesapp alleen de News Index, zonder de knop "Mijn nieuws".
 
 ## Formaat van editie.json
 

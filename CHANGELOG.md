@@ -1,5 +1,8 @@
 # Wijzigingen
 
+## 2.1.1 - 1 januari 2027
+- De ronde knoppen per categorie zijn weg, want je klapt categorieën nu open en dicht. Eén categorie verversen doe je onderaan die categorie
+
 ## 2.1.0 - 1 januari 2027
 - Categorieën in de News Index kun je open- en dichtklappen. Achter elke categorie staat hoeveel koppen erin zitten
 - Bij meer dan drie categorieën staat eerst alleen de bovenste open. Met één knop klap je alles open of dicht, en de pagina onthoudt je keuze

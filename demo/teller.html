@@ -1,0 +1,14 @@
+<script>
+/* Anonieme teller, alleen in deze openbare demo. In de skill zit hij niet. */
+window.goatcounter={path:()=>'/demo',title:'Demo News Index'};
+(()=>{const tel=(path,title)=>{try{window.goatcounter.count?.({path,title:title||path,event:true})}catch{}};
+const kop=e=>e.closest('.ixr')?.querySelector('.ixk .t')?.textContent.trim()||'';
+document.addEventListener('click',e=>{const k=e.target.closest?.('button,a');if(!k)return;const d=k.dataset;
+ if(d.tel)return tel(d.tel);
+ if(k.tagName==='A'){if(k.closest('.ixd'))tel('bron geopend');return}
+ if(k.getAttribute('aria-expanded')==='true')return;
+ if(d.ix)tel('kop: '+kop(k));
+ else if(k.closest('.ixd'))for(const[a,n]of[['lees','bericht'],['open','bijsluiter'],['acht','achtergrond']])if(d[a])tel('knop: '+n,kop(k));
+},true)})();
+</script>
+<script data-goatcounter="https://hameeteman.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

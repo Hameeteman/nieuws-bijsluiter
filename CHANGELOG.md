@@ -1,5 +1,9 @@
 # Wijzigingen
 
+## 2.1.0 - 1 januari 2027
+- Categorieën in de News Index kun je open- en dichtklappen. Achter elke categorie staat hoeveel koppen erin zitten
+- Bij meer dan drie categorieën staat eerst alleen de bovenste open. Met één knop klap je alles open of dicht, en de pagina onthoudt je keuze
+
 ## 2.0.2 - 1 januari 2027
 - De demo in je browser toont nu echt nieuws over Microsoft en AI, met bij elk bericht een bijsluiter en achtergrond
 - De verzonnen voorbeelden in de skill blijven alleen het formaat laten zien

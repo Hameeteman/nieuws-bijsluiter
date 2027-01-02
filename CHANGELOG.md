@@ -1,5 +1,13 @@
 # Wijzigingen
 
+## Copilot-versie 2.0.0 - 2 januari 2027
+- Nieuw in Copilot: de News Index als tekst in de chat, met Teletekst bovenaan en daaronder je eigen categorieën
+- Het nieuwste nieuws staat voorop, met de tijd erbij. Koppen zijn genummerd: typ "bijsluiter bij 4" of "achtergrond bij 4"
+- Verversen voegt nieuws toe en houdt de nummers gelijk. Je kunt ook één categorie verversen
+- Strengere regels voor bronnen: de titel moet bij de kop passen, geen overzichtspagina's, en "(liveblog)" erbij als het om een liveblog gaat
+- Instellingen in de chat, met advies over model en denkkracht per soort werk, en een prompt om de News Index op vaste tijden te laten maken
+- Nog niet in Copilot zelf getest
+
 ## 2.5.2 - 2 januari 2027
 - De uitleg "Zo werkt de bijsluiter" staat nu onder Instellingen. De link "Zo werkt het" bovenaan brengt je er direct naartoe. In de leesversie blijft de uitleg onderaan de pagina staan
 

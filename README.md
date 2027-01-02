@@ -29,9 +29,9 @@ Eén scherm met de hoofdpunten van jouw onderwerpen, zoals je vroeger door telet
 - **Alles instellen op één plek.** Onder Instellingen kies je categorieën, bronnen, budget en automatische rondes. Voor ophalen, analyse en achtergrond kies je apart het Claude-model en de kracht, met een schatting van tijd en kosten.
 - **Verversen** doe je zelf met een knop, of je laat Claude het op vaste tijden doen: `Ververs mijn News Index elke dag om 7, 12 en 18 uur`.
 
-De News Index is nog in ontwikkeling. [Vertel wat er beter kan](https://github.com/Hameeteman/nieuws-bijsluiter/issues). Hij werkt in de Claude-versie.
+De News Index is nog in ontwikkeling. [Vertel wat er beter kan](https://github.com/Hameeteman/nieuws-bijsluiter/issues). De website met knoppen werkt in de Claude-versie.
 
-**Werk je met Microsoft Copilot?** Daar krijg je de bijsluiter en de achtergrond in je chat, zonder News Index. Ook die controles worden steeds verder aangescherpt. [Zo installeer je de Copilot-versie](#microsoft-copilot).
+**Werk je met Microsoft Copilot?** Daar krijg je de News Index, de bijsluiter en de achtergrond als tekst in je chat. [Zo installeer je de Copilot-versie](#microsoft-copilot).
 
 Er wordt ook gewerkt aan een app voor Android en iPhone. Eerst wordt het concept verder getest.
 
@@ -115,16 +115,25 @@ Dat kan door de leesapp in te pakken met bijvoorbeeld [Capacitor](https://capaci
 
 ## Microsoft Copilot
 
-Er is een aparte versie voor Copilot Cowork. Die geeft de bijsluiter en de achtergrond als tekst in de chat. De website en de leesapp zitten er niet in.
+Er is een aparte versie voor Copilot Cowork. Die geeft de News Index, de bijsluiter en de achtergrond als tekst in de chat. De website en de leesapp zitten er niet in.
 
 1. Download [`nieuws-bijsluiter-copilot.zip`](https://github.com/Hameeteman/nieuws-bijsluiter/raw/main/nieuws-bijsluiter-copilot.zip). Pak het bestand niet uit.
 2. Open Cowork in Microsoft 365 Copilot en begin een nieuw gesprek.
 3. Voeg het bestand toe en typ: `Installeer deze skill`.
 4. Begin daarna een nieuw gesprek en typ: `Gebruik de skill nieuws-bijsluiter. Maak een bijsluiter bij dit bericht:` en plak de tekst erbij.
 
-Heb je de skill al in Copilot? Voeg dan het nieuwe bestand toe en typ: `Vervang mijn skill nieuws-bijsluiter door deze versie`. Vraagt Copilot daarna om een bevestiging, typ dan `opslaan`. De huidige versie is 1.6.0.
+Dit kun je er ook mee doen:
 
-Je hebt toegang tot Cowork nodig, en het gebruik telt mee voor je Copilot-tegoed. De skill is op 30 december 2026 in Cowork getest met een bericht vol ingebouwde fouten. Na die test zijn de regels voor bronnen en achtergrond aangescherpt. Alles staat open in de map [`copilot`](copilot/nieuws-bijsluiter).
+- `Maak mijn News Index met Nederland, China en Economie`
+- `Bijsluiter bij 4` of `Achtergrond bij 4`
+- `Ververs Teletekst`
+- `Toon mijn nieuwsinstellingen`
+- `Welk model kan ik het best kiezen?`
+- `Maak mijn News Index elke ochtend om 7 uur`
+
+Heb je de skill al in Copilot? Voeg dan het nieuwe bestand toe en typ: `Vervang mijn skill nieuws-bijsluiter door deze versie`. Vraagt Copilot daarna om een bevestiging, typ dan `opslaan`. De huidige versie is 2.0.0.
+
+Je hebt toegang tot Cowork nodig, en het gebruik telt mee voor je Copilot-tegoed. De skill is op 30 december 2026 in Cowork getest met een bericht vol ingebouwde fouten. Versie 2.0.0, met de News Index, is op 2 januari 2027 alleen met Claude getest en nog niet in Cowork. Alles staat open in de map [`copilot`](copilot/nieuws-bijsluiter).
 
 ## Een ander model dan Claude
 

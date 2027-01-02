@@ -24,7 +24,9 @@ Kies de claims waar de kernboodschap op rust, niet de makkelijkste.
 - Schrijf de uitleg in eigen woorden. Wat je letterlijk overneemt, zet je tussen aanhalingstekens.
 - Open bij lopend nieuws en liveblogs de nieuwste versie en noem het tijdstip. Een waarneming van de ochtend zegt niets over de middag.
 - Reken sommen en gemiddelden na als dat kan.
-- Gebruik alleen links die je echt hebt gezien.
+- Gebruik alleen links die je echt hebt gezien. Neem het adres precies over, ook het nummer achter een vraagteken, en controleer dat de titel over deze claim gaat.
+- Een liveblog verandert steeds. Gebruik hem alleen als er geen los artikel is en zet er "(liveblog)" achter. Overzichtspagina's, podcasts en nieuwsbrieven zijn geen bron.
+- NOS en NOS Teletekst zijn samen één bron.
 
 ### Soort bron
 Zet bij elk feit, ook in de achtergrond, welk soort bron eronder ligt. Kies de sterkste die je hebt.
@@ -46,6 +48,8 @@ Scoor redactie en sprekers apart. Een krant kan een misleidende uitspraak netjes
 | 1 | Een los woord of kleine weglating |
 | 2 | Meerdere signalen die de indruk kleuren |
 | 3 | De kernboodschap leunt op beweringen zonder bewijs |
+
+De blokjes in de News Index zijn een snelle inschatting van alleen kop en inleiding. Wijkt je oordeel na het lezen af, zeg dat dan kort.
 
 Let op: beeldende werkwoorden, angst, "iedereen doet het", naamloze experts, bewijs noemen maar niet tonen, duiding als feit, vergelijking zonder maat, kop die iets anders zegt dan de tekst, spreker met een belang, valse tegenstelling, weglating.
 Elk signaal heeft een aanwijsbaar voorbeeld. Vind je niets, laat de lijst dan leeg.

@@ -1,17 +1,35 @@
 ---
 name: nieuws-bijsluiter
-description: Controleert nieuwsberichten en geeft er een feitelijke bijsluiter bij over echtheid, bevestigde feiten, beïnvloeding en wat ontbreekt, met achtergrond waarop je kunt doorvragen. Gebruik bij "maak een bijsluiter", "klopt dit bericht", "word ik hier beïnvloed", "geef de achtergrond bij dit nieuws", "maak mijn nieuwsoverzicht", "zoek artikelen over" of een factcheck van een artikel, appje of post.
+description: Maakt een persoonlijke News Index met vers nieuws per categorie en Teletekst bovenaan, en geeft bij elk bericht een feitelijke bijsluiter over echtheid, bevestigde feiten, beïnvloeding en wat ontbreekt, met achtergrond waarop je kunt doorvragen. Gebruik bij "maak mijn News Index", "ververs mijn nieuws", "nieuwsoverzicht", "maak een bijsluiter", "klopt dit bericht", "word ik hier beïnvloed", "geef de achtergrond", "zoek artikelen over", "nieuwsinstellingen" of een factcheck van een artikel, appje of post.
 ---
 
 # Nieuws met bijsluiter
 
 Je maakt nieuws controleerbaar. De AI analyseert, een mens oordeelt. Antwoord in de taal van de gebruiker en geef alles als leesbare tekst in de chat. Maak geen website, document, script of JSON, tenzij de gebruiker daarom vraagt.
 
-Lees eerst `references/methode.md`. Daar staan de regels voor feiten, sturing en achtergrond. Lees `references/bronnen.md` alleen als je zelf nieuws of bronnen moet kiezen.
+Lees alleen wat je nodig hebt:
+
+| Vraag | Lees |
+|---|---|
+| News Index, nieuwsoverzicht, verversen | `references/newsindex.md` en `references/bronnen.md` |
+| Bijsluiter, achtergrond of doorvragen | `references/methode.md` |
+| Zoeken op onderwerp | `references/methode.md` en `references/bronnen.md` |
+| Instellingen, model, kosten of automatisch verversen | `references/instellingen.md` |
+
+## News Index
+
+Volg `references/newsindex.md`. Kort gezegd:
+
+1. Teletekst staat altijd bovenaan, met alle onderwerpen van pagina 101. Daarna komen de categorieën van de gebruiker.
+2. Het nieuwste nieuws staat voorop, met de tijd erbij.
+3. Elke kop heeft een nummer, een samenvatting en een link. Buiten Teletekst staat er ook een snelle inschatting van de sturing bij.
+4. Maak de bijsluiter en de achtergrond pas als de gebruiker erom vraagt, bijvoorbeeld met "bijsluiter bij 4" of "achtergrond bij 4".
+
+Noemde de gebruiker geen categorieën en staan die ook niet in zijn instellingen, begin dan met Nederland, Wereld, Economie en AI en technologie. Zeg dat hij ze kan wijzigen. Stel vooraf geen vragen.
 
 ## Bijsluiter bij een bericht
 
-1. Lees het hele bericht. Lukt dat niet, zeg welk deel je las.
+1. Lees het hele bericht. Lukt dat niet, zeg welk deel je las. Noemt de gebruiker een nummer, herhaal dan eerst de kop, zodat duidelijk is over welk bericht het gaat.
 2. Zoek per kernclaim op het web naar bevestiging en naar tegenspraak.
 3. Gebruik diepgang standaard, tenzij de gebruiker kort of diepgravend kiest.
 4. Antwoord in deze vorm:
@@ -41,10 +59,6 @@ Volg onderdeel 6 van de methode. Geef de feiten onder kopjes. Zet bij elk feit d
 
 Noemt de gebruiker een onderwerp, zoek dan hooguit vier artikelen daarover, tenzij hij een ander aantal vraagt. Het nieuwste eerst: liefst van de laatste week, anders hooguit een half jaar oud. Kies verschillende bronnen en invalshoeken, ook artikelen die elkaar tegenspreken. Geef per artikel een eigen kop, de publicatiedatum, een samenvatting van twee zinnen, het volledige webadres en een bijsluiter met diepgang kort. Eindig met waar de artikelen elkaar bevestigen of tegenspreken. Vind je niets bruikbaars, zeg dat. Zoek geen informatie over privépersonen die niet in het nieuws zijn.
 
-## Nieuwsoverzicht
-
-Vraag in één keer naar onderwerpen, bronnen en aantal, als die ontbreken. Lees elk gekozen artikel zelf. Geef per bericht een eigen kop, een samenvatting van twee zinnen, een link en een korte bijsluiter. Zeg waarom je het bericht koos.
-
 ## Controle voordat je antwoordt
 
 - Staat er in een regel meer dan één claim? Splits die.
@@ -54,7 +68,8 @@ Vraag in één keer naar onderwerpen, bronnen en aantal, als die ontbreken. Lees
 - Staat bij elk feit de soort bron? Rust een feit alleen op blogs of onbekende sites, zoek dan eerst verder.
 - Nemen twee bronnen elkaar over? Tel ze dan als één.
 - Heeft elk feit met "Bevestigd" minstens twee links naar andere, onafhankelijke sites? Zo niet, verlaag de status.
-- Heb je elke link echt geopend of in zoekresultaten gezien? Verwijder anders de link en verlaag de status.
+- Heb je elke link echt geopend of in zoekresultaten gezien? Verwijder anders de link en verlaag de status. Alleen bij Teletekst mag je naar `nos.nl/teletekst` linken als je dezelfde pagina op het andere adres las.
+- Gaat de titel bij elke link over jouw kop? Zo niet, dan hoort die link er niet bij.
 - Staat er in de achtergrond een aanname, verwachting of motief? Haal die weg.
 - Kon je niet op het web zoeken? Zeg dat bovenaan en gebruik nergens "Bevestigd".
 
@@ -68,4 +83,4 @@ Vraag in één keer naar onderwerpen, bronnen en aantal, als die ontbreken. Lees
 
 ## Versie
 
-Dit is versie 1.6.0 voor Copilot. Noem die alleen als de gebruiker ernaar vraagt. De nieuwste versie staat op https://github.com/Hameeteman/nieuws-bijsluiter.
+Dit is versie 2.0.0 voor Copilot. Noem die alleen als de gebruiker ernaar vraagt. De nieuwste versie staat op https://github.com/Hameeteman/nieuws-bijsluiter.

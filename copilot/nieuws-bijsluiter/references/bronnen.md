@@ -9,7 +9,7 @@ Openbaar leesbaar is niet hetzelfde als vrij te kopiëren. Schrijf altijd in eig
 | Bron | Adres | Test |
 |---|---|---|
 | NOS | nos.nl | Geopend |
-| NOS Teletekst | nos.nl/teletekst/101 | Geopend |
+| NOS Teletekst | teletekst-data.nos.nl/page/101 | Geopend, soms een oude kopie |
 | BNR | bnr.nl | Geopend |
 | Hart van Nederland | hartvannederland.nl | Geopend |
 | Binnenlands Bestuur | binnenlandsbestuur.nl | Geopend |
@@ -43,3 +43,19 @@ Deze sites kon Claude niet openen. Lees het artikel zelf en plak de tekst voor e
 
 - **Landelijk:** FD, NRC, de Volkskrant, Trouw, De Telegraaf, NU.nl, RTL Nieuws, Reformatorisch Dagblad (voorpagina wel, artikelen niet)
 - **Regionaal:** Omroep West, Rijnmond, RTV Utrecht, Omroep Gelderland, L1, Omroep Zeeland, Oost, RTV Drenthe, RTV Noord, Omrop Fryslân
+
+## Teletekst
+
+`https://teletekst-data.nos.nl/page/101` is het overzicht. De losse pagina's staan op hetzelfde adres, zoals `/page/130`. Binnenland is 102 en buitenland 103. Het is platte tekst, meestal met bovenaan een klok. Claude kreeg op 2 januari 2027 soms een bewaarde kopie van enkele uren oud, terwijl 102 en 103 wel vers waren. Beoordeel daarom elke pagina apart. Link voor de lezer naar `https://nos.nl/teletekst/<nummer>` en noem altijd het tijdstip, want de inhoud verandert steeds.
+
+## Nieuwsfeeds
+
+Een feed geeft titel, tijd en link van veel berichten tegelijk. Dat is handig voor de News Index, als Copilot de feed kan openen. Kijk eerst naar de tijden: een kopie van meer dan 6 uur oud is hooguit een aanvulling.
+
+- NOS: `https://feeds.nos.nl/nosnieuwsalgemeen`, en op hetzelfde adres `nosnieuwsbuitenland`, `nosnieuwseconomie` en `nosnieuwstech`
+- NL Times: `https://nltimes.nl/rssfeed2`
+- Euronews: `https://www.euronews.com/rss?level=theme&name=news`
+- Al Jazeera: `https://www.aljazeera.com/xml/rss/all.xml`
+- CBS News: `https://www.cbsnews.com/latest/rss/main`
+- South China Morning Post (China): `https://www.scmp.com/rss/4/feed`
+- TechCrunch: `https://techcrunch.com/feed/`

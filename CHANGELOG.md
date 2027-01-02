@@ -1,5 +1,14 @@
 # Wijzigingen
 
+## 2.3.2 - 2 januari 2027
+- Opgelost: onder een kop kon de tekst van een ander bericht staan. Dat gebeurde bij sites die het nummer van een artikel achter het vraagteken zetten. Dat nummer telt nu mee
+- Een kop krijgt alleen een bewaard bericht of een bewaarde bijsluiter als ook de titels op elkaar lijken. Zo gaat het ook goed als een liveblog bij ander nieuws terugkomt
+
+## 2.3.1 - 2 januari 2027
+- Het nieuws van Teletekst 102 (binnenland) en 103 (buitenland) staat nu ook in je eigen categorieën. Het blijft 12 uur staan, ook als je zelf ververst
+- Verversen zoekt bij brede categorieën, zoals een land, ook apart op politiek, politie, verkeer, zorg, geld en weer
+- Opgelost: een categorie kon leeg lijken doordat het nieuws al onder Teletekst stond
+
 ## 2.3.0 - 2 januari 2027
 - De News Index zet vers nieuws voorop. Claude zoekt eerst naar de laatste 12 uur en daarna pas naar de rest van de dag. Nieuws met nog weinig bronnen valt niet meer af
 - Claude krijgt mee welke koppen je al ziet. Die komen alleen terug als ze nog belangrijk zijn of als er iets nieuws is gebeurd

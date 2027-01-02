@@ -26,8 +26,11 @@ def controleer(d):
     for c in alle:
         tt = c["naam"] == TELETEKST
         grens = 15 if tt else 8
-        if len(c["koppen"]) > grens:
+        if sum(tt or not k.get("gezien") for k in c["koppen"]) > grens:
             fouten.append(f"{c['naam']}: meer dan {grens} koppen")
+        namen = [k.get("kop", "").lower() for k in c["koppen"]]
+        if len(namen) != len(set(namen)):
+            fouten.append(f"{c['naam']}: twee keer dezelfde kop")
         for k in c["koppen"]:
             w = f"{c['naam']} / {k.get('kop')}"
             links = [b.get("url", "") for b in k.get("bronnen", [])]
@@ -39,17 +42,18 @@ def controleer(d):
                 fouten.append(f"{w}: sturing is 0 tot 3, met een reden vanaf 1")
             if not links:
                 fouten.append(f"{w}: geen bron")
-            if tt and not k.get("bericht"):
+            ttk = tt or bool(k.get("gezien"))
+            if ttk and not k.get("bericht"):
                 fouten.append(f"{w}: elk onderwerp van Teletekst heeft een bericht nodig")
-            if tt and not re.match(r"https://nos\.nl/teletekst/\d{3}$", links[0] if links else ""):
+            if ttk and not re.match(r"https://nos\.nl/teletekst/\d{3}$", links[0] if links else ""):
                 fouten.append(f"{w}: de eerste link is de Teletekst-pagina, zoals https://nos.nl/teletekst/130")
             for u in links:
                 if urlparse(u).scheme != "https" or len(urlparse(u).path) < 4:
                     fouten.append(f"{w}: geen link naar een los artikel: {u}")
-            if links and links[0] in eerste:
+            if links and not ttk and links[0] in eerste:
                 fouten.append(f"{w}: eerste link staat al bij een andere kop")
             eerste.update(links[:1])
-            if k.get("tijd") and not -1 <= uren(d["stand"], k["tijd"]) <= 25:
+            if k.get("tijd") and not -1 <= uren(d["stand"], k["tijd"]) <= (49 if ttk else 25):
                 fouten.append(f"{w}: ouder dan 24 uur of in de toekomst")
             if re.search(r"[<\[【]|cite", k.get("kop", "") + k.get("kort", "") + k.get("waarom", "")):
                 fouten.append(f"{w}: code in de tekst")

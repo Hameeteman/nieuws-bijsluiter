@@ -1,5 +1,11 @@
 # Wijzigingen
 
+## 2.4.0 - 2 januari 2027
+- Teletekst heeft een eigen knop om te verversen en doet mee met "Ververs nu". De pagina kan Teletekst niet zelf openen. De knop zoekt daarom het nieuwste van de NOS en zet dat boven de koppen van pagina 101, zonder paginanummer
+- De koppen van pagina 101 blijven staan, met de tijd waarop ze zijn gelezen. Alleen als er over een onderwerp echt iets nieuws is, komt de nieuwe kop ervoor in de plaats. Een kop waar je al een bijsluiter van maakte, blijft altijd staan
+- Verversen is sneller: kortere zoekrondes, vier categorieën tegelijk in plaats van twee, en je ziet de eerste koppen al terwijl Claude nog schrijft
+- Valt de verbinding met Claude weg, dan probeert de pagina het nog twee keer, met een pauze ertussen
+
 ## 2.3.4 - 2 januari 2027
 - Verversen voegt nieuws toe. Wat je al zag blijft staan tot het een dag oud is, tenzij het niet past of is achterhaald
 - Opgelost: een brede categorie, zoals een land, kon leeg blijven terwijl er wel nieuws was. Claude zoekt daar nu door, ook in de taal van dat land, en doet zo nodig vanzelf een tweede zoekronde

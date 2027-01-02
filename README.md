@@ -26,6 +26,7 @@ Eén scherm met de hoofdpunten van jouw onderwerpen, zoals je vroeger door telet
 - **Tik op een kop** voor het bericht, de bijsluiter en de achtergrond. Die worden pas gemaakt als je erop tikt.
 - **Verberg koppen met drie blokjes** als je die liever niet ziet. Je ziet altijd hoeveel er verborgen zijn.
 - **Teletekst staat altijd bovenaan**, met alle onderwerpen van pagina 101 uitgewerkt. Je eigen categorieën komen daaronder. Claude leest de pagina's van Teletekst bij elke nieuwe News Index. Met de knop op de pagina zoekt hij ertussendoor het nieuwste van de NOS erbij; dat staat bovenaan, zonder paginanummer.
+- **Alles instellen op één plek.** Onder Instellingen kies je categorieën, bronnen, budget en automatische rondes. Voor ophalen, analyse en achtergrond kies je apart het Claude-model en de kracht, met een schatting van tijd en kosten.
 - **Verversen** doe je zelf met een knop, of je laat Claude het op vaste tijden doen: `Ververs mijn News Index elke dag om 7, 12 en 18 uur`.
 
 De News Index is nog in ontwikkeling. [Vertel wat er beter kan](https://github.com/Hameeteman/nieuws-bijsluiter/issues). Hij werkt in de Claude-versie.
@@ -67,7 +68,7 @@ Ophalen en analyseren gebruikt je eigen Claude-tegoed.
 
 ### Wat verbruikt je zender?
 
-Je zender houdt op de achtergrond bij wat Claude doet: per dag, soort werk, onderwerp en bericht. Dat staat niet op de pagina. Vraag het in Claude met `Wat verbruikt mijn zender?` en de link van je zender. Je krijgt dan een overzicht met opdrachten, minuten en geschatte tokens.
+Je zender houdt op de achtergrond bij wat Claude doet: per dag, soort werk, onderwerp en bericht. Onder **Instellingen › Budget** zie je hoeveel vragen je vandaag stelde en kies je een grens per dag. Voor een volledig overzicht vraag je het in Claude met `Wat verbruikt mijn zender?` en de link van je zender. Je krijgt dan een overzicht met opdrachten, minuten en geschatte tokens.
 
 - **Alleen voor jou.** Deel je de zender, dan ziet niemand jouw verbruik en zie jij dat van anderen niet. Van zelf geplakte artikelen bewaart de telling geen titel.
 - **Een schatting.** Claude geeft de pagina geen echte tokenaantallen. De telling gaat uit van de tekstlengte, zonder denkwerk en gelezen zoekresultaten. Het echte verbruik ligt hoger.

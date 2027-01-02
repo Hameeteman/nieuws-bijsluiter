@@ -49,6 +49,7 @@ Heeft de gebruiker een zender, wijs dan ook op de knop **Onderwerp** boven het o
 3. Maak `editie.json` (zie C). `assets/voorbeeld-editie.json` toont alleen het formaat. De berichten daarin zijn verzonnen, dus publiceer ze nooit als nieuws. Een editie met `"voorbeeld": true` of `"onboarding": true` verdwijnt vanzelf zodra de lezer zelf nieuws heeft opgehaald.
 4. Maak ook `newsindex.json` (zie H), zodat de lezer meteen koppen ziet. Publiceer de drie bestanden samen als één artifact, met deze mogelijkheden:
    `{"sample":{"webSearch":true},"db":{"rules":[{"path":"nagekeken","read":"view","write":"admin"}]},"user":{}}`
+   Wil de gebruiker automatische rondes op de pagina instellen, voeg dan toe: `"mcp":{"servers":[{"server":"Claude Code Remote","tools":["list_triggers","update_trigger"]}]}`. De pagina vraagt daar zelf toestemming voor en toont alleen taken waarvan de opdracht `newsindex.json` of `editie.json` noemt. Zet de mogelijkheid erbij vóór je een nieuwe `index.html` plaatst.
    Kan `sample` niet meteen mee, zet die er direct na publicatie bij.
 5. Kun je geen artifact maken, lever dan de bestanden. Zeg erbij dat ze samen op een webserver moeten staan en dat knoppen die Claude gebruiken daar niet werken.
 6. Bied aan om elke ochtend een editie te laten maken als geplande taak. Zet dat pas aan na een ja. De opdracht voor die taak bevat de link van de zender, de onderwerpen, de bronnen, het aantal en de tekst "gebruik de skill nieuws-bijsluiter, onderdeel C". De pagina bewaart de keuzes van de eigenaar in de database van het artifact, in `data/users/<id van de eigenaar>/zender`. Laat de taak die eerst lezen, zodat nieuwe keuzes meteen meetellen.
@@ -98,7 +99,7 @@ De pagina van een bestaande zender verandert niet vanzelf als de skill een nieuw
 
 ## G. Verbruik
 
-De pagina houdt vanaf versie 1.7.0 bij hoeveel werk Claude doet: per dag, soort werk, onderwerp en bericht. Lezers zien dat overzicht niet op de pagina. De telling staat in het afgeschermde deel van de database van de lezer zelf, `data/users/<id van de gebruiker>/lists/verbruik`.
+De pagina houdt vanaf versie 1.7.0 bij hoeveel werk Claude doet: per dag, soort werk, onderwerp en bericht. Op de pagina ziet de lezer onder Instellingen alleen zijn aantal vragen van vandaag, met een grove schatting van de kosten. De telling staat in het afgeschermde deel van de database van de lezer zelf, `data/users/<id van de gebruiker>/lists/verbruik`.
 
 1. Lees alle documenten uit die lijst van het artifact, volgende pagina's inbegrepen, en bewaar ze in een bestand. Je ziet alleen het verbruik van de gebruiker zelf, niet dat van andere lezers.
 2. Draai `python3 scripts/verbruik.py bestand`. Voeg `verbruik.jsonl` toe als de gebruiker ook met een ander model werkt. Met `--dagen 7` beperk je de periode.

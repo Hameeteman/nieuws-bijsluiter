@@ -1,5 +1,15 @@
 # Wijzigingen
 
+## 2.5.1 - 2 januari 2027
+- Heeft je zender een News Index, dan is "Mijn nieuws" weg: ook de instellingen en bronnen die er alleen voor waren. Zenders zonder News Index en de leesversie houden "Mijn nieuws"
+- Bij de automatische ronde voor de dagelijkse editie staat dat je die dan kunt uitzetten
+
+## 2.5.0 - 2 januari 2027
+- Nieuw: een pagina Instellingen, met categorieën, bronnen, Mijn nieuws, Claude-model, budget en automatisch verversen. "Mijn zender" is daarin opgegaan
+- Je kiest apart een model en een kracht voor nieuws ophalen, analyse en achtergrond. Bij elke keuze staat een schatting van tijd en kosten. De startwaarden zijn Sonnet laag, Opus gemiddeld en Sonnet gemiddeld
+- Budget: kies hoeveel vragen per dag je hooguit aan Claude stelt. De pagina telt je andere apparaten mee. Automatische rondes tellen niet mee
+- Automatisch verversen: zie en wijzig de tijden en het model van je eigen geplande taken voor deze site. Dat werkt alleen als je de pagina daar toestemming voor geeft
+
 ## 2.4.0 - 2 januari 2027
 - Teletekst heeft een eigen knop om te verversen en doet mee met "Ververs nu". De pagina kan Teletekst niet zelf openen. De knop zoekt daarom het nieuwste van de NOS en zet dat boven de koppen van pagina 101, zonder paginanummer
 - De koppen van pagina 101 blijven staan, met de tijd waarop ze zijn gelezen. Alleen als er over een onderwerp echt iets nieuws is, komt de nieuwe kop ervoor in de plaats. Een kop waar je al een bijsluiter van maakte, blijft altijd staan

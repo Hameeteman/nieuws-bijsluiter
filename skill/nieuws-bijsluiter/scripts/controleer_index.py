@@ -5,6 +5,8 @@ Gebruik: python3 controleer_index.py newsindex.json"""
 import datetime, json, re, sys
 from urllib.parse import urlparse
 
+TELETEKST = "Teletekst"
+
 
 def uren(stand, tijd):
     return (datetime.datetime.fromisoformat(stand) - datetime.datetime.fromisoformat(tijd)).total_seconds() / 3600
@@ -12,11 +14,17 @@ def uren(stand, tijd):
 
 def controleer(d):
     fouten, eerste = [], set()
-    if not 1 <= len(d.get("categorieen", [])) <= 8:
-        fouten.append("Er moeten 1 tot 8 categorieën zijn")
-    for c in d.get("categorieen", []):
-        if len(c["koppen"]) > 8:
-            fouten.append(f"{c['naam']}: meer dan 8 koppen")
+    alle = d.get("categorieen", [])
+    eigen = [c for c in alle if c["naam"] != TELETEKST]
+    if not 1 <= len(eigen) <= 8:
+        fouten.append("Er moeten 1 tot 8 eigen categorieën zijn, los van Teletekst")
+    if len(alle) - len(eigen) > 1 or any(c["naam"] == TELETEKST for c in alle[1:]):
+        fouten.append("Teletekst mag er één keer in staan, als eerste categorie")
+    for c in alle:
+        tt = c["naam"] == TELETEKST
+        grens = 15 if tt else 8
+        if len(c["koppen"]) > grens:
+            fouten.append(f"{c['naam']}: meer dan {grens} koppen")
         for k in c["koppen"]:
             w = f"{c['naam']} / {k.get('kop')}"
             links = [b.get("url", "") for b in k.get("bronnen", [])]
@@ -28,6 +36,10 @@ def controleer(d):
                 fouten.append(f"{w}: sturing is 0 tot 3, met een reden vanaf 1")
             if not links:
                 fouten.append(f"{w}: geen bron")
+            if tt and not k.get("bericht"):
+                fouten.append(f"{w}: elk onderwerp van Teletekst heeft een bericht nodig")
+            if tt and not re.match(r"https://nos\.nl/teletekst/\d{3}$", links[0] if links else ""):
+                fouten.append(f"{w}: de eerste link is de Teletekst-pagina, zoals https://nos.nl/teletekst/130")
             for u in links:
                 if urlparse(u).scheme != "https" or len(urlparse(u).path) < 4:
                     fouten.append(f"{w}: geen link naar een los artikel: {u}")

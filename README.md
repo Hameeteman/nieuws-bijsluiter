@@ -24,6 +24,7 @@ Eén scherm met de hoofdpunten van jouw onderwerpen, zoals je vroeger door telet
 - **Klap een categorie open of dicht** om snel door je onderwerpen te gaan.
 - **Tik op een kop** voor het bericht, de bijsluiter en de achtergrond. Die worden pas gemaakt als je erop tikt.
 - **Verberg koppen met drie blokjes** als je die liever niet ziet. Je ziet altijd hoeveel er verborgen zijn.
+- **Teletekst staat altijd bovenaan**, met alle onderwerpen van pagina 101 uitgewerkt. Je eigen categorieën komen daaronder. Teletekst ververst alleen als Claude een nieuwe News Index maakt, niet met de knop op de pagina.
 - **Verversen** doe je zelf met een knop, of je laat Claude het op vaste tijden doen: `Ververs mijn News Index elke dag om 7, 12 en 18 uur`.
 
 De News Index is nog in ontwikkeling. [Vertel wat er beter kan](https://github.com/Hameeteman/nieuws-bijsluiter/issues). Hij werkt in de Claude-versie.

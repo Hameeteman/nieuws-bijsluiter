@@ -1,5 +1,11 @@
 # Wijzigingen
 
+## 2.2.0 - 2 januari 2027
+- Nieuw in de News Index: Teletekst als vaste eerste categorie, met alle onderwerpen van pagina 101. Hij staat los van je eigen categorieën, telt niet mee voor het maximum van 8 en wordt nooit verborgen
+- Tik op een kop onder Teletekst en je ziet meteen het hele bericht, in eigen woorden, op basis van de Teletekst-pagina met dat nummer
+- Teletekst gebruikt paginanummers steeds opnieuw. Een bijsluiter hoort daarom bij de pagina én de kop, zodat hij niet aan ander nieuws blijft hangen
+- Een categorie mag een eigen tijd hebben (`stand`). Zo zie je het als een categorie ouder is dan de rest
+
 ## 2.1.1 - 1 januari 2027
 - De ronde knoppen per categorie zijn weg, want je klapt categorieën nu open en dicht. Eén categorie verversen doe je onderaan die categorie
 

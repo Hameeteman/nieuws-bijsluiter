@@ -1,5 +1,10 @@
 # Wijzigingen
 
+## 2.3.4 - 2 januari 2027
+- Verversen voegt nieuws toe. Wat je al zag blijft staan tot het een dag oud is, tenzij het niet past of is achterhaald
+- Opgelost: een brede categorie, zoals een land, kon leeg blijven terwijl er wel nieuws was. Claude zoekt daar nu door, ook in de taal van dat land, en doet zo nodig vanzelf een tweede zoekronde
+- Valt de verbinding met Claude weg, dan probeert de pagina het eerst zelf één keer opnieuw
+
 ## 2.3.3 - 2 januari 2027
 - Nieuws moet echt over de categorie gaan. Bij verversen haalt de pagina koppen weg die er niet bij horen
 - Nieuws dat al in een andere categorie staat, komt er niet zomaar nog eens bij

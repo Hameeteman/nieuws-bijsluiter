@@ -45,7 +45,7 @@ Deze sites kon Claude niet openen. Lees het artikel zelf en plak de tekst voor e
 - **Regionaal:** Omroep West, Rijnmond, RTV Utrecht, Omroep Gelderland, L1, Omroep Zeeland, Oost, RTV Drenthe, RTV Noord, Omrop Fryslân
 
 ## Teletekst
-Lees `https://nos.nl/teletekst/101` voor het overzicht en open daarna de genoemde pagina's. De inhoud van een pagina verandert steeds. Noteer daarom het tijdstip en noem Teletekst nooit als enige bewijs. Teletekst en NOS zijn samen één bron. Zet de koppen in eigen woorden in `teletekst` in `editie.json`.
+Lees `https://teletekst-data.nos.nl/page/101` voor het overzicht en open daarna de genoemde pagina's op hetzelfde adres, zoals `/page/130`. Dat is platte tekst met bovenaan een klok. Vergelijk die klok met de tijd nu: bij meer dan 30 minuten verschil is het een oude kopie. `https://nos.nl/teletekst/101` gaf op 2 januari 2027 een kopie van bijna een dag oud; gebruik die alleen als hij aantoonbaar vers is. Link voor de lezer wel naar `https://nos.nl/teletekst/<nummer>`. De inhoud van een pagina verandert steeds. Noteer daarom het tijdstip en noem Teletekst nooit als enige bewijs. Teletekst en NOS zijn samen één bron. Zet de koppen in eigen woorden in `teletekst` in `editie.json`, en in de News Index als vaste eerste categorie.
 
 ## Nieuwsfeeds voor de News Index
 

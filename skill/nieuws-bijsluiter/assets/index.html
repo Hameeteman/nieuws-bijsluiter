@@ -44,7 +44,7 @@ nav{display:flex;flex-wrap:wrap;gap:0 18px}nav a{color:var(--ink);font-weight:50
 <main id="top"><div class="meldb" id="meldb" hidden><p class="in" id="meldt"></p></div>
 <div id="wissel"><div class="in"><div class="seg" role="group" aria-label="Kies je scherm"><button data-sch="index">News Index</button><button data-sch="mijn">Mijn nieuws</button><button data-sch="instel">Instellingen</button></div></div></div>
 <style>
-#wissel .in{padding-block:4px 14px}.meldb:not([hidden])+#wissel .in{padding-top:16px}.ixaan #lead,.ixaan #nieuws,body:not(.ixaan) #index,.zonderix #wissel,.instaan #lead,.instaan #nieuws,.instaan #index,.instaan #controleren,.instaan #uitleg,body:not(.instaan) #instel,.lees [data-sch=instel],.geenmijn [data-sch=mijn],.geenmijn #i-mijn,.geenmijn .alsmijn{display:none}
+#wissel .in{padding-block:4px 14px}.meldb:not([hidden])+#wissel .in{padding-top:16px}.ixaan #lead,.ixaan #nieuws,body:not(.ixaan) #index,.zonderix #wissel,.instaan #lead,.instaan #nieuws,.instaan #index,.instaan #controleren,body:not(.instaan) #instel,.lees [data-sch=instel],.geenmijn [data-sch=mijn],.geenmijn #i-mijn,.geenmijn .alsmijn{display:none}
 #index .kopr{display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline;justify-content:space-between;padding-top:10px}#index h2{font-size:clamp(28px,4.4vw,42px)}#index .stand{font-size:15px;color:var(--dim)}
 .ixf{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;margin-top:14px;font-size:15px}.ixf label{display:flex;gap:10px;align-items:center;min-height:44px;font-weight:700}.ixf input{width:22px;height:22px;accent-color:var(--red);flex:none}
 .ixg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;align-items:start}@media(max-width:900px){.ixg{grid-template-columns:minmax(0,1fr)}}
@@ -131,6 +131,7 @@ fieldset{border:0;padding:0;margin:0}legend{font-size:14px;font-weight:700;paddi
 <div class="knop" style="margin:0"><button type="button" data-aanb="1">Zet terug op aanbevolen</button></div></div></details>
 <details class="ins" id="i-bud"><summary>Budget <small id="s-bud"></small></summary><div class="inb"><label class="f" for="budget" style="width:max-content">Hooguit per dag<select id="budget"><option value="0">Geen grens</option><option value="25">25 vragen</option><option value="50">50 vragen</option><option value="100">100 vragen</option><option value="200">200 vragen</option></select></label><div id="ibud"></div><p class="hint">Claude geeft deze site geen bedragen of tokens door. Daarom geldt je grens voor het aantal vragen; het bedrag is een schatting. De automatische rondes tellen niet mee.</p></div></details>
 <details class="ins" id="i-auto"><summary>Automatisch verversen <small id="s-auto"></small></summary><div class="inb" id="iauto"></div></details>
+<details class="ins" id="i-uitleg"><summary>Zo werkt de bijsluiter</summary></details>
 </div></section>
 
 
@@ -141,7 +142,7 @@ fieldset{border:0;padding:0;margin:0}legend{font-size:14px;font-weight:700;paddi
 
 <style>
 #uitleg .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:30px 48px}#uitleg h2{grid-column:1/-1}#uitleg h3{font-size:19px;margin-bottom:8px}
-.leg{display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px 12px;align-items:start}#uitleg ul{padding-left:20px}
+.leg{display:grid;grid-template-columns:32px minmax(0,1fr);gap:10px 12px;align-items:start}#uitleg ul{padding-left:20px}#instel #uitleg{background:none;margin:0}#instel #uitleg .in{padding:4px 0 28px;max-width:none}#instel #uitleg h2{display:none}#instel #uitleg h3{font-size:17px}
 footer{background:var(--red);color:#fff}footer .in{padding-block:26px;font-size:15px}footer p{max-width:74ch}
 </style>
 <section class="vlak" id="uitleg"><div class="in"><h2>Zo werkt de bijsluiter</h2>
@@ -152,7 +153,7 @@ footer{background:var(--red);color:#fff}footer .in{padding-block:26px;font-size:
 <div><h3>Bronnen die Claude niet kan openen</h3><p>Sommige sites, zoals die van FD en NRC, mag Claude niet openen. Daar zoeken we geen omweg voor. Heb je een abonnement, dan kun je een artikel zelf plakken voor je eigen analyse.</p></div>
 <div><h3>Wat dit niet is</h3><ul><li>Geen waarheidscijfer. ‘Eén bron’ betekent niet dat iets onwaar is.</li><li>Geen oordeel over bedoelingen. We beoordelen tekst, geen journalisten.</li><li>Geen controle van foto’s, video of geluid.</li><li>Geen eindoordeel: ook een taalmodel maakt fouten en heeft voorkeuren. Laat een tweede model kijken en klik de bronnen aan.</li></ul></div></div></section>
 </main>
-<footer><div class="in"><p>De AI analyseert, jij oordeelt. Samenvattingen zijn in eigen woorden geschreven; het volledige artikel lees je bij de bron.</p><p style="margin-top:10px">Bijsluiter versie 2.5.1. <a href="https://github.com/Hameeteman/nieuws-bijsluiter#bijwerken" target="_blank" rel="noopener" style="color:#fff">Zelf gebruiken of bijwerken</a></p></div></footer>
+<footer><div class="in"><p>De AI analyseert, jij oordeelt. Samenvattingen zijn in eigen woorden geschreven; het volledige artikel lees je bij de bron.</p><p style="margin-top:10px">Bijsluiter versie 2.5.2. <a href="https://github.com/Hameeteman/nieuws-bijsluiter#bijwerken" target="_blank" rel="noopener" style="color:#fff">Zelf gebruiken of bijwerken</a></p></div></footer>
 
 <script>
 {
@@ -617,6 +618,8 @@ const hint=()=>{$('hint').textContent=`${DIEP[S.diepte][0]}: ${DIEP[S.diepte][1]
 goed();
 for(const i of['model','diepte','znaam','zonder','zextra','zaantal','hmodel','hkracht','akracht','bmodel','bkracht','budget','ctekst','ptitel','ptekst']){$(i).value=S[i];$(i).addEventListener('input',()=>{S[i]=$(i).value;bewaar();if(i==='model'||i==='diepte'){hint();her()}if(INST.includes(i))tekenInst();if(i==='znaam'||i==='zextra')teken()})}
 hint();
+if(!LEES)$('i-uitleg').append($('uitleg'));
+const instOpen=id=>{instO=true;tekenInst();scherm();const e=$(id);e.open=true;$('wissel').scrollIntoView();e.querySelector('summary').focus({preventScroll:true});return e};
 const tb=()=>{$('zbron').innerHTML=GROEP.filter(g=>!geenM()||!DICHT.has(g[1][0])).map((g,i)=>`<p class="gr">${g[0]}</p><div class="chips">${g[1].filter(b=>!geenM()||b!==TTK).map(b=>`<button type="button" data-br="${esc(b)}" aria-pressed="${S.zbron.includes(b)}">${esc(b)}</button>`).join('')}</div>`).join('')};tb();
 $('leg').innerHTML=Object.keys(ST).map(k=>bal(k)+`<div><b>${ST[k][1]}.</b> ${ST[k][2]}</div>`).join('');
 document.addEventListener('input',e=>{const t=e.target.dataset?.typ;if(t)typt[t]=e.target.value});
@@ -631,7 +634,7 @@ $('fc').addEventListener('submit',async e=>{e.preventDefault();const t=S.ctekst.
  if(eigen&&bezig[eigen.id])return;if(eigen){for(const z of['a_','d_'])bezig[z+eigen.id]?.abort();for(const o of[S.extra,S.achter,S.door])delete o[eigen.id]}
  eigen={id:'eigen'+Date.now(),titel:t.split('\n')[0].slice(0,80),bron:'onbekend, door de lezer geplakt',datum:'',tekst:t};$('cgo').disabled=true;$('cstop').hidden=false;
  const iv=setInterval(()=>{$('cstat').textContent=stat[eigen.id]||''},400),f=await analyseer(eigen);clearInterval(iv);$('cstat').textContent=f||'';$('cgo').disabled=false;$('cstop').hidden=true});
-document.addEventListener('click',async e=>{if(e.target.closest('nav a')&&instO){instO=false;scherm()}const k=e.target.closest('button');if(!k)return;const d=k.dataset;
+document.addEventListener('click',async e=>{const na0=e.target.closest('nav a');if(na0&&!LEES&&na0.hash==='#uitleg'){e.preventDefault();instOpen('i-uitleg').scrollIntoView();return}if(na0&&instO){instO=false;scherm()}const k=e.target.closest('button');if(!k)return;const d=k.dataset;
  if(d.br){S.zbron=S.zbron.includes(d.br)?S.zbron.filter(x=>x!==d.br):[...S.zbron,d.br];bewaar();tb();teken();tekenInst();$('zbron').querySelector(`[data-br="${CSS.escape(d.br)}"]`)?.focus()}
  if(d.bp){bp[d.bp]=!bp[d.bp];teken();(d.bp==='zoek'&&bp.zoek?$('zveld'):document.querySelector(`#nieuws [data-bp="${d.bp}"]`))?.focus({preventScroll:true})}
  if(d.naar){const i0=berichten().findIndex(b=>b.id===d.naar);if(i0<0||thema!=='Alles'){S.kies='alles';thema='Alles'}lees[d.naar]=true;bp.open=bp.zoek=false;teken();const n=berichten().findIndex(b=>b.id===d.naar);if(n>=toonN){toonN=n+1;teken()}bewaar();const el=$('b-'+d.naar);el?.scrollIntoView();el?.querySelector('button')?.focus({preventScroll:true})}
@@ -642,7 +645,7 @@ document.addEventListener('click',async e=>{if(e.target.closest('nav a')&&instO)
  if(d.ixou){ixoud[d.ixou]=!ixoud[d.ixou];tekenIx();document.querySelector(`[data-ixou="${CSS.escape(d.ixou)}"]`)?.focus({preventScroll:true})}
  if(d.ixa){const o=!ixCats().some(ixOpen);S.ixt=Object.fromEntries(ixCats().map(n=>[n,o]));bewaar();tekenIx();document.querySelector('[data-ixa]')?.focus({preventScroll:true})}
  if(d.ixv)ixVers(d.ixv==='*'?ixCats():[d.ixv]);if(d.ixs)zi?.abort();
- if(d.inst){instO=true;tekenInst();scherm();const e=$(d.inst);e.open=true;$('wissel').scrollIntoView();e.querySelector('summary').focus({preventScroll:true})}
+ if(d.inst)instOpen(d.inst);
  if(d.aanb){S.model=inst0.model;S.diepte=inst0.diepte;for(const k of['hmodel','hkracht','akracht','bmodel','bkracht'])S[k]=inst0[k];bewaar();vul();her()}
  if(d.rt)rtLaad();if(d.rtu){const[id,h]=d.rtu.split('|'),K=rt.keus[id].uren;K.includes(+h)?K.splice(K.indexOf(+h),1):K.push(+h);K.sort((a,b)=>a-b);tekenAuto();document.querySelector(`[data-rtu="${CSS.escape(d.rtu)}"]`)?.focus({preventScroll:true})}
  if(d.rta){rt.keus[d.rta].aan=!rt.keus[d.rta].aan;tekenAuto();document.querySelector(`[data-rta="${CSS.escape(d.rta)}"]`)?.focus({preventScroll:true})}if(d.rtb)rtBewaar(d.rtb);

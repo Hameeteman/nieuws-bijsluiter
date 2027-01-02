@@ -1,5 +1,8 @@
 # Wijzigingen
 
+## 2.5.2 - 2 januari 2027
+- De uitleg "Zo werkt de bijsluiter" staat nu onder Instellingen. De link "Zo werkt het" bovenaan brengt je er direct naartoe. In de leesversie blijft de uitleg onderaan de pagina staan
+
 ## 2.5.1 - 2 januari 2027
 - Heeft je zender een News Index, dan is "Mijn nieuws" weg: ook de instellingen en bronnen die er alleen voor waren. Zenders zonder News Index en de leesversie houden "Mijn nieuws"
 - Bij de automatische ronde voor de dagelijkse editie staat dat je die dan kunt uitzetten

@@ -1,5 +1,9 @@
 # Wijzigingen
 
+## 2.5.1 - 2 januari 2027
+- Heeft je zender een News Index, dan is "Mijn nieuws" weg: ook de instellingen en bronnen die er alleen voor waren. Zenders zonder News Index en de leesversie houden "Mijn nieuws"
+- Bij de automatische ronde voor de dagelijkse editie staat dat je die dan kunt uitzetten
+
 ## 2.5.0 - 2 januari 2027
 - Nieuw: een pagina Instellingen, met categorieën, bronnen, Mijn nieuws, Claude-model, budget en automatisch verversen. "Mijn zender" is daarin opgegaan
 - Je kiest apart een model en een kracht voor nieuws ophalen, analyse en achtergrond. Bij elke keuze staat een schatting van tijd en kosten. De startwaarden zijn Sonnet laag, Opus gemiddeld en Sonnet gemiddeld

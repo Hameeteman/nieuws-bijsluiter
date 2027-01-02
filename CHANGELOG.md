@@ -1,5 +1,11 @@
 # Wijzigingen
 
+## 2.3.0 - 2 januari 2027
+- De News Index zet vers nieuws voorop. Claude zoekt eerst naar de laatste 12 uur en daarna pas naar de rest van de dag. Nieuws met nog weinig bronnen valt niet meer af
+- Claude krijgt mee welke koppen je al ziet. Die komen alleen terug als ze nog belangrijk zijn of als er iets nieuws is gebeurd
+- Achter elke kop staat de tijd. De pagina controleert die zelf: bij verversen valt nieuws van meer dan 24 uur oud af, en wat ouder is dan 12 uur staat onder de knop "Ouder nieuws"
+- Is er niets nieuws gevonden, dan blijft staan wat nog geen dag oud is
+
 ## 2.2.0 - 2 januari 2027
 - Nieuw in de News Index: Teletekst als vaste eerste categorie, met alle onderwerpen van pagina 101. Hij staat los van je eigen categorieën, telt niet mee voor het maximum van 8 en wordt nooit verborgen
 - Tik op een kop onder Teletekst en je ziet meteen het hele bericht, in eigen woorden, op basis van de Teletekst-pagina met dat nummer

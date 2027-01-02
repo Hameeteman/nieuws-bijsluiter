@@ -9,6 +9,9 @@ TELETEKST = "Teletekst"
 
 
 def uren(stand, tijd):
+    if re.fullmatch(r"\d{4}-\d\d-\d\d", tijd):  # alleen een datum: vandaag of gisteren is goed
+        dagen = (datetime.datetime.fromisoformat(stand).date() - datetime.date.fromisoformat(tijd)).days
+        return 0 if dagen in (0, 1) else dagen * 24
     return (datetime.datetime.fromisoformat(stand) - datetime.datetime.fromisoformat(tijd)).total_seconds() / 3600
 
 
@@ -46,8 +49,8 @@ def controleer(d):
             if links and links[0] in eerste:
                 fouten.append(f"{w}: eerste link staat al bij een andere kop")
             eerste.update(links[:1])
-            if k.get("tijd") and not -1 <= uren(d["stand"], k["tijd"]) <= 49:
-                fouten.append(f"{w}: ouder dan 48 uur of in de toekomst")
+            if k.get("tijd") and not -1 <= uren(d["stand"], k["tijd"]) <= 25:
+                fouten.append(f"{w}: ouder dan 24 uur of in de toekomst")
             if re.search(r"[<\[【]|cite", k.get("kop", "") + k.get("kort", "") + k.get("waarom", "")):
                 fouten.append(f"{w}: code in de tekst")
             if not d.get("voorbeeld") and any("example." in u for u in links):
